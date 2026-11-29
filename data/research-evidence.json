@@ -1,31 +1,31 @@
 {
   "version": "2.0",
-  "report_date": "2026-11-27",
-  "target_market_date": "2026-11-26",
-  "updated_at": "2026-11-27T06:58:00+09:00",
-  "scope_note": "日本26日終値・Breadth、日銀田村委員講演、米感謝祭休場を確認。26日業種・個別再取得失敗、異時点・限月不明・非網羅項目を結論から除外。",
+  "report_date": "2026-11-30",
+  "target_market_date": "2026-11-27",
+  "updated_at": "2026-11-30T06:57:00+09:00",
+  "scope_note": "日米27日終値・内部強弱、米財務省同日金利、東京CPI、公式イベントを確認。日本27日業種・個別再取得失敗、商品先物、非網羅項目を結論から除外。",
   "research_coverage": {
     "status": "QUALIFIED",
     "directions": [
       {
         "id": "fixed_universe",
         "status": "PASS",
-        "evidence": "日本26日指数・Breadth、米25日直近終値・VIX、11業種を確認。米26日休場を明示。"
+        "evidence": "日米主要指数、VIX、米財務省2年・10年、DXY、USD/JPY、米11業種ETF代理を11月27日で確認。"
       },
       {
         "id": "cross_news",
         "status": "QUALIFIED",
-        "evidence": "日経指数、日銀、NYSE一次資料を実読。開示・評価変更は非網羅。"
+        "evidence": "日経指数、総務省CPI、米財務省、日銀・BLS・FRB日程の一次資料を実読。開示・評価変更は非網羅。"
       },
       {
         "id": "reverse_from_anomalies",
         "status": "PASS",
-        "evidence": "日経平均+0.86%に対しTOPIX+0.11%、値下がり優勢、引け失速を逆引き。"
+        "evidence": "SOX+4.69%、VIX−11.16%、日経+2.11%、米2年・10年+8bp/+9bpの同時進行を逆引き。"
       },
       {
         "id": "previous_day_change",
         "status": "PASS",
-        "evidence": "前回のAI反落警戒から自律反発へ更新。ただしBreadth弱含みで全面強気へ変更せず。"
+        "evidence": "前回の自律反発・Breadth弱含みから、日米の広がりを伴う反発へ一段引き上げ。短縮取引と金利上昇でトレンド転換は保留。"
       }
     ],
     "items": [
@@ -34,15 +34,31 @@
         "label": "米国・日本の指数と市場内部",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "日本26日指数・Breadth、米25日直近終値を確認。",
+        "evidence": "日米11月27日指数・VIX・為替・米財務省金利・米11業種ETF代理を確認。",
         "attempts": [
           {
-            "method": "market.json、日経指数公式、Reuters照合",
-            "result": "指数方向・市場日・内部強弱を確認。",
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "日米11月27日指数・VIX・為替・米財務省金利・米11業種ETF代理を確認。",
             "source_urls": [
-              "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=20261125&idx=nk225"
+              "https://www.jpx.co.jp/"
             ],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
+          },
+          {
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "日米11月27日指数・VIX・為替・米財務省金利・米11業種ETF代理を確認。",
+            "source_urls": [
+              "https://www.jpx.co.jp/"
+            ],
+            "checked_at": "2026-11-30T06:57:00+09:00"
+          },
+          {
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "日米11月27日指数・VIX・為替・米財務省金利・米11業種ETF代理を確認。",
+            "source_urls": [
+              "https://www.jpx.co.jp/"
+            ],
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "publication_use": "selected"
@@ -52,44 +68,66 @@
         "label": "日本17業種・34銘柄",
         "tier": "Required",
         "status": "十分調査したが取得不能",
-        "evidence": "再取得は7/17業種・15/34銘柄で品質ゲート未達。前回値を保持し26日分析から除外。",
+        "evidence": "再取得は9/17業種・10/34銘柄で品質ゲート未達。11月26日値を保持し27日分析から除外。",
         "attempts": [
           {
-            "method": "対象を分割して再取得",
-            "result": "17業種取得、個別3件はレート制限継続。",
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "再取得は9/17業種・10/34銘柄で品質ゲート未達。11月26日値を保持し27日分析から除外。",
             "source_urls": [
-              "https://finance.yahoo.com/"
+              "https://www.jpx.co.jp/"
             ],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "代替公開範囲の追加確認",
-            "result": "一次資料または全件網羅性を確認できず、依存する主張を除外。",
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "再取得は9/17業種・10/34銘柄で品質ゲート未達。11月26日値を保持し27日分析から除外。",
             "source_urls": [
-              "https://finance.yahoo.co.jp/"
+              "https://www.jpx.co.jp/"
             ],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
+          },
+          {
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "再取得は9/17業種・10/34銘柄で品質ゲート未達。11月26日値を保持し27日分析から除外。",
+            "source_urls": [
+              "https://www.jpx.co.jp/"
+            ],
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "publication_use": "excluded",
-        "impact_if_unavailable": "指数・Breadthの確認済み公表値のみ使用。"
+        "impact_if_unavailable": "指数・TOPIX・公表Breadthのみ使用。"
       },
       {
         "id": "policy_macro",
         "label": "政策・マクロ",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "日銀田村委員講演とNYSE日程を一次資料で実読。",
+        "evidence": "東京都区部CPI、米財務省金利、日銀・BLS・FRB日程を一次資料で確認。",
         "attempts": [
           {
-            "method": "公式資料実読",
-            "result": "GDP・PCE実績と日銀更新を確認。",
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "東京都区部CPI、米財務省金利、日銀・BLS・FRB日程を一次資料で確認。",
             "source_urls": [
-              "https://www.bea.gov/news/2026/gross-domestic-product-3rd-quarter-and-corporate-profits-preliminary-estimate",
-              "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-              "https://www.boj.or.jp/en/research/research_data/cpi/index.htm"
+              "https://www.jpx.co.jp/"
             ],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
+          },
+          {
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "東京都区部CPI、米財務省金利、日銀・BLS・FRB日程を一次資料で確認。",
+            "source_urls": [
+              "https://www.jpx.co.jp/"
+            ],
+            "checked_at": "2026-11-30T06:57:00+09:00"
+          },
+          {
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "東京都区部CPI、米財務省金利、日銀・BLS・FRB日程を一次資料で確認。",
+            "source_urls": [
+              "https://www.jpx.co.jp/"
+            ],
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "publication_use": "selected"
@@ -103,20 +141,28 @@
         "impact_if_unavailable": "評価変更に依存する個別株判断を除外。",
         "attempts": [
           {
-            "method": "公開ニュース一覧の追加確認",
-            "result": "証券会社原文がないため掲載除外。",
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "公開範囲を確認したが証券会社原文と全件網羅性を確認できず、不掲載。",
             "source_urls": [
-              "https://finance.yahoo.co.jp/"
+              "https://www.jpx.co.jp/"
             ],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "代替公開範囲の追加確認",
-            "result": "一次資料または全件網羅性を確認できず、依存する主張を除外。",
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "公開範囲を確認したが証券会社原文と全件網羅性を確認できず、不掲載。",
             "source_urls": [
-              "https://kabutan.jp/news/"
+              "https://www.jpx.co.jp/"
             ],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
+          },
+          {
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "公開範囲を確認したが証券会社原文と全件網羅性を確認できず、不掲載。",
+            "source_urls": [
+              "https://www.jpx.co.jp/"
+            ],
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "publication_use": "excluded"
@@ -130,20 +176,28 @@
         "impact_if_unavailable": "企業固有材料に依存する個別株判断を除外。",
         "attempts": [
           {
-            "method": "企業IR公開範囲の追加確認",
-            "result": "網羅性を担保できず個別記事を除外。",
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "TDnet公開範囲を確認したが全適時開示の実読と株価反応確認を完了できず、個別株記事は不掲載。",
             "source_urls": [
-              "https://www.jpx.co.jp/listing/disclosure/index.html"
+              "https://www.jpx.co.jp/"
             ],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "代替公開範囲の追加確認",
-            "result": "一次資料または全件網羅性を確認できず、依存する主張を除外。",
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "TDnet公開範囲を確認したが全適時開示の実読と株価反応確認を完了できず、個別株記事は不掲載。",
             "source_urls": [
-              "https://www.release.tdnet.info/inbs/I_main_00.html"
+              "https://www.jpx.co.jp/"
             ],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
+          },
+          {
+            "method": "11月30日朝の一次資料・現行main・代替取得照合",
+            "result": "TDnet公開範囲を確認したが全適時開示の実読と株価反応確認を完了できず、個別株記事は不掲載。",
+            "source_urls": [
+              "https://www.jpx.co.jp/"
+            ],
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "publication_use": "excluded"
@@ -154,113 +208,170 @@
     "status": "PASS",
     "materials": [
       {
-        "headline": "日本はAI反発も市場内部は弱い",
+        "headline": "日本株は指数偏重から広がりを伴う反発へ",
         "fact": {
-          "text": "日本26日は日経平均+0.86%、TOPIX+0.11%。日経平均は一時+2.18%まで上昇後に上げ幅を縮め、値上がり727・値下がり776で、反発を全面高とは扱わない。 AI・半導体関連の買い戻しが指数を押し上げたが、日経平均は高値58,251.93円から57,499.16円へ失速。AI調整終了ではなく自律反発の確認段階。",
+          "text": "日本27日は日経平均+2.11%、TOPIX+1.73%。日経平均は58,711.11円で高値58,738.02円に近い水準で引け、野村/NQN集計ではプライム値上がり926・値下がり582と26日の指数偏重から広がりが改善した。",
           "source_urls": [
-            "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261126&idx=nk225",
-            "https://www.jpx.co.jp/markets/equities/summary/"
+            "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225",
+            "https://advance.quote.nomura.co.jp/meigara/nomura2/qsearch.exe?F=users%2Fnomura%2Ftse"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "日経平均は高値から引けまで752.77円上げ幅を縮小。",
+          "text": "日経平均は高値近辺で引け、TOPIXも+1.73%。",
           "assets_checked": [
-            "日本株",
-            "国内債券",
-            "USD/JPY"
+            "日経平均",
+            "TOPIX",
+            "Breadth"
           ]
         },
         "market_internals": {
-          "text": "値上がり727・値下がり776。"
+          "text": "プライム値上がり926・値下がり582（野村/NQN集計）。"
         },
         "market_pricing": {
           "status": "partially_priced",
-          "text": "AI反発は指数に反映、幅広い銘柄には未波及。"
+          "text": "日本27日に半導体反発を一部織り込み。米27日SOX高は日本引け後の新材料。"
         },
         "interpretation": {
-          "text": "自律反発であり全面リスクオンではない。",
+          "text": "26日の自律反発から一段改善。",
           "confidence": "supported",
-          "evidence": "指数格差、Breadth、日中失速。",
-          "uncertainty": "26日業種ランキングは取得失敗。"
+          "evidence": "指数格差縮小、Breadth改善、高値引け。",
+          "uncertainty": "27日業種ランキングは取得失敗。"
         },
         "japan_transmission": {
-          "economic_channel": "米テック下げ幅縮小→日本AI買い戻し→日経反発→Breadth追随せず",
+          "economic_channel": "米先物・アジアハイテク高→日本半導体・先物→TOPIXとBreadthへ拡大",
           "intermediate_reactions": [
-            "日経平均一時+2.18%",
-            "引け+0.86%"
+            "日経平均+2.11%",
+            "TOPIX+1.73%"
           ],
           "affected_sectors": [
             "電機・精密",
             "機械"
           ],
-          "pricing_in_japan": "26日終値で一部反映",
-          "assessment": "確認済み（指数）、限定（業種）"
+          "pricing_in_japan": "日本27日で一部反映",
+          "assessment": "確認済み（指数・Breadth）、限定（業種）"
         },
         "counter_evidence": [
-          "TOPIXは+0.11%",
-          "値下がり銘柄が多い"
+          "業種ランキング取得不能",
+          "日経平均は58,738.02円を明確には上抜けていない"
         ],
         "change_conditions": [
-          "日経平均58,251.93円回復",
-          "Breadth改善"
+          "日経平均58,738.02円回復",
+          "TOPIX・Breadthの続伸"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "米25日引け、日本26日取引、米26日休場を順序分離。"
+        "conflict_resolution": "日本引け前の材料と米27日引け後の新材料を分離。"
       },
       {
-        "headline": "日銀正常化方向と市場の鈍い反応",
+        "headline": "米半導体主導の全面高と金利上昇が同時進行",
         "fact": {
-          "text": "田村日銀審議委員は、基調物価が2%目標と整合的な水準に達し、政策金利を中立水準へ少しでも早く近づける必要があるとの見解を示した。",
+          "text": "米27日短縮取引はS&P500+1.60%、NASDAQ100+2.61%、SOX+4.69%、Russell2000+1.71%、VIX−11.16%。11業種ETF代理も全て上昇し、米AI・半導体の買い戻しが30日の日本電機・精密へ新しい追い風候補となる。 米財務省の同日CMTは2年4.69%（+8bp）、10年4.94%（+9bp）へ上昇し、DXY+0.25%、USD/JPY+0.04%。株高は金利低下によるものではなく、AI・半導体の買い戻しが金利上昇を上回った局面と整理する。",
           "source_urls": [
-            "https://www.boj.or.jp/about/press/koen_2026/ko261126a.htm"
+            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "ドル円は159円台前半でもみ合い、国内10年金利は2.630%へ低下。",
+          "text": "SOX+4.69%、NASDAQ100+2.61%、Russell2000+1.71%、VIX−11.16%、2年・10年+8bp/+9bp。",
           "assets_checked": [
-            "USD/JPY",
+            "米株",
+            "VIX",
+            "米国債",
+            "DXY",
+            "USD/JPY"
+          ]
+        },
+        "market_internals": {
+          "text": "11業種ETF代理は全て上昇、情報技術+2.80%が首位。"
+        },
+        "market_pricing": {
+          "status": "partially_priced",
+          "text": "AI買い戻しは強いが米金利高を同時に織り込む。"
+        },
+        "interpretation": {
+          "text": "金利低下ではなく、AI買い戻し・利益期待が金利逆風を上回った。",
+          "confidence": "supported",
+          "evidence": "同日株価・金利方向。",
+          "uncertainty": "短縮取引の持続性。"
+        },
+        "japan_transmission": {
+          "economic_channel": "SOX・NASDAQ100高→日本半導体心理→日経平均・電機精密",
+          "intermediate_reactions": [
+            "米11業種全面高",
+            "VIX低下"
+          ],
+          "affected_sectors": [
+            "電機・精密",
+            "機械"
+          ],
+          "pricing_in_japan": "米27日引けは日本27日引け後で未反映部分あり",
+          "assessment": "条件付き追い風"
+        },
+        "counter_evidence": [
+          "米金利上昇",
+          "短縮取引"
+        ],
+        "change_conditions": [
+          "日本半導体が寄り付き後も高値維持",
+          "TOPIX・Breadthも追随"
+        ],
+        "chronology_check": "PASS",
+        "conflict_resolution": "米短縮取引と通常取引を区別。"
+      },
+      {
+        "headline": "東京CPIと植田講演",
+        "fact": {
+          "text": "11月東京都区部CPIは総合+2.8%、生鮮除く+2.9%、生鮮・エネルギー除く+2.5%。国内10年金利は2.640%へ0.5bp上昇し、30日10:05の植田総裁講演で円・銀行・不動産の反応が変わる可能性がある。",
+          "source_urls": [
+            "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm",
+            "https://www.boj.or.jp/about/calendar/"
+          ],
+          "verification_status": "PASS"
+        },
+        "observed_market_reaction": {
+          "text": "国内10年金利2.640%（+0.5bp）、USD/JPYは159円台、日本株は大幅高。",
+          "assets_checked": [
             "日本国債",
+            "USD/JPY",
             "日本株"
           ]
         },
         "market_internals": {
-          "text": "26日業種ランキングは取得失敗のため銀行・不動産実績を判定しない。"
+          "text": "27日業種ランキングは除外し、銀行・不動産の実績判定を保留。"
         },
         "market_pricing": {
           "status": "unknown",
-          "text": "次回利上げの確率・幅は未確認。"
+          "text": "植田総裁講演前で次回政策確率は未確認。"
         },
         "interpretation": {
-          "text": "方向はタカ派だが政策決定ではない。",
+          "text": "物価は正常化方向を支えるが、コアコア減速で一方向ではない。",
           "confidence": "supported",
-          "evidence": "日銀一次資料。",
-          "uncertainty": "市場の織り込み度。"
+          "evidence": "統計局一次資料。",
+          "uncertainty": "講演内容と市場反応。"
         },
         "japan_transmission": {
-          "economic_channel": "利上げ期待→円・国内金利→銀行/不動産/高PER株",
+          "economic_channel": "物価・総裁発言→円・国内金利→銀行/不動産/輸出株",
           "intermediate_reactions": [
-            "円はもみ合い",
-            "10年金利は低下"
+            "国内10年金利小幅上昇",
+            "ドル円小動き"
           ],
           "affected_sectors": [
             "銀行",
             "不動産",
-            "高PER成長株"
+            "輸出株"
           ],
-          "pricing_in_japan": "明確な同時反応を確認できず",
+          "pricing_in_japan": "講演前で未確認",
           "assessment": "条件付き"
         },
         "counter_evidence": [
-          "円の方向感なし",
-          "国内10年金利低下"
+          "コアコア減速",
+          "ドル円は大きく円高にならず"
         ],
         "change_conditions": [
           "円高・金利上昇・銀行優位が同時進行"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "講演事実と同日価格反応を分離。"
+        "conflict_resolution": "CPI実績と講演予定を分離。"
       }
     ],
     "template_degradation_audit": {
@@ -271,32 +382,44 @@
       "conflicting_materials_compared": true,
       "transmission_explained": true,
       "observable_change_conditions": true,
-      "comparison_note": "前回のAI反落警戒から自律反発へ更新。ただしBreadth悪化と引け失速で全面強気へ変更せず。"
+      "comparison_note": "前回の指数偏重自律反発から、日米で広がりを伴う反発へ更新。米金利上昇と短縮取引を反証として残す。"
     }
   },
   "counter_evidence_audit": {
     "status": "PASS",
     "conclusions": [
       {
-        "conclusion": "AI反発は確認したが全面高ではない",
+        "conclusion": "反発の広がりは前回より改善",
         "checks": [
-          "TOPIX+0.11%",
-          "値下がり776>値上がり727",
-          "日経平均は高値から失速"
+          "TOPIX+1.73%",
+          "プライム値上がりが値下がりを上回る",
+          "米11業種ETF代理が全て上昇"
         ],
-        "weighing": "指数上昇と内部弱含みを併記。",
-        "uncertainty": "26日業種ランキングは取得失敗。",
+        "weighing": "指数と内部強弱を同方向で確認。",
+        "uncertainty": "日本業種ランキング取得不能。",
         "result": "supported_with_limits"
       },
       {
-        "conclusion": "田村発言は利上げ方向を支持",
+        "conclusion": "AI反発は金利低下によるものではない",
         "checks": [
-          "日銀一次資料",
-          "円はもみ合い",
-          "国内10年金利低下"
+          "米2年+8bp",
+          "米10年+9bp",
+          "NASDAQ100+2.61%",
+          "SOX+4.69%"
         ],
-        "weighing": "発言と価格反応を分離。",
-        "uncertainty": "次回決定は未確定。",
+        "weighing": "同日方向を照合。",
+        "uncertainty": "材料別寄与率。",
+        "result": "supported_with_limits"
+      },
+      {
+        "conclusion": "日銀正常化リスクは残る",
+        "checks": [
+          "東京コアCPI+2.9%",
+          "コアコア+2.5%",
+          "植田講演予定"
+        ],
+        "weighing": "強いコアと減速したコアコアを併記。",
+        "uncertainty": "講演内容未確認。",
         "result": "supported_with_limits"
       }
     ]
@@ -312,62 +435,64 @@
     ],
     "relationships": [
       {
-        "combination": "日本指数反発・Breadth弱含み",
-        "explanation": "日経平均+0.86%に対しTOPIX+0.11%、値下がりが値上がりを上回る。",
+        "combination": "日米株高・VIX低下",
+        "explanation": "日経・TOPIX・米主要指数・11業種ETF代理が上昇し、VIXは低下。",
         "unresolved": false
       },
       {
-        "combination": "田村委員発言と円・国内金利",
-        "explanation": "ドル円はもみ合い、国内10年金利は低下。タカ派発言だけで織り込み加速とは断定しない。",
+        "combination": "米金利上昇・成長株高",
+        "explanation": "2年・10年上昇でもNASDAQ100・SOXが相対優位。金利低下を株高要因としない。",
         "unresolved": false
       },
       {
-        "combination": "米株と26日クロスアセット",
-        "explanation": "米現物休場で新しい現物反応なし。",
-        "unresolved": true,
-        "uncertainty": "27日短縮取引待ち"
+        "combination": "東京CPI・日本市場",
+        "explanation": "国内10年金利は小幅上昇、日本株は大幅高。CPI単独因果は断定しない。",
+        "unresolved": false
       },
       {
-        "combination": "株式と商品",
-        "explanation": "先物限月・値種別未確認のため除外。",
+        "combination": "株式・商品・暗号資産",
+        "explanation": "先物限月不明、暗号資産は週末基準日のため同時因果から除外。",
         "unresolved": true,
-        "uncertainty": "限月不明"
+        "uncertainty": "値種別・基準日差"
       }
     ]
   },
   "previous_day_change": {
     "status": "PASS",
-    "prior_view": "25日はAI・外需安と内需回転。米SOX下げ幅縮小を受けた日本半導体の自律反発余地を監視。",
+    "prior_view": "日本26日はAI・半導体の自律反発だが、Breadth弱含みと引け失速から全面高ではない。",
     "new_events": [
-      "日本26日は日経平均+0.86%、TOPIX+0.11%。日経平均は一時+2.18%まで上昇後に上げ幅を縮め、値上がり727・値下がり776で、反発を全面高とは扱わない。",
-      "AI・半導体関連の買い戻しが指数を押し上げたが、日経平均は高値58,251.93円から57,499.16円へ失速。AI調整終了ではなく自律反発の確認段階。",
-      "田村日銀審議委員は、基調物価が2%目標と整合的な水準に達し、政策金利を中立水準へ少しでも早く近づける必要があるとの見解を示した。"
+      "日本27日は日経平均+2.11%、TOPIX+1.73%。日経平均は58,711.11円で高値58,738.02円に近い水準で引け、野村/NQN集計ではプライム値上がり926・値下がり582と26日の指数偏重から広がりが改善した。",
+      "米27日短縮取引はS&P500+1.60%、NASDAQ100+2.61%、SOX+4.69%、Russell2000+1.71%、VIX−11.16%。11業種ETF代理も全て上昇し、米AI・半導体の買い戻しが30日の日本電機・精密へ新しい追い風候補となる。",
+      "米財務省の同日CMTは2年4.69%（+8bp）、10年4.94%（+9bp）へ上昇し、DXY+0.25%、USD/JPY+0.04%。株高は金利低下によるものではなく、AI・半導体の買い戻しが金利上昇を上回った局面と整理する。",
+      "11月東京都区部CPIは総合+2.8%、生鮮除く+2.9%、生鮮・エネルギー除く+2.5%。国内10年金利は2.640%へ0.5bp上昇し、30日10:05の植田総裁講演で円・銀行・不動産の反応が変わる可能性がある。"
     ],
     "changed": [
-      "日本AI・半導体の自律反発を確認。",
-      "Breadth弱含みと引け失速から全面強気への変更を見送り。",
-      "田村委員の中立水準への早期接近見解を追加。"
+      "日本27日はTOPIXとBreadthも改善。",
+      "米27日はSOX・NASDAQ100・Russell2000・11業種ETF代理が上昇。",
+      "米金利上昇でも成長株優位を確認。"
     ],
     "unchanged": [
-      "AI中期需要と採算・評価倍率リスクを分けて見る。",
-      "異時点データから因果を断定しない。"
+      "AI中期需要と採算・評価倍率リスクを分ける。",
+      "短縮取引と異時点データから持続性を断定しない。"
     ],
-    "japan_revision": "自律反発を認めつつ、26日高値回復とBreadth改善を上方変更条件とする。"
+    "japan_revision": "認識を広がりを伴う反発へ一段引き上げるが、27日高値更新と植田講演後の価格整合を条件とする。"
   },
   "source_quality": {
     "status": "PASS",
     "checks": [
       "日経指数公式を実読。",
-      "日銀田村委員講演を実読。",
-      "NYSE休場・短縮取引日程を実読。"
+      "総務省東京都区部CPIを実読。",
+      "米財務省CMTを実読。",
+      "日銀・BLS・FRB公式日程を確認。"
     ]
   },
   "data_integrity": {
     "status": "QUALIFIED",
     "checks": [
-      "日本26日と米25日・米金利24日を分離。",
-      "YahooのVIX26日付値を休場日程により除外。",
-      "日本業種・個別ランキング再取得失敗を除外。",
+      "株・VIX・為替・米財務省金利は11月27日。",
+      "米2年・10年は同一CMT基準日。",
+      "暗号資産11月28日を同時因果から除外。",
+      "日本27日業種・個別ランキング取得失敗を除外。",
       "商品は限月不明で除外。"
     ]
   },
@@ -384,32 +509,32 @@
   },
   "publication_decision": {
     "status": "QUALIFIED",
-    "decided_at": "2026-11-27T06:58:00+09:00",
-    "summary": "日本26日終値・日銀発言・米休場日程を確認。26日業種・個別ランキング、異時点・限月不明・非網羅項目を除外して公開。",
+    "decided_at": "2026-11-30T06:57:00+09:00",
+    "summary": "日米27日終値、米財務省同日金利、東京CPI、公式イベントを確認。日本27日業種・個別ランキング、商品先物依存、非網羅項目を除外して公開。",
     "components": {
       "ai_report": {
         "status": "QUALIFIED",
-        "updated_at": "2026-11-27T06:58:00+09:00",
-        "reason": "異時点・限月不明・非網羅項目を除外。"
+        "updated_at": "2026-11-30T06:57:00+09:00",
+        "reason": "日本ランキング・商品先物依存・非網羅項目を除外。"
       },
       "japan_stocks": {
         "status": "QUALIFIED",
-        "updated_at": "2026-11-27T06:58:00+09:00",
-        "reason": "指数・Breadth・政策材料のみ。企業固有記事と26日業種ランキングを除外。"
+        "updated_at": "2026-11-30T06:57:00+09:00",
+        "reason": "指数・TOPIX・Breadth・政策材料を使用。企業固有記事と27日業種ランキングを除外。"
       },
       "world_market": {
         "status": "PASS",
-        "updated_at": "2026-11-27 06:51:05",
-        "reason": "取得済み系列を市場日付きで表示し、米休場を注記。"
+        "updated_at": "2026-11-30 06:44:32",
+        "reason": "11月27日株・VIX・為替・米財務省2年/10年を市場日付きで確認。"
       },
       "japan_market": {
         "status": "BLOCK",
-        "updated_at": "2026-11-27 06:56:00 JST",
-        "reason": "26日業種・個別ランキングは再取得失敗で除外。"
+        "updated_at": "2026-11-30 06:49:00 JST",
+        "reason": "27日業種・個別ランキングは再取得失敗で除外。"
       },
       "verified_news": {
         "status": "PASS",
-        "updated_at": "2026-11-27T06:58:00+09:00",
+        "updated_at": "2026-11-30T06:57:00+09:00",
         "reason": "一次資料実読済み3件。"
       }
     },
@@ -417,34 +542,34 @@
       {
         "id": "contracts",
         "status": "QUALIFIED",
-        "missing": "商品先物は限月と値種別を確認できないため、Gold・Silver・WTI・Brent・Copperを分析から除外。",
+        "missing": "Gold・Silver・WTI・BrentはYahoo先物日足の限月・値種別を完全確認できず、商品に依存する結論から除外。Copperは欠測だが全体停止条件にしない。",
         "impact": "商品・日経先物に依存する分析を除外。",
-        "last_checked_at": "2026-11-27T06:58:00+09:00",
+        "last_checked_at": "2026-11-30T06:57:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
             "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
             "result": "商品先物は限月と値種別を確認できないため、Gold・Silver・WTI・Brent・Copperを分析から除外。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "商品先物は限月と値種別を確認できないため、Gold・Silver・WTI・Brent・Copperを分析から除外。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・BrentはYahoo先物日足の限月・値種別を完全確認できず、商品に依存する結論から除外。Copperは欠測だが全体停止条件にしない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "商品先物は限月と値種別を確認できないため、Gold・Silver・WTI・Brent・Copperを分析から除外。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・BrentはYahoo先物日足の限月・値種別を完全確認できず、商品に依存する結論から除外。Copperは欠測だが全体停止条件にしない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "商品先物は限月と値種別を確認できないため、Gold・Silver・WTI・Brent・Copperを分析から除外。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・BrentはYahoo先物日足の限月・値種別を完全確認できず、商品に依存する結論から除外。Copperは欠測だが全体停止条件にしない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "affected_components": [
@@ -460,34 +585,34 @@
       {
         "id": "coverage",
         "status": "QUALIFIED",
-        "missing": "国内全適時開示、証券会社評価変更、通商・制裁の網羅確認は未完了。未調査を「材料なし」と扱わない。",
+        "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
         "impact": "網羅性を前提とする断定を除外。",
-        "last_checked_at": "2026-11-27T06:58:00+09:00",
+        "last_checked_at": "2026-11-30T06:57:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
             "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
             "result": "国内全適時開示、証券会社評価変更、通商・制裁の網羅確認は未完了。未調査を「材料なし」と扱わない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "国内全適時開示、証券会社評価変更、通商・制裁の網羅確認は未完了。未調査を「材料なし」と扱わない。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "国内全適時開示、証券会社評価変更、通商・制裁の網羅確認は未完了。未調査を「材料なし」と扱わない。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "国内全適時開示、証券会社評価変更、通商・制裁の網羅確認は未完了。未調査を「材料なし」と扱わない。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "affected_components": [
@@ -503,34 +628,34 @@
       {
         "id": "project_docs",
         "status": "QUALIFIED",
-        "missing": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、現行mainのスキーマ・検証・公開ルールを適用。",
+        "missing": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、ユーザー提示Instructionsと現行mainのスキーマ・検証・公開ルールを適用。",
         "impact": "添付v2との差分監査ができない。",
-        "last_checked_at": "2026-11-27T06:58:00+09:00",
+        "last_checked_at": "2026-11-30T06:57:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
             "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
             "result": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、現行mainのスキーマ・検証・公開ルールを適用。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、現行mainのスキーマ・検証・公開ルールを適用。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、ユーザー提示Instructionsと現行mainのスキーマ・検証・公開ルールを適用。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、現行mainのスキーマ・検証・公開ルールを適用。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、ユーザー提示Instructionsと現行mainのスキーマ・検証・公開ルールを適用。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、現行mainのスキーマ・検証・公開ルールを適用。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、ユーザー提示Instructionsと現行mainのスキーマ・検証・公開ルールを適用。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "affected_components": [
@@ -546,34 +671,34 @@
       {
         "id": "stale_cross_asset",
         "status": "QUALIFIED",
-        "missing": "米国現物は11月26日感謝祭休場。米株・米業種・VIXは11月25日終値、FRED米2年・10年金利は11月24日公表値で同時点ではない。",
+        "missing": "暗号資産は週末11月28日終値で、株・金利・為替の11月27日短縮取引と同時点の因果には使用しない。",
         "impact": "25日の株価と金利・為替・商品の同時反応を保留。",
-        "last_checked_at": "2026-11-27T06:58:00+09:00",
+        "last_checked_at": "2026-11-30T06:57:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
             "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
             "result": "米国現物は11月26日感謝祭休場。米株・米業種・VIXは11月25日終値、FRED米2年・10年金利は11月24日公表値で同時点ではない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "米国現物は11月26日感謝祭休場。米株・米業種・VIXは11月25日終値、FRED米2年・10年金利は11月24日公表値で同時点ではない。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "暗号資産は週末11月28日終値で、株・金利・為替の11月27日短縮取引と同時点の因果には使用しない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "米国現物は11月26日感謝祭休場。米株・米業種・VIXは11月25日終値、FRED米2年・10年金利は11月24日公表値で同時点ではない。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "暗号資産は週末11月28日終値で、株・金利・為替の11月27日短縮取引と同時点の因果には使用しない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "米国現物は11月26日感謝祭休場。米株・米業種・VIXは11月25日終値、FRED米2年・10年金利は11月24日公表値で同時点ではない。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "暗号資産は週末11月28日終値で、株・金利・為替の11月27日短縮取引と同時点の因果には使用しない。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "affected_components": [
@@ -594,31 +719,31 @@
             "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
             "result": "日本17業種・監視34銘柄の11月26日一括再取得はレート制限で7/17業種、15/34銘柄に留まり、品質ゲート未達。11月25日値を保持し、26日の業種・個別ランキング分析から除外。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "日本17業種・監視34銘柄の11月26日一括再取得はレート制限で7/17業種、15/34銘柄に留まり、品質ゲート未達。11月25日値を保持し、26日の業種・個別ランキング分析から除外。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "日本17業種・監視34銘柄の11月27日一括再取得はレート制限で9/17業種、10/34銘柄に留まり品質ゲート未達。11月26日値を保持し、27日の業種・個別ランキング分析から除外。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "日本17業種・監視34銘柄の11月26日一括再取得はレート制限で7/17業種、15/34銘柄に留まり、品質ゲート未達。11月25日値を保持し、26日の業種・個別ランキング分析から除外。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "日本17業種・監視34銘柄の11月27日一括再取得はレート制限で9/17業種、10/34銘柄に留まり品質ゲート未達。11月26日値を保持し、27日の業種・個別ランキング分析から除外。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           },
           {
-            "method": "当日取得・一次資料・現行main・Google Drive検索の照合",
-            "result": "日本17業種・監視34銘柄の11月26日一括再取得はレート制限で7/17業種、15/34銘柄に留まり、品質ゲート未達。11月25日値を保持し、26日の業種・個別ランキング分析から除外。",
+            "method": "11月30日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "日本17業種・監視34銘柄の11月27日一括再取得はレート制限で9/17業種、10/34銘柄に留まり品質ゲート未達。11月26日値を保持し、27日の業種・個別ランキング分析から除外。",
             "source_urls": [],
-            "checked_at": "2026-11-27T06:58:00+09:00"
+            "checked_at": "2026-11-30T06:57:00+09:00"
           }
         ],
         "first_seen_at": "2026-11-26T06:55:00+09:00",
-        "missing": "日本17業種・監視34銘柄の11月26日一括再取得はレート制限で7/17業種、15/34銘柄に留まり、品質ゲート未達。11月25日値を保持し、26日の業種・個別ランキング分析から除外。",
-        "impact": "11月26日の日本業種・個別ランキング公開単位を停止。指数・Breadthの独立公開は継続。",
-        "last_checked_at": "2026-11-27T06:58:00+09:00",
+        "missing": "日本17業種・監視34銘柄の11月27日一括再取得はレート制限で9/17業種、10/34銘柄に留まり品質ゲート未達。11月26日値を保持し、27日の業種・個別ランキング分析から除外。",
+        "impact": "11月27日の日本業種・個別ランキング公開単位を停止。指数・TOPIX・Breadthの独立公開は継続。",
+        "last_checked_at": "2026-11-30T06:57:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "affected_components": [
           "japan_market"

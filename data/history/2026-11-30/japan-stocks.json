@@ -1,0 +1,189 @@
+{
+  "report_date": "2026-11-30",
+  "target_market_date": "2026-11-27",
+  "updated_at": "2026-11-30T06:57:00+09:00",
+  "report_type": "daily",
+  "japan_quick_view": {
+    "headline": "日米半導体反発、植田講演が本日の分岐点",
+    "summary": "日本27日は日経平均+2.11%、TOPIX+1.73%。日経平均は58,711.11円で高値58,738.02円に近い水準で引け、野村/NQN集計ではプライム値上がり926・値下がり582と26日の指数偏重から広がりが改善した。 米27日短縮取引はS&P500+1.60%、NASDAQ100+2.61%、SOX+4.69%、Russell2000+1.71%、VIX−11.16%。11業種ETF代理も全て上昇し、米AI・半導体の買い戻しが30日の日本電機・精密へ新しい追い風候補となる。",
+    "top_materials": [
+      "日本27日は日経平均+2.11%、TOPIX+1.73%。日経平均は58,711.11円で高値58,738.02円に近い水準で引け、野村/NQN集計ではプライム値上がり926・値下がり582と26日の指数偏重から広がりが改善した。",
+      "米27日短縮取引はS&P500+1.60%、NASDAQ100+2.61%、SOX+4.69%、Russell2000+1.71%、VIX−11.16%。11業種ETF代理も全て上昇し、米AI・半導体の買い戻しが30日の日本電機・精密へ新しい追い風候補となる。",
+      "米財務省の同日CMTは2年4.69%（+8bp）、10年4.94%（+9bp）へ上昇し、DXY+0.25%、USD/JPY+0.04%。株高は金利低下によるものではなく、AI・半導体の買い戻しが金利上昇を上回った局面と整理する。",
+      "11月東京都区部CPIは総合+2.8%、生鮮除く+2.9%、生鮮・エネルギー除く+2.5%。国内10年金利は2.640%へ0.5bp上昇し、30日10:05の植田総裁講演で円・銀行・不動産の反応が変わる可能性がある。",
+      "日米株の反発は強いが、米国は感謝祭翌日の短縮取引。日経平均58,738.02円回復、TOPIXの続伸、半導体以外へのBreadth維持を確認できなければ、トレンド転換ではなく買い戻しと判断する。"
+    ],
+    "focus_sectors": [
+      "電機・精密（SOX波及）",
+      "銀行（日銀政策感応）",
+      "不動産・高PER株（金利逆風）"
+    ],
+    "unpriced_materials": [
+      "30日植田総裁講演",
+      "米短縮取引後の通常取引での追認",
+      "11月27日業種・個別ランキング再取得"
+    ],
+    "individual_news_review": {
+      "status": "partial",
+      "story_count": 0,
+      "scope": "TDnet・企業IRの全件実読と株価反応確認を完了できず、企業固有記事は0件。未調査を「材料なし」と扱わない"
+    }
+  },
+  "top_stories": [],
+  "important_stories": [],
+  "other_stories": [],
+  "data_quality": {
+    "overall": "注釈付き公開",
+    "missing": [
+      "日本17業種・監視34銘柄の11月27日一括再取得はレート制限で9/17業種、10/34銘柄に留まり品質ゲート未達。11月26日値を保持し、27日の業種・個別ランキング分析から除外。",
+      "Gold・Silver・WTI・BrentはYahoo先物日足の限月・値種別を完全確認できず、商品に依存する結論から除外。Copperは欠測だが全体停止条件にしない。",
+      "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+      "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、ユーザー提示Instructionsと現行mainのスキーマ・検証・公開ルールを適用。",
+      "暗号資産は週末11月28日終値で、株・金利・為替の11月27日短縮取引と同時点の因果には使用しない。"
+    ],
+    "differences": [
+      "株・為替・VIX・米財務省CMTは11月27日。暗号資産は週末11月28日で同時点ではない。",
+      "TOPIX公表指数は3,815.20、market.json内は1306 ETF参考値401.4（+1.72%）。"
+    ],
+    "excluded": [
+      "11月27日の日本17業種・監視34銘柄ランキング",
+      "限月・値種別未確認の商品先物値に依存する結論",
+      "非網羅の開示・評価変更に依存する主張",
+      "週末暗号資産と27日株式の同時因果"
+    ],
+    "cautions": [
+      "米国は短縮取引。",
+      "植田総裁講演は予定であり、内容・市場反応は未確認。"
+    ]
+  },
+  "analyst_rating_changes": {
+    "headline": "公開可能な評価変更は掲載せず",
+    "coverage_status": "十分調査したが取得不能",
+    "items": [],
+    "source_review": [
+      {
+        "name": "株探 公開ニュース",
+        "url": "https://kabutan.jp/news/",
+        "result": "公開範囲を確認したが証券会社原文・全件の網羅性を担保できず不掲載。",
+        "coverage": "無料公開範囲のみ。証券会社原文・全件は未確認。",
+        "freshness": "当日確認状況をJSONに記録",
+        "automation": "契約API未導入",
+        "rights": "確認できた事実だけを掲載"
+      }
+    ],
+    "summary": "証券会社原文と全件網羅性を確認できず、未確認を「変更なし」とせず判断材料から除外。"
+  },
+  "sector_implications": [
+    {
+      "driver": "米SOX・NASDAQ100反発",
+      "affected_sectors": [
+        "電機・精密",
+        "機械"
+      ],
+      "possible_impact": "30日の日本半導体へ新しい追い風候補。",
+      "confirmation_condition": "27日高値更新とTOPIX・Breadth維持"
+    },
+    {
+      "driver": "米2年・10年金利上昇",
+      "affected_sectors": [
+        "高PER成長株",
+        "銀行"
+      ],
+      "possible_impact": "高PER株に逆風、銀行には相対支援候補。",
+      "confirmation_condition": "金利と対象業種が同方向に動く"
+    },
+    {
+      "driver": "東京CPI・植田総裁講演",
+      "affected_sectors": [
+        "銀行",
+        "不動産",
+        "輸出株"
+      ],
+      "possible_impact": "日銀正常化の再織り込みで選別。",
+      "confirmation_condition": "円高・国内金利上昇・銀行優位の同時進行"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "半導体反発が日本で継続",
+      "conditions": "電機・精密が上昇し、日経平均58,738.02円とTOPIX3,815.20を上回る",
+      "impact_on_japan": "米SOX高が日本半導体へ波及し、指数と市場幅の反発が継続。",
+      "strong_sectors": [
+        "電機・精密",
+        "機械"
+      ],
+      "weak_sectors": [
+        "ディフェンシブ（相対）"
+      ],
+      "invalidation": "日経平均が27日安値57,447.16円を下回る"
+    },
+    {
+      "name": "金利上昇がAI買い戻しを抑制",
+      "conditions": "米・国内金利が上昇し、半導体が寄り付き高値を維持できない",
+      "impact_on_japan": "高PERグロースが失速し、銀行・バリューへ選別。",
+      "strong_sectors": [
+        "銀行"
+      ],
+      "weak_sectors": [
+        "高PER成長株",
+        "電機・精密の一部"
+      ],
+      "invalidation": "金利上昇でもSOX・日本半導体が続伸"
+    },
+    {
+      "name": "植田発言で日銀正常化を再織り込み",
+      "conditions": "円高・国内10年金利上昇・銀行優位が同時に進む",
+      "impact_on_japan": "銀行支援、輸出・不動産・高PER株には逆風。",
+      "strong_sectors": [
+        "銀行"
+      ],
+      "weak_sectors": [
+        "不動産",
+        "輸出株",
+        "高PER成長株"
+      ],
+      "invalidation": "講演後も円・金利・銀行が反応しない"
+    }
+  ],
+  "monitoring_points": [
+    {
+      "target": "AI・半導体",
+      "current_view": "日米で価格とBreadthの反発を確認。",
+      "today_check": "日本の電機・精密と日経平均58,738.02円、TOPIX3,815.20",
+      "view_change_condition": "高値更新とBreadth維持で反発継続へ。失速なら買い戻し扱い。"
+    },
+    {
+      "target": "米金利",
+      "current_view": "2年・10年が同日8bp・9bp上昇しても株高。",
+      "today_check": "米金利高が日本高PER株に波及するか",
+      "view_change_condition": "半導体が金利上昇に耐えられなければ強気度を下げる。"
+    },
+    {
+      "target": "日銀正常化",
+      "current_view": "東京コアCPI+2.9%、植田総裁講演前。",
+      "today_check": "10:05以降の円・国内金利・銀行・不動産",
+      "view_change_condition": "円高・金利上昇・銀行優位の同時進行で織り込み加速。"
+    }
+  ],
+  "source_notes": [
+    "日経平均公式: https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225",
+    "東京都区部CPI: https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm",
+    "米財務省CMT: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+    "日銀公表予定: https://www.boj.or.jp/about/calendar/"
+  ],
+  "publication_policy": {
+    "status": "QUALIFIED",
+    "mode": "provisional",
+    "updated_at": "2026-11-30T06:57:00+09:00",
+    "complete_gate": "FAIL",
+    "copper_included": false,
+    "note": "日米27日終値、米財務省同日金利、東京CPI、公式イベント日程を確認。日本27日業種・個別ランキング、商品先物依存、非網羅項目を除外して公開。",
+    "missing_items": [
+      "日本17業種・監視34銘柄の11月27日一括再取得はレート制限で9/17業種、10/34銘柄に留まり品質ゲート未達。11月26日値を保持し、27日の業種・個別ランキング分析から除外。",
+      "Gold・Silver・WTI・BrentはYahoo先物日足の限月・値種別を完全確認できず、商品に依存する結論から除外。Copperは欠測だが全体停止条件にしない。",
+      "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+      "Project Instructions以外のProject添付仕様書v2三点は今回のGoogle Drive検索でも確認できず、ユーザー提示Instructionsと現行mainのスキーマ・検証・公開ルールを適用。",
+      "暗号資産は週末11月28日終値で、株・金利・為替の11月27日短縮取引と同時点の因果には使用しない。"
+    ]
+  }
+}

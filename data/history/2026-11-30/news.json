@@ -1,0 +1,126 @@
+{
+  "report_date": "2026-11-30",
+  "target_market_date": "2026-11-27",
+  "updated_at": "2026-11-30T06:57:00+09:00",
+  "publication_mode": "verified_news",
+  "coverage_status": "partial",
+  "coverage_note": "一次資料を実読できた3件のみ。市場反応はこの記事単位では未確認とし、国内全適時開示・評価変更・政策資料の全件網羅調査ではない。",
+  "articles": [
+    {
+      "id": "nov27-nikkei",
+      "title": "日経平均、11月27日は58,711.11円で終了",
+      "published_date": "2026-11-27",
+      "verified_at": "2026-11-30T06:57:00+09:00",
+      "source_type": "primary",
+      "publisher": "Nikkei Indexes",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225",
+      "verification_status": "PASS",
+      "fact": "日経平均は前日比1,211.95円（2.11%）高の58,711.11円。高値58,738.02円、安値57,447.16円。",
+      "analysis": "高値近辺で引けた大幅続伸。TOPIXとBreadthは別資料で確認する。",
+      "limitations": "指数寄与の内訳と材料別寄与はこの記事単独では断定しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "掲載値・公表日を一次資料で照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "公表日・対象市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "確認済み事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "市場反応・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "nov27-tokyo-cpi",
+      "title": "東京都区部コアCPIは前年比2.9%",
+      "published_date": "2026-11-27",
+      "verified_at": "2026-11-30T06:57:00+09:00",
+      "source_type": "primary",
+      "publisher": "Statistics Bureau of Japan",
+      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm",
+      "verification_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm",
+      "verification_status": "PASS",
+      "fact": "総合+2.8%、生鮮食品除く+2.9%、生鮮食品・エネルギー除く+2.5%。",
+      "analysis": "日銀正常化方向を支える一方、コアコアは前月から減速。",
+      "limitations": "植田総裁の発言内容や次回会合の決定を確定する資料ではない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "掲載値・公表日を一次資料で照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "公表日・対象市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "確認済み事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "市場反応・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "nov27-us-treasury",
+      "title": "米2年・10年金利は4.69%・4.94%",
+      "published_date": "2026-11-27",
+      "verified_at": "2026-11-30T06:57:00+09:00",
+      "source_type": "primary",
+      "publisher": "U.S. Department of the Treasury",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "verification_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "verification_status": "PASS",
+      "fact": "11月27日のCMTは2年4.69%、10年4.94%。11月25日は2年4.61%、10年4.85%。",
+      "analysis": "同一基準日の2s10sは+25bp。株高は金利低下によるものではない。",
+      "limitations": "CMTと取引所のリアルタイム利回りは値定義が異なるため混同しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "掲載値・公表日を一次資料で照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "公表日・対象市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "確認済み事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "市場反応・網羅性の限界を明示。"
+        }
+      }
+    }
+  ],
+  "collected_at": "2026-11-30T06:57:00+09:00",
+  "edition": "live"
+}

@@ -1,11 +1,11 @@
 {
   "updated_at": "2026-12-01 04:44:48 JST",
   "market_date": "2026-11-27",
-  "data_phase": "データ異常・検証保留",
+  "data_phase": "データ異常・取得不能・前回値保持",
   "data_state": {
     "kind": "data_error",
-    "label": "データ異常",
-    "message": "日付が一致しないため判定しません。朝レポート=2026-11-30、セクター=2026-11-30、銘柄=2026-11-27"
+    "label": "11月30日ランキングを除外",
+    "message": "11月30日の一括再取得は7/17業種・10/34銘柄で品質ゲート未達。表示中の保存済みランキングは11月30日の判断には使用しません。"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1018,23 +1018,36 @@
     "relative": "日付不一致"
   },
   "scenario_review": {
-    "market_date": "2026-11-27",
+    "market_date": "2026-11-30",
     "title": "昨日のシナリオ検証 → 今日への修正",
-    "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
+    "basis": "前回レポートの条件を確認済み指数・Breadth・政策資料と照合し、次の取引日へ見方を修正",
     "status": "判定保留",
-    "checks": [],
-    "previous_condition": "30日植田総裁講演 / 米短縮取引後の通常取引での追認 / 11月27日業種・個別ランキング再取得",
-    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "日付不一致のため比較しません",
-    "unexpected_gap": "比較対象なし",
-    "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "データ整合後に再検証",
-    "today_watch": [
-      "30日植田総裁講演",
-      "米短縮取引後の通常取引での追認",
-      "11月27日業種・個別ランキング再取得"
+    "checks": [
+      {
+        "sector": "電機・精密",
+        "result": "ランキング取得不能。日経・SOXのみ確認。"
+      },
+      {
+        "sector": "銀行",
+        "result": "円・国内金利との整合待ち。"
+      },
+      {
+        "sector": "不動産・REIT",
+        "result": "価格劣後は確認、単独因果は未確認。"
+      }
     ],
-    "note": "日付が一致しないため判定しません。朝レポート=2026-11-30、セクター=2026-11-30、銘柄=2026-11-27"
+    "previous_condition": "半導体反発継続 / 金利上昇耐性 / 植田講演後の価格整合",
+    "condition_result": "指数反発は継続したが、プライムBreadthと米小型株の追随は確認できず",
+    "market_reaction": "日経+2.32%、TOPIX+1.66%、SOX+2.74%、Russell2000+0.03%。",
+    "unexpected_gap": "指数上昇に対しプライム全体は値下がり優勢",
+    "gap_reason": "半導体・寄与度上位への集中が候補。材料別寄与率は断定しない。",
+    "revision": "ランキングを除外し指数・TOPIX・Breadthの公表値のみ使用。全面強気度を下げる。",
+    "today_watch": [
+      "日経60,089.26円とTOPIX3,888.84",
+      "プライムBreadth",
+      "円・国内金利・銀行・不動産"
+    ],
+    "note": "11月30日の一括再取得は7/17業種・10/34銘柄で品質ゲート未達。表示中の保存済みランキングは11月30日の判断には使用しません。"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1043,7 +1056,7 @@
     "stock_available": 33,
     "date_alignment": {
       "expected_market_date": "2026-11-30",
-      "report_target_market_date": "2026-11-27",
+      "report_target_market_date": "2026-11-30",
       "sector_market_date": "2026-11-30",
       "stock_market_date": "2026-11-27",
       "benchmark_market_date": "2026-11-30",

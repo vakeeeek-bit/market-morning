@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-11-30T06:57:00+09:00",
-  "report_date": "2026-11-30",
+  "updated_at": "2026-12-01T07:12:00+09:00",
+  "report_date": "2026-12-01",
   "period_start": "2026-03-18",
   "period_end": "2026-11-30",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-11-30",
+    "latest_report_date": "2026-12-01",
     "source_report_count": 8,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -227,6 +227,15 @@
           "source_ids": [
             "nov27-us-treasury"
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "title": "米カーブは短期主導でフラット化",
+          "fact": "米2年4.74%、10年4.93%、2s10s+19bp。",
+          "market_impact": "NASDAQ100・SOXは上昇したが小型株は横ばい。",
+          "source_ids": [
+            "nov30-treasury"
+          ]
         }
       ],
       "initial_view": {
@@ -234,14 +243,14 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-11-27",
-        "text": "米財務省CMTは2年4.69%、10年4.94%。11月25日比でそれぞれ8bp、9bp上昇。"
+        "date": "2026-11-30",
+        "text": "米2年4.74%、10年4.93%、2s10s+19bp。"
       },
       "market_reaction": {
-        "date": "2026-11-27",
-        "text": "S&P500+1.60%、NASDAQ100+2.61%、SOX+4.69%。金利低下による株高ではない。"
+        "date": "2026-11-30",
+        "text": "NASDAQ100・SOXは上昇したが小型株は横ばい。"
       },
-      "current_view": "追加利上げ警戒と高い金利水準は残るが、27日はAI・半導体買いが金利上昇を上回った。通常取引での追認が必要。",
+      "current_view": "政策金利経路への警戒が残る一方、半導体・大型成長株は耐えた。小型株への波及は未確認。",
       "japan_impact": "円安は輸出株に支援候補だが、米金利高は高PER株の評価を抑える。銀行には相対支援候補。",
       "counter_evidence": "米国は短縮取引で出来高・価格形成が通常日と異なる。米金利上昇が続き株式が反落すれば見方を修正する。",
       "source_ids": [
@@ -283,7 +292,8 @@
         "nov16-us-ppi",
         "nov16-us-close",
         "nov19-fed",
-        "nov27-us-treasury"
+        "nov27-us-treasury",
+        "nov30-treasury"
       ]
     },
     {
@@ -572,6 +582,15 @@
           "source_ids": [
             "nov27-nikkei"
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "title": "日米半導体は続伸も市場幅は縮小",
+          "fact": "SOX+2.74%、日経+2.32%。",
+          "market_impact": "Russell2000は+0.03%、東証プライムは値下がり優勢。",
+          "source_ids": [
+            "nov30-nikkei"
+          ]
         }
       ],
       "initial_view": {
@@ -579,14 +598,14 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-11-27",
-        "text": "日米で半導体主導の大幅反発と市場幅改善を確認。"
+        "date": "2026-11-30",
+        "text": "SOX+2.74%、日経+2.32%。"
       },
       "market_reaction": {
-        "date": "2026-11-27",
-        "text": "SOX+4.69%、NASDAQ100+2.61%、日本は日経平均+2.11%、TOPIX+1.73%。"
+        "date": "2026-11-30",
+        "text": "Russell2000は+0.03%、東証プライムは値下がり優勢。"
       },
-      "current_view": "AI需要の中期成長と採算・高評価リスクは併存するが、27日は価格とBreadthが改善。買い戻しから持続的反発へ移るかを高値更新で確認する。",
+      "current_view": "半導体の価格反発は継続したが、市場全体への広がりは後退。採算・評価選別の高ボラ局面が続く。",
       "japan_impact": "電機・精密・機械に追い風候補。ただし日本は米取引前に既に大幅高で、一部織り込み済み。",
       "counter_evidence": "米金利上昇、米短縮取引、前週までの大幅変動。通常取引での追認が必要。",
       "source_ids": [
@@ -633,7 +652,8 @@
         "nov25-japan-rebound",
         "nov25-japan-close",
         "nov27-nikkei",
-        "nov27-us-treasury"
+        "nov27-us-treasury",
+        "nov30-nikkei"
       ]
     },
     {
@@ -901,13 +921,13 @@
       },
       "new_fact": {
         "date": "2026-11-30",
-        "text": "植田総裁講演は10時05分開始予定。内容は未発表。"
+        "text": "金融環境は緩和的とし、情勢に応じ政策金利を引き上げる基本方針。"
       },
       "market_reaction": {
         "date": "2026-11-30",
-        "text": "公表前のため市場反応は未確認。"
+        "text": "発言と政策決定を分離し、円・金利・銀行・不動産で織り込みを確認する。"
       },
-      "current_view": "追加利上げ方向は維持されるが、物価指標は強弱混在。30日植田総裁講演後の円・国内金利・銀行・不動産で織り込みを確認する。",
+      "current_view": "追加利上げ方向は維持。12月会合の決定を予告したとは扱わず、市場価格の整合を確認する。",
       "japan_impact": "銀行には支援候補、輸出・不動産・高PER株には逆風候補。講演前に方向を断定しない。",
       "counter_evidence": "コアコアは前月2.6%から2.5%へ減速し、ドル円は大きく円高になっていない。",
       "source_ids": [
@@ -954,22 +974,23 @@
         "nov23-jpx-holiday",
         "nov26-boj-tamura",
         "nov27-tokyo-cpi",
-        "nov30-boj-calendar"
+        "nov30-boj-calendar",
+        "nov30-boj"
       ]
     }
   ],
   "scenario_change_conditions": [
     {
-      "condition": "AI・半導体",
-      "meaning": "高値更新とBreadth維持で反発継続へ。失速なら買い戻し扱い。"
+      "condition": "指数集中",
+      "meaning": "高値更新とBreadth改善で再び広がり評価。"
     },
     {
       "condition": "米金利",
-      "meaning": "半導体が金利上昇に耐えられなければ強気度を下げる。"
+      "meaning": "2年低下と小型株追随で金利逆風を弱める。"
     },
     {
       "condition": "日銀正常化",
-      "meaning": "円高・金利上昇・銀行優位の同時進行で織り込み加速。"
+      "meaning": "4市場が整合すれば織り込み加速。"
     }
   ],
   "sources": [
@@ -1247,6 +1268,13 @@
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
     },
     {
+      "id": "nov30-treasury",
+      "title": "Daily Treasury Par Yield Curve Rates",
+      "publisher": "U.S. Department of the Treasury",
+      "published_at": "2026-11-30",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -1427,6 +1455,13 @@
       "publisher": "Nikkei Indexes",
       "published_at": "2026-11-27",
       "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225"
+    },
+    {
+      "id": "nov30-nikkei",
+      "title": "日経平均 日次サマリー 2026年11月30日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-11-30",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261130&idx=nk225"
     },
     {
       "id": "boj-apr28",
@@ -1672,6 +1707,13 @@
       "publisher": "Bank of Japan",
       "published_at": "2026-11-30",
       "url": "https://www.boj.or.jp/about/calendar/"
+    },
+    {
+      "id": "nov30-boj",
+      "title": "植田総裁 最近の金融経済情勢と金融政策運営",
+      "publisher": "Bank of Japan",
+      "published_at": "2026-11-30",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm"
     }
   ]
 }

@@ -2295,20 +2295,6 @@
   },
   "events": [
     {
-      "id": "boj-ueda-speech-2026-11-30",
-      "event": "日銀・植田総裁講演",
-      "start_at_jst": "2026-11-30T10:05:00+09:00",
-      "jst_time": "2026-11-30 10:05 JST",
-      "forecast": "未確認",
-      "previous": "未確認",
-      "focus": "経済・物価判断と政策運営",
-      "affected_markets": "円・国内金利・日本株",
-      "importance": "最重要",
-      "source_url": "https://www.boj.or.jp/about/calendar/",
-      "source_name": "日本銀行",
-      "verified_on": "2026-11-30"
-    },
-    {
       "id": "us-jolts-2026-10",
       "event": "米JOLTS求人件数（10月）",
       "start_at_jst": "2026-12-02T00:00:00+09:00",
@@ -2320,7 +2306,7 @@
       "importance": "高",
       "source_url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "source_name": "U.S. Bureau of Labor Statistics",
-      "verified_on": "2026-11-30"
+      "verified_on": "2026-11-23"
     },
     {
       "id": "ism-manufacturing-2026-11",
@@ -2334,7 +2320,7 @@
       "importance": "高",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
       "source_name": "ISM",
-      "verified_on": "2026-11-30"
+      "verified_on": "2026-11-23"
     },
     {
       "id": "ism-services-2026-11",
@@ -2348,7 +2334,7 @@
       "importance": "高",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
       "source_name": "ISM",
-      "verified_on": "2026-11-30"
+      "verified_on": "2026-11-23"
     },
     {
       "id": "us-employment-2026-11",
@@ -2362,14 +2348,14 @@
       "importance": "最重要",
       "source_url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "source_name": "U.S. Bureau of Labor Statistics",
-      "verified_on": "2026-11-30"
+      "verified_on": "2026-11-23"
     },
     {
       "id": "fomc-2026-12",
       "event": "FOMC（米連邦公開市場委員会）",
-      "start_at_jst": "2026-12-10T04:00:00+09:00",
-      "end_at_jst": "2026-12-10T04:30:00+09:00",
-      "jst_time": "2026-12-10 04:00 JST（声明）／04:30 JST（会見）",
+      "start_at_jst": "2026-12-09T00:00:00+09:00",
+      "end_at_jst": "2026-12-10T23:59:59+09:00",
+      "jst_time": "2026-12-09〜10 JST（米国現地12/8〜9、声明時刻未確認）",
       "forecast": "未確認",
       "previous": "未確認",
       "focus": "政策金利の決定、経済見通しと米金利・ドル円への波及",
@@ -2377,18 +2363,17 @@
       "importance": "最重要",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "source_name": "Federal Reserve Board",
-      "verified_on": "2026-11-30"
+      "verified_on": "2026-10-19"
     }
   ],
   "events_metadata": {
     "status": "取得済",
-    "updated_at": "2026-11-30T06:57:00+09:00",
+    "updated_at": "2026-11-30T11:46:22+09:00",
     "window_start": "2026-11-30",
     "window_end": "2026-12-14",
     "timezone": "Asia/Tokyo",
     "source_policy": "公式日程で確認済みのイベントのみ。予想・前回値は未確認を推測しない",
     "coverage_note": "公式日程で確認できた主要イベントのみ。市場予想・前回値を確認できない場合は未確認と表示する。",
-    "catalog_version": "1.0",
-    "verified_on": "2026-11-30"
+    "catalog_version": "1.0"
   }
 }

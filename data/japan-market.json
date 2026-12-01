@@ -1,11 +1,11 @@
 {
   "updated_at": "2026-12-01 20:56:48 JST",
   "market_date": "2026-12-01",
-  "data_phase": "大引け後",
+  "data_phase": "大引け後・保存済み完全スナップショット",
   "data_state": {
     "kind": "normal",
     "label": "通常取引日",
-    "message": "取引日データを正常取得"
+    "message": "12月1日付の17業種・34銘柄完全スナップショット。12月2日朝の再取得失敗は上書きせず、保存済み値を市場日付きで使用。"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1033,30 +1033,34 @@
   "scenario_review": {
     "market_date": "2026-12-01",
     "title": "昨日のシナリオ検証 → 今日への修正",
-    "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "検証可能",
+    "basis": "前回の集中相場仮説を12月1日の指数・Breadth・17業種ETF代理で照合",
+    "status": "確認済",
     "checks": [
       {
-        "sector": "電機・精密",
-        "result": "下位3"
+        "sector": "市場幅",
+        "result": "プライム1,033上昇・467下落で改善。"
       },
       {
-        "sector": "銀行",
-        "result": "中位"
+        "sector": "半導体・電機",
+        "result": "米SOX高に対し日本電機・精密ETF代理は相対劣後。"
+      },
+      {
+        "sector": "素材・化学",
+        "result": "17業種ETF代理で+4.30%と上位。"
       }
     ],
-    "previous_condition": "プライムBreadthの改善可否 / 植田発言後の円・国内金利 / 11月30日業種・個別ランキング再取得",
-    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "素材・化学 +4.30% / エネルギー資源 +2.23% / 食品 +1.74%",
-    "unexpected_gap": "電機・精密は下位3 / 銀行は中位",
-    "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "注目業種の相対順位を踏まえて強弱判断を更新",
+    "previous_condition": "指数高の継続 / Breadth改善 / 半導体追随",
+    "condition_result": "指数高とBreadth改善は確認、半導体追随は未確認",
+    "market_reaction": "日経+0.47%、TOPIX+0.68%、プライム値上がり優勢。",
+    "unexpected_gap": "米半導体高に対し日本電機・精密は相対劣後",
+    "gap_reason": "材料の時間差と業種内選別が候補。単独因果は断定しない。",
+    "revision": "全面弱気を後退し、市場幅改善を評価。半導体は翌日の追随を条件とする。",
     "today_watch": [
-      "プライムBreadthの改善可否",
-      "植田発言後の円・国内金利",
-      "11月30日業種・個別ランキング再取得"
+      "日本半導体の追随",
+      "TOPIX・Breadthの持続",
+      "米金利・USD/JPY"
     ],
-    "note": "的中・外れを採点するものではありません。前回の見方と実績の差から、今日の監視点を修正します。"
+    "note": "12月1日付の17業種・34銘柄完全スナップショット。12月2日朝の再取得失敗は上書きせず、保存済み値を市場日付きで使用。"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1065,7 +1069,7 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-01",
-      "report_target_market_date": "2026-11-30",
+      "report_target_market_date": "2026-12-01",
       "sector_market_date": "2026-12-01",
       "stock_market_date": "2026-12-01",
       "benchmark_market_date": "2026-12-01",
@@ -1074,8 +1078,8 @@
     }
   },
   "market_regime": {
-    "headline": "主要指数がそろって上昇",
-    "headline_reason": "日経平均型ETF +0.58%、TOPIX連動ETF +0.76%",
+    "headline": "日経・TOPIX上昇、市場幅改善",
+    "headline_reason": "日経+0.47%、TOPIX+0.68%、プライム値上がり1,033対値下がり467",
     "scoreboard": [
       {
         "label": "日経平均型ETF",
@@ -1820,19 +1824,21 @@
     }
   ],
   "morning_summary": {
-    "stance": "主要指数がそろって上昇",
-    "reason": "日経平均型ETF +0.58%、TOPIX連動ETF +0.76%",
+    "stance": "主要指数と市場幅が改善",
+    "reason": "日経+0.47%、TOPIX+0.68%、プライム値上がり優勢",
     "tailwinds": [
-      "米国半導体株：追い風",
-      "米国大型ハイテク株：追い風"
+      "米SOX+4.71%",
+      "日本Breadth改善",
+      "法人設備投資+5.4%"
     ],
     "headwinds": [
-      "米10年金利：高PER株に向かい風"
+      "米金利上昇リスク",
+      "日本電機・精密の前日相対劣後"
     ],
     "focus_sectors": [
-      "素材・化学",
-      "エネルギー資源",
-      "食品"
+      "半導体・電機",
+      "機械・資本財",
+      "素材・化学"
     ]
   },
   "methodology": {

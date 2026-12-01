@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T07:12:00+09:00",
-  "report_date": "2026-12-01",
+  "updated_at": "2026-12-02T07:08:00+09:00",
+  "report_date": "2026-12-02",
   "period_start": "2026-03-18",
-  "period_end": "2026-11-30",
+  "period_end": "2026-12-01",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-01",
-    "source_report_count": 8,
+    "latest_report_date": "2026-12-02",
+    "source_report_count": 9,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
   "headline": "市場の見方がどう変わったかを3つのテーマで確認",
@@ -236,6 +236,16 @@
           "source_ids": [
             "nov30-treasury"
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "強い実体指標と株高が同居",
+          "fact": "ISM55.4、JOLTS求人773.9万件。",
+          "market_impact": "米株上昇、債券利回り上昇は報道確認。公式同日金利値は未確認。",
+          "source_ids": [
+            "dec1-ism",
+            "dec1-jolts"
+          ]
         }
       ],
       "initial_view": {
@@ -243,14 +253,14 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-11-30",
-        "text": "米2年4.74%、10年4.93%、2s10s+19bp。"
+        "date": "2026-12-01",
+        "text": "ISM55.4、JOLTS求人773.9万件。"
       },
       "market_reaction": {
-        "date": "2026-11-30",
-        "text": "NASDAQ100・SOXは上昇したが小型株は横ばい。"
+        "date": "2026-12-01",
+        "text": "米株上昇、債券利回り上昇は報道確認。公式同日金利値は未確認。"
       },
-      "current_view": "政策金利経路への警戒が残る一方、半導体・大型成長株は耐えた。小型株への波及は未確認。",
+      "current_view": "景気底堅さと高金利リスクが同居。公式金利確認までは株価だけで政策織り込みを断定しない。",
       "japan_impact": "円安は輸出株に支援候補だが、米金利高は高PER株の評価を抑える。銀行には相対支援候補。",
       "counter_evidence": "米国は短縮取引で出来高・価格形成が通常日と異なる。米金利上昇が続き株式が反落すれば見方を修正する。",
       "source_ids": [
@@ -293,7 +303,9 @@
         "nov16-us-close",
         "nov19-fed",
         "nov27-us-treasury",
-        "nov30-treasury"
+        "nov30-treasury",
+        "dec1-ism",
+        "dec1-jolts"
       ]
     },
     {
@@ -591,6 +603,15 @@
           "source_ids": [
             "nov30-nikkei"
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "米半導体反発が加速",
+          "fact": "SOX+4.71%、NASDAQ100+1.69%。",
+          "market_impact": "VIX−12.30%だが日本電機・精密は前日相対劣後。",
+          "source_ids": [
+            "dec1-ism"
+          ]
         }
       ],
       "initial_view": {
@@ -598,14 +619,14 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-11-30",
-        "text": "SOX+2.74%、日経+2.32%。"
+        "date": "2026-12-01",
+        "text": "SOX+4.71%、NASDAQ100+1.69%。"
       },
       "market_reaction": {
-        "date": "2026-11-30",
-        "text": "Russell2000は+0.03%、東証プライムは値下がり優勢。"
+        "date": "2026-12-01",
+        "text": "VIX−12.30%だが日本電機・精密は前日相対劣後。"
       },
-      "current_view": "半導体の価格反発は継続したが、市場全体への広がりは後退。採算・評価選別の高ボラ局面が続く。",
+      "current_view": "AI反発は継続したが日米の時間差と業種内選別を確認。日本半導体の追随が次の条件。",
       "japan_impact": "電機・精密・機械に追い風候補。ただし日本は米取引前に既に大幅高で、一部織り込み済み。",
       "counter_evidence": "米金利上昇、米短縮取引、前週までの大幅変動。通常取引での追認が必要。",
       "source_ids": [
@@ -653,7 +674,8 @@
         "nov25-japan-close",
         "nov27-nikkei",
         "nov27-us-treasury",
-        "nov30-nikkei"
+        "nov30-nikkei",
+        "dec1-ism"
       ]
     },
     {
@@ -913,6 +935,16 @@
           "source_ids": [
             "nov30-boj-calendar"
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "日本市場幅が改善",
+          "fact": "日経+0.47%、TOPIX+0.68%、プライム値上がり優勢。",
+          "market_impact": "前日の集中相場からBreadth改善。",
+          "source_ids": [
+            "dec1-nikkei",
+            "dec1-mof"
+          ]
         }
       ],
       "initial_view": {
@@ -920,14 +952,14 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-11-30",
-        "text": "金融環境は緩和的とし、情勢に応じ政策金利を引き上げる基本方針。"
+        "date": "2026-12-01",
+        "text": "日経+0.47%、TOPIX+0.68%、プライム値上がり優勢。"
       },
       "market_reaction": {
-        "date": "2026-11-30",
-        "text": "発言と政策決定を分離し、円・金利・銀行・不動産で織り込みを確認する。"
+        "date": "2026-12-01",
+        "text": "前日の集中相場からBreadth改善。"
       },
-      "current_view": "追加利上げ方向は維持。12月会合の決定を予告したとは扱わず、市場価格の整合を確認する。",
+      "current_view": "日銀正常化観測を抱えながら市場幅は改善。円・国内金利・銀行の同時反応確認が必要。",
       "japan_impact": "銀行には支援候補、輸出・不動産・高PER株には逆風候補。講演前に方向を断定しない。",
       "counter_evidence": "コアコアは前月2.6%から2.5%へ減速し、ドル円は大きく円高になっていない。",
       "source_ids": [
@@ -975,24 +1007,13 @@
         "nov26-boj-tamura",
         "nov27-tokyo-cpi",
         "nov30-boj-calendar",
-        "nov30-boj"
+        "nov30-boj",
+        "dec1-nikkei",
+        "dec1-mof"
       ]
     }
   ],
-  "scenario_change_conditions": [
-    {
-      "condition": "指数集中",
-      "meaning": "高値更新とBreadth改善で再び広がり評価。"
-    },
-    {
-      "condition": "米金利",
-      "meaning": "2年低下と小型株追随で金利逆風を弱める。"
-    },
-    {
-      "condition": "日銀正常化",
-      "meaning": "4市場が整合すれば織り込み加速。"
-    }
-  ],
+  "scenario_change_conditions": [],
   "sources": [
     {
       "id": "fed-apr29",
@@ -1273,6 +1294,20 @@
       "publisher": "U.S. Department of the Treasury",
       "published_at": "2026-11-30",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+    },
+    {
+      "id": "dec1-ism",
+      "title": "ISM Manufacturing PMI November 2026",
+      "publisher": "ISM",
+      "published_at": "2026-12-01",
+      "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf"
+    },
+    {
+      "id": "dec1-jolts",
+      "title": "JOLTS October 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "published_at": "2026-12-01",
+      "url": "https://www.bls.gov/news.release/jolts.htm"
     },
     {
       "id": "ai-apr16",
@@ -1714,6 +1749,20 @@
       "publisher": "Bank of Japan",
       "published_at": "2026-11-30",
       "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm"
+    },
+    {
+      "id": "dec1-nikkei",
+      "title": "日経平均 2026-12-01 日次サマリー",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-01",
+      "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12012026&idx=nk225"
+    },
+    {
+      "id": "dec1-mof",
+      "title": "法人企業統計 令和8年7-9月期",
+      "publisher": "財務省",
+      "published_at": "2026-12-01",
+      "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf"
     }
   ]
 }

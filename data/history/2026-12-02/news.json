@@ -1,0 +1,164 @@
+{
+  "report_date": "2026-12-02",
+  "target_market_date": "2026-12-01",
+  "updated_at": "2026-12-02T07:08:00+09:00",
+  "publication_mode": "verified_news",
+  "coverage_status": "partial",
+  "coverage_note": "一次資料を実読できた4件のみ。市場反応は別に確認できた範囲だけ記載し、国内全開示・評価変更の網羅調査ではない。",
+  "articles": [
+    {
+      "id": "dec1-nikkei",
+      "title": "日経平均60,355.85円、0.47%高",
+      "published_date": "2026-12-01",
+      "verified_at": "2026-12-02T07:08:00+09:00",
+      "source_type": "primary",
+      "publisher": "Nikkei Indexes",
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12012026&idx=nk225",
+      "verification_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12012026&idx=nk225",
+      "verification_status": "PASS",
+      "fact": "日経平均は285.10円高の60,355.85円。165上昇・59下落・1変わらず。",
+      "analysis": "TOPIXとプライムBreadthを併せ、市場幅改善を確認する。",
+      "limitations": "材料別寄与は公式指数だけで断定しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・公表日を一次資料で照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "公表日・対象市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "市場反応・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec1-ism",
+      "title": "米ISM製造業PMIは55.4",
+      "published_date": "2026-12-01",
+      "verified_at": "2026-12-02T07:08:00+09:00",
+      "source_type": "primary",
+      "publisher": "Institute for Supply Management",
+      "source_url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
+      "verification_url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
+      "verification_status": "PASS",
+      "fact": "11月PMI55.4、新規受注56.9、雇用54.2、価格70.2。",
+      "analysis": "製造業拡大と価格圧力の低下を同時確認。",
+      "limitations": "株・金利への単独寄与は断定しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・公表日を一次資料で照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "公表日・対象市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "市場反応・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec1-jolts",
+      "title": "米10月求人は773.9万件",
+      "published_date": "2026-12-01",
+      "verified_at": "2026-12-02T07:08:00+09:00",
+      "source_type": "primary",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/jolts.htm",
+      "verification_url": "https://www.bls.gov/news.release/jolts.htm",
+      "verification_status": "PASS",
+      "fact": "10月求人773.9万件、9月は752.5万件へ改定。採用540万、離職520万は小幅変化。",
+      "analysis": "労働需要の急減速は確認されず。",
+      "limitations": "速報値で後日改定あり。株・金利への寄与はISMと分離不能。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・公表日を一次資料で照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "公表日・対象市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "市場反応・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec1-mof",
+      "title": "法人企業統計、経常利益+12.0%・設備投資+5.4%",
+      "published_date": "2026-12-01",
+      "verified_at": "2026-12-02T07:08:00+09:00",
+      "source_type": "primary",
+      "publisher": "財務省",
+      "source_url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf",
+      "verification_url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf",
+      "verification_status": "PASS",
+      "fact": "金融・保険を除く7〜9月期経常利益は全体+12.0%、製造+46.1%、非製造−7.5%。設備投資+5.4%。",
+      "analysis": "製造業優位と投資継続を確認。非製造業へ一律外挿しない。",
+      "limitations": "四半期・標本統計であり、個別企業株価反応を示さない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・公表日を一次資料で照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "公表日・対象市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "市場反応・網羅性の限界を明示。"
+        }
+      }
+    }
+  ],
+  "collected_at": "2026-12-02T07:08:00+09:00",
+  "edition": "live"
+}

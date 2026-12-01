@@ -2,28 +2,32 @@
   "version": "1.0",
   "description": "確認済み一次資料の表示設定",
   "items": {
-    "nov30-nikkei": {
+    "dec1-nikkei": {
       "primary_page": "japan",
       "priority": 100,
       "attention_points": [
-        "日経+2.32%",
-        "6万円回復"
+        "日経平均60,355.85円、0.47%高"
       ]
     },
-    "nov30-boj": {
-      "primary_page": "japan",
+    "dec1-ism": {
+      "primary_page": "world",
       "priority": 95,
       "attention_points": [
-        "追加利上げ方向",
-        "決定ではない"
+        "米ISM製造業PMIは55.4"
       ]
     },
-    "nov30-treasury": {
+    "dec1-jolts": {
       "primary_page": "world",
       "priority": 90,
       "attention_points": [
-        "2年+5bp",
-        "10年−1bp"
+        "米10月求人は773.9万件"
+      ]
+    },
+    "dec1-mof": {
+      "primary_page": "japan",
+      "priority": 85,
+      "attention_points": [
+        "法人企業統計、経常利益+12.0%・設備投資+5.4%"
       ]
     }
   }

@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updated_at": "2026-12-02T07:08:00+09:00",
-  "report_date": "2026-12-02",
+  "updated_at": "2026-12-03T07:02:00+09:00",
+  "report_date": "2026-12-03",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-01",
+  "period_end": "2026-12-02",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-02",
-    "source_report_count": 9,
+    "latest_report_date": "2026-12-03",
+    "source_report_count": 10,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
   "headline": "市場の見方がどう変わったかを3つのテーマで確認",
@@ -246,6 +246,15 @@
             "dec1-ism",
             "dec1-jolts"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "金利上昇報道と株式ローテーション",
+          "fact": "米株は半導体安、ダウ・小型上昇。12月2日公式金利値は未確認。",
+          "market_impact": "高PER株劣後、VIX低下。",
+          "source_ids": [
+            "dec2-ism-schedule"
+          ]
         }
       ],
       "initial_view": {
@@ -253,14 +262,14 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-01",
-        "text": "ISM55.4、JOLTS求人773.9万件。"
+        "date": "2026-12-02",
+        "text": "米株は半導体安、ダウ・小型上昇。12月2日公式金利値は未確認。"
       },
       "market_reaction": {
-        "date": "2026-12-01",
-        "text": "米株上昇、債券利回り上昇は報道確認。公式同日金利値は未確認。"
+        "date": "2026-12-02",
+        "text": "高PER株劣後、VIX低下。"
       },
-      "current_view": "景気底堅さと高金利リスクが同居。公式金利確認までは株価だけで政策織り込みを断定しない。",
+      "current_view": "ISMサービス・雇用統計前。異時点金利を補完せず、価格反応を条件付きで評価。",
       "japan_impact": "円安は輸出株に支援候補だが、米金利高は高PER株の評価を抑える。銀行には相対支援候補。",
       "counter_evidence": "11月27日の米国株は短縮取引だったが、12月1日は通常取引でも株高を確認。米金利上昇が続き株式が反落すれば見方を修正する。",
       "source_ids": [
@@ -305,7 +314,8 @@
         "nov27-us-treasury",
         "nov30-treasury",
         "dec1-ism",
-        "dec1-jolts"
+        "dec1-jolts",
+        "dec2-ism-schedule"
       ]
     },
     {
@@ -612,6 +622,16 @@
           "source_ids": [
             "dec1-ism"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "NVIDIA政策論点で半導体反落",
+          "fact": "SOX−2.59%、NVIDIA安。米議会要請と会社回答を確認。",
+          "market_impact": "ダウ・Russell・市場幅は上昇し、全面安ではない。",
+          "source_ids": [
+            "dec2-nvidia-letter",
+            "dec2-nvidia-response"
+          ]
         }
       ],
       "initial_view": {
@@ -619,14 +639,14 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-01",
-        "text": "SOX+4.71%、NASDAQ100+1.69%。"
+        "date": "2026-12-02",
+        "text": "SOX−2.59%、NVIDIA安。米議会要請と会社回答を確認。"
       },
       "market_reaction": {
-        "date": "2026-12-01",
-        "text": "VIX−12.30%だが日本電機・精密は前日相対劣後。"
+        "date": "2026-12-02",
+        "text": "ダウ・Russell・市場幅は上昇し、全面安ではない。"
       },
-      "current_view": "AI反発は継続したが日米の時間差と業種内選別を確認。日本半導体の追随が次の条件。",
+      "current_view": "AI需要テーマは維持しつつ、政策・輸出規制と高金利による業種内選別を重視。",
       "japan_impact": "電機・精密・機械に追い風候補。ただし日本は米取引前に既に大幅高で、一部織り込み済み。",
       "counter_evidence": "11月27日の短縮取引後、12月1日の通常取引でも反発を確認。ただし米金利上昇と前週までの大幅変動が反証候補で、持続性の追認が必要。",
       "source_ids": [
@@ -675,7 +695,9 @@
         "nov27-nikkei",
         "nov27-us-treasury",
         "nov30-nikkei",
-        "dec1-ism"
+        "dec1-ism",
+        "dec2-nvidia-letter",
+        "dec2-nvidia-response"
       ]
     },
     {
@@ -945,6 +967,15 @@
             "dec1-nikkei",
             "dec1-mof"
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "日本株は上昇維持も高値から失速",
+          "fact": "日経+0.46%、TOPIX+0.31%、グロース250+1.79%。",
+          "market_impact": "プライム値上がり優勢だが、日経は一時+2.33%から失速。",
+          "source_ids": [
+            "dec2-nikkei"
+          ]
         }
       ],
       "initial_view": {
@@ -952,14 +983,14 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-01",
-        "text": "日経+0.47%、TOPIX+0.68%、プライム値上がり優勢。"
+        "date": "2026-12-02",
+        "text": "日経+0.46%、TOPIX+0.31%、グロース250+1.79%。"
       },
       "market_reaction": {
-        "date": "2026-12-01",
-        "text": "前日の集中相場からBreadth改善。"
+        "date": "2026-12-02",
+        "text": "プライム値上がり優勢だが、日経は一時+2.33%から失速。"
       },
-      "current_view": "日銀正常化観測を抱えながら市場幅は改善。円・国内金利・銀行の同時反応確認が必要。",
+      "current_view": "高値圏の選別。米SOX安後もTOPIX・Breadthが維持されるかを確認。",
       "japan_impact": "銀行には支援候補、輸出・不動産・高PER株には逆風候補。講演前に方向を断定しない。",
       "counter_evidence": "コアコアは前月2.6%から2.5%へ減速し、ドル円は大きく円高になっていない。",
       "source_ids": [
@@ -1009,7 +1040,8 @@
         "nov30-boj-calendar",
         "nov30-boj",
         "dec1-nikkei",
-        "dec1-mof"
+        "dec1-mof",
+        "dec2-nikkei"
       ]
     }
   ],
@@ -1310,6 +1342,13 @@
       "url": "https://www.bls.gov/news.release/jolts.htm"
     },
     {
+      "id": "dec2-ism-schedule",
+      "title": "ISM Report On Business schedule",
+      "publisher": "ISM",
+      "published_at": "2026-12-02",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -1497,6 +1536,20 @@
       "publisher": "Nikkei Indexes",
       "published_at": "2026-11-30",
       "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261130&idx=nk225"
+    },
+    {
+      "id": "dec2-nvidia-letter",
+      "title": "NVIDIA oversight letter",
+      "publisher": "U.S. House Select Committee on the CCP",
+      "published_at": "2026-12-02",
+      "url": "https://democrats-selectcommitteeontheccp.house.gov/media/letters/"
+    },
+    {
+      "id": "dec2-nvidia-response",
+      "title": "NVIDIA response",
+      "publisher": "NVIDIA",
+      "published_at": "2026-12-02",
+      "url": "https://blogs.nvidia.com/"
     },
     {
       "id": "boj-apr28",
@@ -1763,6 +1816,13 @@
       "publisher": "財務省",
       "published_at": "2026-12-01",
       "url": "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf"
+    },
+    {
+      "id": "dec2-nikkei",
+      "title": "日経平均 2026-12-02 日次サマリー",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-02",
+      "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12022026&idx=nk225"
     }
   ]
 }

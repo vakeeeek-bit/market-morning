@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03 03:18:23",
+  "updated_at": "2026-12-03 06:48:03",
   "timezone": "Asia/Tokyo",
-  "source": "Yahoo Finance via yfinance for market closes; FRED DGS2/DGS10 for US Treasury yields",
+  "source": "Yahoo Finance via yfinance for market closes; Nikkei Indexes and JPX for Japan cash indexes; U.S. Treasury/FRED for dated Treasury observations",
   "notes": {
     "basis": "priceは各tickerの取得可能な最新日足Close。market_dateを必ず併記し、取引中値や日中高値として扱わない",
     "topix": "TOPIXそのものではなく1306.T（TOPIX連動ETF）を参考値として使用",
@@ -10,96 +10,98 @@
     "us10y": "米10年債利回りはFRED DGS10を使用",
     "us2y": "米2年債利回りはFRED DGS2を使用",
     "us_2s10s": "同じFRED公表日のDGS10 - DGS2。基準日が一致しない場合は算出しない",
-    "vix": "^VIXをVIX指数として使用"
+    "vix": "^VIXをVIX指数として使用",
+    "nikkei225": "Nikkei Indexes 2026-12-02 official close",
+    "topix_cash": "JPX 2026-12-02 official close; 1306.T remains a separately labelled ETF reference"
   },
   "markets": {
     "sp500": {
       "name": "S&P500",
       "ticker": "^GSPC",
-      "price": 7404.2002,
-      "previous": 7344.73,
-      "change": 59.4702,
-      "change_pct": 0.81,
+      "price": 7401.2598,
+      "previous": 7404.2002,
+      "change": -2.9404,
+      "change_pct": -0.04,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "nasdaq": {
       "name": "NASDAQ総合",
       "ticker": "^IXIC",
-      "price": 24800.0508,
-      "previous": 24479.2109,
-      "change": 320.8398,
-      "change_pct": 1.31,
+      "price": 24689.0117,
+      "previous": 24800.0508,
+      "change": -111.0391,
+      "change_pct": -0.45,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "nasdaq100": {
       "name": "NASDAQ100",
       "ticker": "^NDX",
-      "price": 27523.7695,
-      "previous": 27065.4297,
-      "change": 458.3398,
-      "change_pct": 1.69,
+      "price": 27367.5547,
+      "previous": 27523.7695,
+      "change": -156.2148,
+      "change_pct": -0.57,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sox": {
       "name": "PHLX半導体株指数（SOX）",
       "ticker": "^SOX",
-      "price": 9883.1904,
-      "previous": 9438.71,
-      "change": 444.4805,
-      "change_pct": 4.71,
+      "price": 9626.7979,
+      "previous": 9883.1904,
+      "change": -256.3926,
+      "change_pct": -2.59,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "dow": {
       "name": "NYダウ",
       "ticker": "^DJI",
-      "price": 50935.3281,
-      "previous": 50823.7305,
-      "change": 111.5977,
-      "change_pct": 0.22,
+      "price": 51257.3203,
+      "previous": 50935.3281,
+      "change": 321.9922,
+      "change_pct": 0.63,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "russell2000": {
       "name": "Russell2000",
       "ticker": "^RUT",
-      "price": 2766.0601,
-      "previous": 2751.26,
-      "change": 14.8,
-      "change_pct": 0.54,
+      "price": 2781.239,
+      "previous": 2766.0601,
+      "change": 15.179,
+      "change_pct": 0.55,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "nikkei225": {
       "name": "日経225",
-      "ticker": "^N225",
-      "price": 60355.8516,
-      "previous": 60070.75,
-      "change": 285.1016,
-      "change_pct": 0.47,
+      "ticker": "NIKKEI:225",
+      "price": 60632.73,
+      "previous": 60355.85,
+      "change": 276.88,
+      "change_pct": 0.46,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "topix": {
       "name": "TOPIX参考（1306 ETF）",
       "ticker": "1306.T",
-      "price": 411.0,
-      "previous": 407.9,
-      "change": 3.1,
-      "change_pct": 0.76,
+      "price": 411.9,
+      "previous": 411.0,
+      "change": 0.9,
+      "change_pct": 0.22,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "dxy": {
       "name": "DXY",
@@ -137,146 +139,146 @@
     "us10y": {
       "name": "米10年債利回り",
       "ticker": "FRED:DGS10",
-      "price": 4.93,
-      "previous": 4.94,
-      "change": -0.01,
-      "change_pct": -0.2,
+      "price": 5.06,
+      "previous": 4.93,
+      "change": 0.13,
+      "change_pct": 2.64,
       "status": "取得成功",
-      "market_date": "2026-11-30",
-      "previous_market_date": "2026-11-27",
-      "stale_reason": "FRED公表値は米株の市場日より1営業日古い。DGS2とDGS10は同一公表日のためスプレッドを算出するが、米株2026-12-01と同日時点のカーブとは扱わない"
+      "market_date": "2026-12-01",
+      "previous_market_date": "2026-11-30",
+      "stale_reason": "FRED公表値は米株の市場日より1営業日古い。DGS2とDGS10は同一公表日のためスプレッドを算出するが、米株2026-12-02と同日時点のカーブとは扱わない"
     },
     "vix": {
       "name": "VIX",
       "ticker": "^VIX",
-      "price": 19.26,
-      "previous": 21.96,
-      "change": -2.7,
-      "change_pct": -12.3,
+      "price": 18.38,
+      "previous": 19.26,
+      "change": -0.88,
+      "change_pct": -4.57,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xlc": {
       "name": "米コミュニケーション・サービス（XLC）",
       "ticker": "XLC",
-      "price": 110.89,
-      "previous": 109.26,
-      "change": 1.63,
-      "change_pct": 1.49,
+      "price": 110.57,
+      "previous": 110.89,
+      "change": -0.32,
+      "change_pct": -0.29,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xly": {
       "name": "米一般消費財（XLY）",
       "ticker": "XLY",
-      "price": 121.41,
-      "previous": 120.29,
-      "change": 1.12,
-      "change_pct": 0.93,
+      "price": 121.36,
+      "previous": 121.41,
+      "change": -0.05,
+      "change_pct": -0.04,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xlp": {
       "name": "米生活必需品（XLP）",
       "ticker": "XLP",
-      "price": 90.52,
-      "previous": 91.21,
-      "change": -0.69,
-      "change_pct": -0.76,
+      "price": 91.67,
+      "previous": 90.52,
+      "change": 1.15,
+      "change_pct": 1.27,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xle": {
       "name": "米エネルギー（XLE）",
       "ticker": "XLE",
-      "price": 63.09,
-      "previous": 62.22,
-      "change": 0.87,
-      "change_pct": 1.4,
+      "price": 63.64,
+      "previous": 63.09,
+      "change": 0.55,
+      "change_pct": 0.87,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xlf": {
       "name": "米金融（XLF）",
       "ticker": "XLF",
-      "price": 56.84,
-      "previous": 56.87,
-      "change": -0.03,
-      "change_pct": -0.05,
+      "price": 57.21,
+      "previous": 56.84,
+      "change": 0.37,
+      "change_pct": 0.65,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xlv": {
       "name": "米ヘルスケア（XLV）",
       "ticker": "XLV",
-      "price": 180.79,
-      "previous": 183.3,
-      "change": -2.51,
-      "change_pct": -1.37,
+      "price": 183.84,
+      "previous": 180.79,
+      "change": 3.05,
+      "change_pct": 1.69,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xli": {
       "name": "米資本財（XLI）",
       "ticker": "XLI",
-      "price": 170.02,
-      "previous": 166.95,
-      "change": 3.07,
-      "change_pct": 1.84,
+      "price": 170.88,
+      "previous": 170.02,
+      "change": 0.86,
+      "change_pct": 0.51,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xlb": {
       "name": "米素材（XLB）",
       "ticker": "XLB",
-      "price": 51.7,
-      "previous": 51.84,
+      "price": 51.56,
+      "previous": 51.7,
       "change": -0.14,
       "change_pct": -0.27,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xlre": {
       "name": "米不動産（XLRE）",
       "ticker": "XLRE",
-      "price": 43.56,
-      "previous": 43.69,
-      "change": -0.13,
-      "change_pct": -0.3,
+      "price": 43.79,
+      "previous": 43.56,
+      "change": 0.23,
+      "change_pct": 0.53,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xlk": {
       "name": "米情報技術（XLK）",
       "ticker": "XLK",
-      "price": 165.54,
-      "previous": 161.85,
-      "change": 3.69,
-      "change_pct": 2.28,
+      "price": 164.07,
+      "previous": 165.54,
+      "change": -1.47,
+      "change_pct": -0.89,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "sector_xlu": {
       "name": "米公益（XLU）",
       "ticker": "XLU",
-      "price": 43.89,
-      "previous": 43.56,
-      "change": 0.33,
-      "change_pct": 0.76,
+      "price": 44.5,
+      "previous": 43.89,
+      "change": 0.61,
+      "change_pct": 1.39,
       "status": "取得成功",
-      "market_date": "2026-12-01",
-      "previous_market_date": "2026-11-30"
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01"
     },
     "gold": {
       "name": "Gold",
@@ -363,28 +365,39 @@
     "us2y": {
       "name": "米2年債利回り",
       "ticker": "FRED:DGS2",
-      "price": 4.74,
-      "previous": 4.69,
-      "change": 0.05,
-      "change_pct": 1.07,
+      "price": 4.84,
+      "previous": 4.74,
+      "change": 0.1,
+      "change_pct": 2.11,
       "status": "取得成功",
-      "market_date": "2026-11-30",
-      "previous_market_date": "2026-11-27",
-      "stale_reason": "FRED公表値は米株の市場日より1営業日古い。DGS2とDGS10は同一公表日のためスプレッドを算出するが、米株2026-12-01と同日時点のカーブとは扱わない"
+      "market_date": "2026-12-01",
+      "previous_market_date": "2026-11-30",
+      "stale_reason": "FRED公表値は米株の市場日より1営業日古い。DGS2とDGS10は同一公表日のためスプレッドを算出するが、米株2026-12-02と同日時点のカーブとは扱わない"
+    },
+    "topix_cash": {
+      "name": "TOPIX",
+      "ticker": "JPX:TOPIX",
+      "price": 3917.1,
+      "previous": 3905.01,
+      "change": 12.09,
+      "change_pct": 0.31,
+      "market_date": "2026-12-02",
+      "previous_market_date": "2026-12-01",
+      "status": "取得成功"
     }
   },
   "derived": {
     "us_2s10s": {
       "name": "米2年-10年スプレッド",
-      "value_pct_point": 0.19,
-      "value_bp": 19.0,
-      "previous_pct_point": 0.25,
-      "previous_bp": 25.0,
-      "change_bp": -6.0,
+      "value_pct_point": 0.22,
+      "value_bp": 22.0,
+      "previous_pct_point": 0.19,
+      "previous_bp": 19.0,
+      "change_bp": 3.0,
       "curve": "順イールド",
       "status": "計算成功",
-      "market_date": "2026-11-30",
-      "previous_market_date": "2026-11-27",
+      "market_date": "2026-12-01",
+      "previous_market_date": "2026-11-30",
       "formula": "米10年債利回り - 米2年債利回り"
     }
   },
@@ -394,8 +407,11 @@
     "failed_count": 0,
     "success_rate_pct": 100.0,
     "failed_keys": [],
-    "publication_status": "PASS",
+    "publication_status": "QUALIFIED",
     "retrieval_attempts": [],
-    "limitations": []
+    "limitations": [
+      "米株・VIX・米業種ETF代理・日本現物指数は12月2日。米2年・10年、FX、商品、暗号資産は12月1日基準のため同時因果から除外。",
+      "Gold・Silver・WTI・Brentは先物ティッカーの限月を完全確認できず、商品依存の結論から除外。"
+    ]
   }
 }

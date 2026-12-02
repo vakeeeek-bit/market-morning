@@ -1,31 +1,31 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-02",
-  "target_market_date": "2026-12-01",
-  "updated_at": "2026-12-02T07:08:00+09:00",
-  "scope_note": "12月1日日米株・VIX、日本指数・Breadth、ISM、JOLTS、法人企業統計を確認。12月1日金利・FX・商品と非網羅個別材料は除外。",
+  "report_date": "2026-12-03",
+  "target_market_date": "2026-12-02",
+  "updated_at": "2026-12-03T07:02:00+09:00",
+  "scope_note": "12月2日日米株・VIX・米市場幅、日本指数・Breadth、NVIDIA議会論点、公式イベント日程を確認。異時点金利・FX・商品と非網羅個別材料は除外。",
   "research_coverage": {
     "status": "QUALIFIED",
     "directions": [
       {
         "id": "fixed_universe",
         "status": "PASS",
-        "evidence": "日米主要指数、VIX、米財務省2年・10年、DXY、USD/JPY、米11業種ETF代理を11月27日で確認。"
+        "evidence": "12月2日日米主要指数、VIX、米業種ETF代理、日本Breadthを確認。"
       },
       {
         "id": "cross_news",
         "status": "QUALIFIED",
-        "evidence": "日経指数、総務省CPI、米財務省、日銀・BLS・FRB日程の一次資料を実読。開示・評価変更は非網羅。"
+        "evidence": "米議会・NVIDIA・Nikkei・JPX・公式イベント日程を確認。国内開示・評価変更は非網羅。"
       },
       {
         "id": "reverse_from_anomalies",
         "status": "PASS",
-        "evidence": "SOX+4.69%、VIX−11.16%、日経+2.11%、米2年・10年+8bp/+9bpの同時進行を逆引き。"
+        "evidence": "SOX−2.59%とダウ・Russell・Breadth上昇の分岐を逆引き。"
       },
       {
         "id": "previous_day_change",
         "status": "PASS",
-        "evidence": "前回の自律反発・Breadth弱含みから、日米の広がりを伴う反発へ一段引き上げ。11月27日は短縮取引だったが12月1日は通常取引でも反発を確認。金利上昇リスクからトレンド転換の断定は保留。"
+        "evidence": "前日の半導体反発から反落へ更新し、市場幅の底堅さを反証として保持。"
       }
     ],
     "items": [
@@ -34,7 +34,7 @@
         "label": "米国・日本の指数と市場内部",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "12月1日日米株・VIX・日本Breadthを確認。米金利・FXは異時点として分離。",
+        "evidence": "12月2日日米株・VIX・日本指数・Breadthを確認。金利・FXは異時点として分離。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -45,28 +45,28 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "12月1日日米株・VIX・日本Breadthを確認。米金利・FXは異時点として分離。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "12月2日日米株・VIX・日本指数・Breadthを確認。金利・FXは異時点として分離。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "12月1日日米株・VIX・日本Breadthを確認。米金利・FXは異時点として分離。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "12月2日日米株・VIX・日本指数・Breadthを確認。金利・FXは異時点として分離。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "12月1日日米株・VIX・日本Breadthを確認。米金利・FXは異時点として分離。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "12月2日日米株・VIX・日本指数・Breadthを確認。金利・FXは異時点として分離。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "publication_use": "selected"
@@ -75,8 +75,8 @@
         "id": "japan_enrichment",
         "label": "日本17業種・34銘柄",
         "tier": "Required",
-        "status": "取得済",
-        "evidence": "12月1日付の17/17業種・34/34銘柄保存済み完全スナップショットを使用。朝の再取得失敗は上書きせず。",
+        "status": "十分調査したが取得不能",
+        "evidence": "12月2日再取得は8/17業種・23/34銘柄にとどまり不採用。12月1日履歴は当日強弱に使用しない。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -87,39 +87,39 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "12月1日付の17/17業種・34/34銘柄保存済み完全スナップショットを使用。朝の再取得失敗は上書きせず。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "12月2日再取得は8/17業種・23/34銘柄にとどまり不採用。12月1日履歴は当日強弱に使用しない。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "12月1日付の17/17業種・34/34銘柄保存済み完全スナップショットを使用。朝の再取得失敗は上書きせず。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "12月2日再取得は8/17業種・23/34銘柄にとどまり不採用。12月1日履歴は当日強弱に使用しない。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "12月1日付の17/17業種・34/34銘柄保存済み完全スナップショットを使用。朝の再取得失敗は上書きせず。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "12月2日再取得は8/17業種・23/34銘柄にとどまり不採用。12月1日履歴は当日強弱に使用しない。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
-        "publication_use": "selected",
-        "impact_if_unavailable": ""
+        "publication_use": "excluded",
+        "impact_if_unavailable": "当日業種・個別強弱の断定を除外。"
       },
       {
         "id": "policy_macro",
         "label": "政策・マクロ",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "ISM、JOLTS、法人企業統計、公式イベント日程を一次確認。",
+        "evidence": "米議会・NVIDIA、ISM・BLS・FRB・日銀公式日程を一次確認。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -130,28 +130,28 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "ISM、JOLTS、法人企業統計、公式イベント日程を一次確認。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "米議会・NVIDIA、ISM・BLS・FRB・日銀公式日程を一次確認。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "ISM、JOLTS、法人企業統計、公式イベント日程を一次確認。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "米議会・NVIDIA、ISM・BLS・FRB・日銀公式日程を一次確認。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
-            "result": "ISM、JOLTS、法人企業統計、公式イベント日程を一次確認。",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
+            "result": "米議会・NVIDIA、ISM・BLS・FRB・日銀公式日程を一次確認。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "publication_use": "selected"
@@ -173,28 +173,28 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
             "result": "公開範囲を確認したが証券会社原文と全件網羅性を確認できず、不掲載。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
             "result": "公開範囲を確認したが証券会社原文と全件網羅性を確認できず、不掲載。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
             "result": "公開範囲を確認したが証券会社原文と全件網羅性を確認できず、不掲載。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "publication_use": "excluded"
@@ -216,28 +216,28 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
             "result": "TDnet公開範囲を確認したが全適時開示の実読と株価反応確認を完了できず、個別株記事は不掲載。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
             "result": "TDnet公開範囲を確認したが全適時開示の実読と株価反応確認を完了できず、個別株記事は不掲載。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の一次資料・現行main・代替取得照合",
+            "method": "12月3日朝の一次資料・現行main・代替取得照合",
             "result": "TDnet公開範囲を確認したが全適時開示の実読と株価反応確認を完了できず、個別株記事は不掲載。",
             "source_urls": [
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "publication_use": "excluded"
@@ -248,166 +248,168 @@
     "status": "PASS",
     "materials": [
       {
-        "headline": "米半導体反発と強い指標",
+        "headline": "米半導体安と市場幅上昇が同居",
         "fact": {
-          "text": "米1日はS&P500+0.81%、NASDAQ総合+1.31%、NASDAQ100+1.69%、SOX+4.71%。VIXは19.26へ12.30%低下し、AI・半導体の反発が続いた一方、ダウ+0.22%、Russell2000+0.54%で上昇の中心は大型成長・半導体だった。 米11月ISM製造業PMIは55.4（10月55.5）、新規受注56.9、雇用54.2、価格70.2。10月JOLTS求人は773.9万件（9月752.5万件）で、強い実体指標と株高が同居した。",
+          "text": "米2日はS&P500−0.04%、NASDAQ総合−0.45%、NASDAQ100−0.57%、SOX−2.59%。一方、ダウ+0.63%、Russell2000+0.55%、S&P500構成の約3分の2が上昇し、指数横ばいの内側で大型テック・半導体からのローテーションが進んだ。",
           "source_urls": [
-            "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
-            "https://www.bls.gov/news.release/jolts.htm"
+            "https://apnews.com/hub/financial-markets"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "SOX+4.71%、NASDAQ100+1.69%、VIX−12.30%。報道では債券利回り上昇。",
+          "text": "SOX−2.59%、XLK−0.89%、ダウ+0.63%、Russell+0.55%、VIX−4.57%。",
           "assets_checked": [
             "米株",
             "VIX",
-            "米国債（定性）"
+            "米業種ETF代理"
           ]
         },
         "market_internals": {
-          "text": "大型成長・半導体優位、小型株も上昇したが相対劣後。"
+          "text": "S&P500構成の約3分の2上昇で全面安ではない。"
         },
         "market_pricing": {
           "status": "partially_priced",
-          "text": "AI反発と景気底堅さを株価が織り込む一方、金利上昇リスクが残る。"
+          "text": "NVIDIA固有不確実性と高金利を半導体が織り込む一方、他業種は相対耐性。"
         },
         "interpretation": {
-          "text": "広範なリスクオンだが半導体集中が強い。",
+          "text": "大型テックからのローテーション。",
           "confidence": "supported",
-          "evidence": "指数相対差とVIX。",
-          "uncertainty": "公式同日金利値。"
+          "evidence": "指数相対差・市場幅・VIX。",
+          "uncertainty": "材料別寄与率と12月2日公式金利。"
         },
         "japan_transmission": {
-          "economic_channel": "米AI株高→日本半導体心理→日経寄与",
+          "economic_channel": "米半導体安→日本半導体心理→日経寄与",
           "intermediate_reactions": [
             "VIX低下",
-            "Russell上昇も相対劣後"
+            "小型・ダウ上昇"
           ],
           "affected_sectors": [
             "半導体・電機",
-            "機械"
+            "金融・内需"
           ],
-          "pricing_in_japan": "米引けは日本1日引け後",
-          "assessment": "条件付き追い風"
+          "pricing_in_japan": "米引けは日本2日引け後",
+          "assessment": "半導体逆風、全面安は条件付き"
         },
         "counter_evidence": [
-          "強い指標後の金利上昇",
-          "米ディフェンシブ劣後"
+          "米市場幅上昇",
+          "VIX低下"
         ],
         "change_conditions": [
-          "日本半導体追随",
+          "日本半導体の相対下落",
           "TOPIX・Breadth維持"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "価格反応と材料寄与を分離。"
+        "conflict_resolution": "会社固有材料と市場全体を分離。"
       },
       {
-        "headline": "日本株はBreadth改善",
+        "headline": "日本株は上昇維持も高値から失速",
         "fact": {
-          "text": "日本1日は日経平均60,355.85円（+0.47%）、TOPIX3,905.01（+0.68%）。日経構成は165上昇・59下落・1変わらず、東証プライムも1,033上昇・467下落・52変わらずで、前日の集中相場からBreadthが改善した。",
+          "text": "日本2日は日経平均60,632.73円（+0.46%）、TOPIX3,917.10（+0.31%）、グロース250は+1.79%。日経は一時+2.33%から上げ幅を縮め、プライム948上昇・553下落で市場幅はプラスを維持した。",
           "source_urls": [
-            "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12012026&idx=nk225",
+            "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12022026&idx=nk225",
             "https://www.jpx.co.jp/markets/indices/realvalues/"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "日経+0.47%、TOPIX+0.68%、プライム値上がり優勢。",
+          "text": "日経+0.46%、TOPIX+0.31%、グロース250+1.79%。",
           "assets_checked": [
             "日経",
             "TOPIX",
+            "グロース250",
             "Breadth"
           ]
         },
         "market_internals": {
-          "text": "TOPIXが日経を上回り、前日の集中から改善。"
+          "text": "プライム値上がり優勢だが、日経は一時+2.33%から失速。"
         },
         "market_pricing": {
           "status": "partially_priced",
-          "text": "海外テック反発と国内業績を一部織り込み。"
+          "text": "前日の米SOX高を朝方に織り込んだ後、利益確定。"
         },
         "interpretation": {
-          "text": "市場幅改善で全面弱気を後退。",
+          "text": "高値圏で選別が強い。",
           "confidence": "supported",
-          "evidence": "指数差とBreadth。",
-          "uncertainty": "材料別寄与率。"
+          "evidence": "OHLC・指数・Breadth。",
+          "uncertainty": "材料別寄与。"
         },
         "japan_transmission": {
-          "economic_channel": "海外リスク選好→大型株・内需へ波及",
+          "economic_channel": "海外テック高→日本半導体買い→利益確定",
           "intermediate_reactions": [
-            "TOPIX優位",
-            "プライム値上がり優勢"
+            "日経高値",
+            "引け失速"
           ],
           "affected_sectors": [
-            "素材・化学",
-            "エネルギー資源",
-            "機械"
+            "半導体・電機",
+            "グロース"
           ],
-          "pricing_in_japan": "12月1日に反映",
-          "assessment": "確認済み（指数）、限定（業種ETF代理）"
+          "pricing_in_japan": "12月2日に反映",
+          "assessment": "上昇確認、持続性は条件付き"
         },
         "counter_evidence": [
-          "日本電機・精密は相対劣後"
+          "グロース250+1.79%",
+          "プライム値上がり優勢"
         ],
         "change_conditions": [
-          "TOPIX高値更新",
-          "プライム値上がり優勢継続"
+          "米SOX安後の半導体反応",
+          "TOPIX・Breadth維持"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "市場全体と業種代理を分離。"
+        "conflict_resolution": "終値上昇と日中失速を併記。"
       },
       {
-        "headline": "法人利益は製造・非製造で分岐",
+        "headline": "NVIDIA議会論点",
         "fact": {
-          "text": "財務省の7〜9月期法人企業統計は、金融・保険を除く経常利益が前年比+12.0%、製造業+46.1%、非製造業−7.5%、設備投資+5.4%。企業全体の利益増でも製造・非製造の差は大きい。",
+          "text": "米議会委員会はNVIDIAの対中半導体販売・輸出管理を巡り説明を要請し、会社は協力・法令順守方針を表明。",
           "source_urls": [
-            "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf"
+            "https://democrats-selectcommitteeontheccp.house.gov/media/letters/",
+            "https://blogs.nvidia.com/"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "日経・TOPIXは上昇したが統計単独寄与は未確認。",
+          "text": "NVIDIA安、SOX−2.59%。",
           "assets_checked": [
-            "日経",
-            "TOPIX"
+            "NVIDIA",
+            "SOX"
           ]
         },
         "market_internals": {
-          "text": "製造業利益+46.1%、非製造業−7.5%。"
+          "text": "ダウ・小型・市場幅は上昇し、会社・業種固有色が強い。"
         },
         "market_pricing": {
-          "status": "unknown",
-          "text": "業種別織り込み度は未確認。"
+          "status": "partially_priced",
+          "text": "政策・輸出不確実性を織り込み。"
         },
         "interpretation": {
-          "text": "設備投資関連の支援候補だが内需全般へ外挿しない。",
-          "confidence": "supported",
-          "evidence": "財務省統計。",
-          "uncertainty": "株価単独寄与。"
+          "text": "日本半導体への心理逆風。",
+          "confidence": "tentative",
+          "evidence": "一次資料と価格反応。",
+          "uncertainty": "因果寄与率、政策決定前。"
         },
         "japan_transmission": {
-          "economic_channel": "企業利益・設備投資→受注・設備需要→機械・FA",
+          "economic_channel": "米輸出管理不確実性→AI半導体評価→日本製造装置",
           "intermediate_reactions": [
-            "統計公表",
-            "株価は上昇"
+            "NVIDIA下落",
+            "SOX下落"
           ],
           "affected_sectors": [
-            "機械・FA",
-            "素材"
+            "半導体製造装置",
+            "電子部品"
           ],
-          "pricing_in_japan": "一部反映候補",
-          "assessment": "条件付き"
+          "pricing_in_japan": "米引けは日本2日引け後",
+          "assessment": "翌日逆風候補"
         },
         "counter_evidence": [
-          "非製造業利益は減少"
+          "会社は協力・法令順守を表明",
+          "米市場幅は上昇"
         ],
         "change_conditions": [
-          "設備受注・業績確認",
-          "関連業種の相対優位"
+          "追加政策決定",
+          "NVIDIA・SOX反発"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "全体・製造・非製造を分離。"
+        "conflict_resolution": "要請と決定を混同せず、会社回答を併記。"
       }
     ],
     "template_degradation_audit": {
@@ -418,43 +420,45 @@
       "conflicting_materials_compared": true,
       "transmission_explained": true,
       "observable_change_conditions": true,
-      "comparison_note": "日本は集中から市場幅改善、米国は半導体集中継続へ更新。"
+      "comparison_note": "米半導体反発から反落へ、日本は上昇維持も日中失速へ更新。"
     }
   },
   "counter_evidence_audit": {
     "status": "PASS",
     "conclusions": [
       {
-        "conclusion": "米株高は半導体集中を伴う",
+        "conclusion": "米国は全面リスクオフではない",
         "checks": [
-          "SOX+4.71%",
-          "Russell+0.54%",
-          "XLV−1.37%"
+          "ダウ+0.63%",
+          "Russell+0.55%",
+          "VIX−4.57%",
+          "S&P構成の約3分の2上昇"
         ],
-        "weighing": "指数相対差を使用。",
-        "uncertainty": "全銘柄Breadth未確認。",
+        "weighing": "指数相対差と市場幅を使用。",
+        "uncertainty": "全取引所Breadth未確認。",
         "result": "supported_with_limits"
       },
       {
-        "conclusion": "日本市場幅は改善",
+        "conclusion": "日本は上昇維持も日中失速",
         "checks": [
-          "日経+0.47%",
-          "TOPIX+0.68%",
-          "プライム1,033対467"
+          "日経+0.46%",
+          "TOPIX+0.31%",
+          "日経一時+2.33%"
         ],
-        "weighing": "指数と二次Breadthを照合。",
+        "weighing": "OHLCとBreadthを照合。",
         "uncertainty": "材料寄与。",
         "result": "supported"
       },
       {
-        "conclusion": "企業利益は製造業優位",
+        "conclusion": "NVIDIA材料は半導体逆風",
         "checks": [
-          "全体+12.0%",
-          "製造+46.1%",
-          "非製造−7.5%"
+          "議会要請",
+          "会社回答",
+          "NVIDIA安",
+          "SOX−2.59%"
         ],
-        "weighing": "業種差を維持。",
-        "uncertainty": "株価寄与。",
+        "weighing": "一次資料と価格反応を分離。",
+        "uncertainty": "単独寄与率。",
         "result": "supported_with_limits"
       }
     ]
@@ -470,65 +474,64 @@
     ],
     "relationships": [
       {
-        "combination": "米株高・半導体優位・VIX低下",
-        "explanation": "SOX+4.71%、NASDAQ100+1.69%、VIX−12.30%。",
+        "combination": "米半導体安・市場幅上昇・VIX低下",
+        "explanation": "SOX−2.59%、ダウ+0.63%、Russell+0.55%、S&P構成の約3分の2上昇、VIX−4.57%。",
         "unresolved": false
       },
       {
-        "combination": "強い米指標・債券利回り上昇",
-        "explanation": "APで利回り上昇を確認。公式12月1日2年・10年値は未確認。",
+        "combination": "米株・米金利",
+        "explanation": "12月1日2年4.84%、10年5.06%。12月2日株価との同時反応は定性報道のみ。",
         "unresolved": true,
-        "uncertainty": "公式金利数値未公表"
+        "uncertainty": "12月2日公式金利値未確認"
       },
       {
-        "combination": "日本株高・Breadth改善",
-        "explanation": "日経+0.47%、TOPIX+0.68%、プライム値上がり優勢。",
+        "combination": "日本株上昇・日中失速",
+        "explanation": "日経+0.46%、TOPIX+0.31%、日経は一時+2.33%。",
         "unresolved": false
       },
       {
         "combination": "FX・商品・暗号資産",
         "explanation": "異時点のため同時因果から除外。",
         "unresolved": true,
-        "uncertainty": "12月1日値未確認"
+        "uncertainty": "12月2日値未確認"
       }
     ]
   },
   "previous_day_change": {
     "status": "PASS",
-    "prior_view": "日米指数高だが半導体・大型株へ集中。",
+    "prior_view": "米半導体反発、日本Breadth改善。",
     "new_events": [
-      "米1日はS&P500+0.81%、NASDAQ総合+1.31%、NASDAQ100+1.69%、SOX+4.71%。VIXは19.26へ12.30%低下し、AI・半導体の反発が続いた一方、ダウ+0.22%、Russell2000+0.54%で上昇の中心は大型成長・半導体だった。",
-      "米11月ISM製造業PMIは55.4（10月55.5）、新規受注56.9、雇用54.2、価格70.2。10月JOLTS求人は773.9万件（9月752.5万件）で、強い実体指標と株高が同居した。",
-      "日本1日は日経平均60,355.85円（+0.47%）、TOPIX3,905.01（+0.68%）。日経構成は165上昇・59下落・1変わらず、東証プライムも1,033上昇・467下落・52変わらずで、前日の集中相場からBreadthが改善した。",
-      "財務省の7〜9月期法人企業統計は、金融・保険を除く経常利益が前年比+12.0%、製造業+46.1%、非製造業−7.5%、設備投資+5.4%。企業全体の利益増でも製造・非製造の差は大きい。"
+      "米2日はS&P500−0.04%、NASDAQ総合−0.45%、NASDAQ100−0.57%、SOX−2.59%。一方、ダウ+0.63%、Russell2000+0.55%、S&P500構成の約3分の2が上昇し、指数横ばいの内側で大型テック・半導体からのローテーションが進んだ。",
+      "NVIDIAを巡る議会の監督・対中輸出論点が同社株の重荷となり、SOXと情報技術ETFが下落した。ただし半導体安の全てを単一材料に帰属せず、金利上昇と利益確定を併記する。",
+      "日本2日は日経平均60,632.73円（+0.46%）、TOPIX3,917.10（+0.31%）、グロース250は+1.79%。日経は一時+2.33%から上げ幅を縮め、プライム948上昇・553下落で市場幅はプラスを維持した。"
     ],
     "changed": [
-      "日本プライムBreadthが値上がり優勢へ改善。",
-      "米SOX相対優位がさらに拡大。",
-      "ISM・JOLTSで実体指標の底堅さを確認。"
+      "SOXは+4.71%から−2.59%へ反転。",
+      "米市場幅は指数より底堅い。",
+      "日本は上昇維持も日中高値から失速。"
     ],
     "unchanged": [
-      "未確認の金利・FXを推測しない。",
-      "個別開示・評価変更を非網羅のまま断定しない。"
+      "異時点クロスアセットを推測補完しない。",
+      "非網羅個別材料を変更なしと断定しない。"
     ],
-    "japan_revision": "全面弱気を後退。半導体追随とTOPIX・Breadth持続を確認条件とする。"
+    "japan_revision": "半導体の一方向追随を撤回し、TOPIX・Breadthの相対耐性を確認条件とする。"
   },
   "source_quality": {
     "status": "PASS",
     "checks": [
       "Nikkei IndexesとJPXを実読。",
-      "ISM・BLS・財務省の一次資料を実読。",
-      "BLS・FRB・日銀の公式日程を確認。",
-      "株価市場反応はAPと現行取得値で照合。"
+      "米議会書簡とNVIDIA声明を実読。",
+      "ISM・BLS・FRB・日銀の公式日程を確認。",
+      "株価反応はAPと現行取得値で照合。"
     ]
   },
   "data_integrity": {
     "status": "QUALIFIED",
     "checks": [
-      "日米株・VIXは12月1日。",
-      "米金利・FX・商品・暗号資産は12月1日未確認として分離。",
-      "日本17業種・34銘柄は12月1日保存済み完全スナップショット。",
-      "ISM11月、JOLTS10月、法人統計7〜9月を公表日と分離。"
+      "日米株・VIX・米業種ETF代理は12月2日。",
+      "米2年・10年は12月1日同日値で差+22bp、12月2日株価との同時因果から除外。",
+      "FX・商品・暗号資産は12月1日で分離。",
+      "日本17業種・34銘柄は12月2日取得未完了で当日判断から除外。"
     ]
   },
   "quality_gates": {
@@ -544,42 +547,42 @@
   },
   "publication_decision": {
     "status": "QUALIFIED",
-    "decided_at": "2026-12-02T07:08:00+09:00",
-    "summary": "12月1日日米株、日本Breadth、ISM、JOLTS、法人企業統計を確認。異時点金利・FX・商品と非網羅個別材料を除外して公開。",
+    "decided_at": "2026-12-03T07:02:00+09:00",
+    "summary": "12月2日日米株・市場幅・NVIDIA一次資料・公式イベント日程を確認。異時点クロスアセットと未完了日本株詳細を除外して公開。",
     "components": {
       "ai_report": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-02T07:08:00+09:00",
+        "updated_at": "2026-12-03T07:02:00+09:00",
         "reason": "同日金利・FX・商品と非網羅個別材料を除外。"
       },
       "japan_stocks": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-02T07:08:00+09:00",
-        "reason": "指数・Breadth・保存済み17業種を使用、個別ニュースは非掲載。"
+        "updated_at": "2026-12-03T07:02:00+09:00",
+        "reason": "指数・Breadthを使用。当日業種・個別の不完全取得は除外。"
       },
       "world_market": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-02 06:51:51",
-        "reason": "12月1日米株・VIXは確認、同日金利・FXは未確認。"
+        "updated_at": "2026-12-03 06:48:03",
+        "reason": "12月2日米株・VIX・業種ETF代理は確認、金利・FXは12月1日。"
       },
       "japan_market": {
-        "status": "PASS",
-        "updated_at": "2026-12-01 20:56:48 JST",
-        "reason": "12月1日保存済み17/17業種・34/34銘柄。"
+        "status": "QUALIFIED",
+        "updated_at": "2026-12-03 03:18:30 JST",
+        "reason": "12月2日詳細取得未完了。12月1日完全スナップショットを履歴表示。"
       },
       "verified_news": {
         "status": "PASS",
-        "updated_at": "2026-12-02T07:08:00+09:00",
-        "reason": "一次資料実読済み4件。"
+        "updated_at": "2026-12-03T07:02:00+09:00",
+        "reason": "一次資料・公式指数実読済み4件。"
       }
     },
     "unresolved_items": [
       {
         "id": "contracts",
         "status": "QUALIFIED",
-        "missing": "Gold・Silver・WTI・Brent・Copperは11月30日先物スナップショットで、限月・12月1日終値を完全確認できず、商品に依存する結論から除外。",
+        "missing": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
         "impact": "商品・日経先物に依存する分析を除外。",
-        "last_checked_at": "2026-12-02T07:08:00+09:00",
+        "last_checked_at": "2026-12-03T07:02:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
@@ -589,22 +592,22 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "Gold・Silver・WTI・Brent・Copperは11月30日先物スナップショットで、限月・12月1日終値を完全確認できず、商品に依存する結論から除外。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "Gold・Silver・WTI・Brent・Copperは11月30日先物スナップショットで、限月・12月1日終値を完全確認できず、商品に依存する結論から除外。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "Gold・Silver・WTI・Brent・Copperは11月30日先物スナップショットで、限月・12月1日終値を完全確認できず、商品に依存する結論から除外。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "affected_components": [
@@ -620,9 +623,9 @@
       {
         "id": "coverage",
         "status": "QUALIFIED",
-        "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+        "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
         "impact": "網羅性を前提とする断定を除外。",
-        "last_checked_at": "2026-12-02T07:08:00+09:00",
+        "last_checked_at": "2026-12-03T07:02:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
@@ -632,22 +635,22 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "affected_components": [
@@ -665,7 +668,7 @@
         "status": "QUALIFIED",
         "missing": "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
         "impact": "添付v2との差分監査ができない。",
-        "last_checked_at": "2026-12-02T07:08:00+09:00",
+        "last_checked_at": "2026-12-03T07:02:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
@@ -675,22 +678,22 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
             "result": "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
             "result": "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
             "result": "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "affected_components": [
@@ -706,9 +709,9 @@
       {
         "id": "stale_cross_asset",
         "status": "QUALIFIED",
-        "missing": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月1日同日値を確認できず、11月30日以前の値を市場日付きで保持し、同時因果から除外。",
+        "missing": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
         "impact": "25日の株価と金利・為替・商品の同時反応を保留。",
-        "last_checked_at": "2026-12-02T07:08:00+09:00",
+        "last_checked_at": "2026-12-03T07:02:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
@@ -718,22 +721,22 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月1日同日値を確認できず、11月30日以前の値を市場日付きで保持し、同時因果から除外。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月1日同日値を確認できず、11月30日以前の値を市場日付きで保持し、同時因果から除外。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月1日同日値を確認できず、11月30日以前の値を市場日付きで保持し、同時因果から除外。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "affected_components": [
@@ -757,30 +760,33 @@
             "checked_at": "2026-12-02T07:08:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "日本17業種・34銘柄は12月1日付の保存済み完全スナップショットを使用。12月2日朝の再取得は8/17業種・13/34銘柄で失敗し、失敗結果で上書きしなかった。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "日本17業種・34銘柄は12月1日付の保存済み完全スナップショットを使用。12月2日朝の再取得は8/17業種・13/34銘柄で失敗し、失敗結果で上書きしなかった。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           },
           {
-            "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-            "result": "日本17業種・34銘柄は12月1日付の保存済み完全スナップショットを使用。12月2日朝の再取得は8/17業種・13/34銘柄で失敗し、失敗結果で上書きしなかった。",
+            "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。",
             "source_urls": [],
-            "checked_at": "2026-12-02T07:08:00+09:00"
+            "checked_at": "2026-12-03T07:02:00+09:00"
           }
         ],
         "first_seen_at": "2026-11-26T06:55:00+09:00",
-        "missing": "日本17業種・34銘柄は12月1日付の保存済み完全スナップショットを使用。12月2日朝の再取得は8/17業種・13/34銘柄で失敗し、失敗結果で上書きしなかった。",
-        "impact": "12月1日保存済み完全スナップショットを使用。朝の失敗結果は不採用。",
-        "last_checked_at": "2026-12-02T07:08:00+09:00",
+        "missing": "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。",
+        "impact": "12月2日当日の業種・個別強弱を除外。12月1日完全スナップショットは履歴として保持。",
+        "last_checked_at": "2026-12-03T07:02:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
-        "affected_components": [],
+        "affected_components": [
+          "japan_market",
+          "japan_stocks"
+        ],
         "excluded_claims": [
           "未確認項目に依存する断定"
         ],

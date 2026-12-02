@@ -1065,13 +1065,17 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-02",
-      "report_target_market_date": "2026-12-01",
+      "report_target_market_date": "2026-12-02",
       "sector_market_date": "2026-12-01",
       "stock_market_date": "2026-12-01",
       "benchmark_market_date": "2026-12-01",
       "aligned": false,
       "benchmark_aligned": true
-    }
+    },
+    "publication_status": "QUALIFIED",
+    "limitations": [
+      "12月2日再取得は8/17業種・23/34銘柄で不完全。12月1日完全スナップショットを履歴として保持。"
+    ]
   },
   "market_regime": {
     "headline": "主要指数がそろって上昇",

@@ -1,0 +1,184 @@
+{
+  "report_date": "2026-12-03",
+  "target_market_date": "2026-12-02",
+  "updated_at": "2026-12-03T07:02:00+09:00",
+  "report_type": "daily",
+  "japan_quick_view": {
+    "headline": "米SOX安は半導体に逆風、TOPIX・市場幅の耐性を確認",
+    "summary": "米2日はS&P500−0.04%、NASDAQ総合−0.45%、NASDAQ100−0.57%、SOX−2.59%。一方、ダウ+0.63%、Russell2000+0.55%、S&P500構成の約3分の2が上昇し、指数横ばいの内側で大型テック・半導体からのローテーションが進んだ。 NVIDIAを巡る議会の監督・対中輸出論点が同社株の重荷となり、SOXと情報技術ETFが下落した。ただし半導体安の全てを単一材料に帰属せず、金利上昇と利益確定を併記する。 日本2日は日経平均60,632.73円（+0.46%）、TOPIX3,917.10（+0.31%）、グロース250は+1.79%。日経は一時+2.33%から上げ幅を縮め、プライム948上昇・553下落で市場幅はプラスを維持した。",
+    "top_materials": [
+      "米2日はS&P500−0.04%、NASDAQ総合−0.45%、NASDAQ100−0.57%、SOX−2.59%。一方、ダウ+0.63%、Russell2000+0.55%、S&P500構成の約3分の2が上昇し、指数横ばいの内側で大型テック・半導体からのローテーションが進んだ。",
+      "NVIDIAを巡る議会の監督・対中輸出論点が同社株の重荷となり、SOXと情報技術ETFが下落した。ただし半導体安の全てを単一材料に帰属せず、金利上昇と利益確定を併記する。",
+      "日本2日は日経平均60,632.73円（+0.46%）、TOPIX3,917.10（+0.31%）、グロース250は+1.79%。日経は一時+2.33%から上げ幅を縮め、プライム948上昇・553下落で市場幅はプラスを維持した。",
+      "前回の『米半導体反発・日本Breadth改善』から、『米半導体反落でもダウ・小型株・米市場幅は底堅い、日本は高値圏で上げ幅縮小』へ修正。日本半導体には米SOX安が逆風だが、TOPIX・内需・小型の相対耐性が反証候補となる。",
+      "今後は12月4日00:00 JSTの米ISMサービス、12月4日22:30 JSTの米雇用統計、12月8〜9日米国現地のFOMCを確認。予想値は未確認で、予定を実績として扱わない。"
+    ],
+    "focus_sectors": [
+      "半導体・電機",
+      "金融",
+      "内需",
+      "中小型"
+    ],
+    "unpriced_materials": [
+      "米SOX−2.59%の日本株織り込み",
+      "ISMサービス・米雇用統計",
+      "12月2日米公式金利"
+    ],
+    "individual_news_review": {
+      "status": "partial",
+      "story_count": 0,
+      "scope": "確認済み国内企業固有材料は0件。全件網羅未完了であり『材料なし』とは扱わない"
+    }
+  },
+  "top_stories": [],
+  "important_stories": [],
+  "other_stories": [],
+  "data_quality": {
+    "overall": "QUALIFIED",
+    "missing": [
+      "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
+      "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
+      "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+      "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
+      "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。"
+    ],
+    "differences": [
+      "株価は12月2日、金利・FX・商品・暗号資産は12月1日。異時点を分離。"
+    ],
+    "excluded": [
+      "12月2日金利・FX・商品に依存する因果",
+      "未確認の国内全開示・評価変更",
+      "NVIDIA材料だけによるSOX全体の単独因果"
+    ],
+    "cautions": [
+      "日本業種・個別は12月1日履歴のみ。",
+      "米市場幅はAPのS&P500構成集計、日本Breadthは二次集計。"
+    ]
+  },
+  "analyst_rating_changes": {
+    "headline": "公開可能な評価変更は掲載せず",
+    "coverage_status": "十分調査したが取得不能",
+    "items": [],
+    "source_review": [
+      {
+        "name": "株探 公開ニュース",
+        "url": "https://kabutan.jp/news/",
+        "result": "公開範囲を確認したが証券会社原文・全件の網羅性を担保できず不掲載。",
+        "coverage": "無料公開範囲のみ。証券会社原文・全件は未確認。",
+        "freshness": "当日確認状況をJSONに記録",
+        "automation": "契約API未導入",
+        "rights": "確認できた事実だけを掲載"
+      }
+    ],
+    "summary": "証券会社原文と全件網羅性を確認できず、未確認を変更なしとせず除外。"
+  },
+  "sector_implications": [
+    {
+      "driver": "SOX−2.59%・XLK−0.89%",
+      "affected_sectors": [
+        "半導体・電機",
+        "高PER成長"
+      ],
+      "possible_impact": "寄り付き逆風候補。",
+      "confirmation_condition": "半導体がTOPIXを下回るか"
+    },
+    {
+      "driver": "ダウ・Russell2000・米Breadth上昇",
+      "affected_sectors": [
+        "金融",
+        "内需",
+        "中小型"
+      ],
+      "possible_impact": "全面安回避の支え候補。",
+      "confirmation_condition": "TOPIX・プライムBreadth維持"
+    },
+    {
+      "driver": "日本指数は上昇も高値から失速",
+      "affected_sectors": [
+        "指数寄与度上位",
+        "グロース"
+      ],
+      "possible_impact": "高値追いより選別。",
+      "confirmation_condition": "前場高値と引け値の関係、売買代金"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "ベース",
+      "conditions": "日本半導体は軟調でもTOPIX・Breadthが底堅く、VIXは低位。",
+      "impact_on_japan": "指数は高値圏でもみ合い、内需・金融・中小型へ選別。",
+      "strong_sectors": [
+        "内需",
+        "金融",
+        "中小型"
+      ],
+      "weak_sectors": [
+        "半導体・高PER"
+      ],
+      "invalidation": "TOPIX・Breadth悪化またはSOX急反発。"
+    },
+    {
+      "name": "上振れ",
+      "conditions": "SOX・NVIDIA反発、日本半導体も追随し、市場幅を維持。",
+      "impact_on_japan": "日経・TOPIXが再び高値を試す。",
+      "strong_sectors": [
+        "半導体・電機",
+        "機械"
+      ],
+      "weak_sectors": [],
+      "invalidation": "SOX続落または日本半導体逆行安。"
+    },
+    {
+      "name": "下振れ",
+      "conditions": "米金利上昇、SOX続落、TOPIX・Breadthも悪化。",
+      "impact_on_japan": "高PER・半導体から全面調整へ波及。",
+      "strong_sectors": [
+        "ディフェンシブ"
+      ],
+      "weak_sectors": [
+        "半導体・高PER",
+        "景気敏感"
+      ],
+      "invalidation": "VIX低下・Breadth改善・SOX反発。"
+    }
+  ],
+  "monitoring_points": [
+    {
+      "point": "日本半導体のSOX安織り込み",
+      "watch": "半導体製造装置、日経対TOPIX",
+      "change_condition": "半導体安でもTOPIX・Breadthが維持ならローテーション継続。半導体とTOPIXが同時安なら下振れ。"
+    },
+    {
+      "point": "米ローテーション",
+      "watch": "SOX、Russell2000、ダウ、VIX",
+      "change_condition": "小型・ダウ優位とVIX低下が続けば全面リスクオフ否定。SOX反発ならテック逆風を弱める。"
+    },
+    {
+      "point": "イベントでの金利再評価",
+      "watch": "ISMサービス、雇用統計、米2年・10年、USD/JPY",
+      "change_condition": "強い雇用・価格と金利上昇が同時なら高PER株の慎重度を上げる。"
+    }
+  ],
+  "source_notes": [
+    "Nikkei Indexes: https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12022026&idx=nk225",
+    "JPX TOPIX: https://www.jpx.co.jp/markets/indices/realvalues/",
+    "AP U.S. close: https://apnews.com/hub/financial-markets",
+    "U.S. House oversight letter: https://democrats-selectcommitteeontheccp.house.gov/media/letters/",
+    "NVIDIA statement: https://blogs.nvidia.com/"
+  ],
+  "publication_policy": {
+    "status": "QUALIFIED",
+    "mode": "exclude_unverified",
+    "updated_at": "2026-12-03T07:02:00+09:00",
+    "complete_gate": "PASS",
+    "copper_included": false,
+    "note": "12月2日日米株・市場幅と一次資料を公開。異時点クロスアセットと非網羅個別材料を除外。",
+    "missing_items": [
+      "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
+      "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
+      "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+      "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
+      "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。"
+    ]
+  }
+}

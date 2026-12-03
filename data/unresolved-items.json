@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T07:02:00+09:00",
-  "source_report_date": "2026-12-03",
+  "updated_at": "2026-12-04T06:55:00+09:00",
+  "source_report_date": "2026-12-04",
   "items": [
     {
       "id": "contracts",
       "status": "QUALIFIED",
-      "missing": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
-      "impact": "商品・日経先物に依存する分析を除外。",
-      "last_checked_at": "2026-12-03T07:02:00+09:00",
+      "missing": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
+      "impact": "商品・在庫・先物限月に依存する分析を除外。",
+      "last_checked_at": "2026-12-04T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -33,6 +33,30 @@
           "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
           "source_urls": [],
           "checked_at": "2026-12-03T07:02:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -50,7 +74,7 @@
       "status": "QUALIFIED",
       "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
       "impact": "網羅性を前提とする断定を除外。",
-      "last_checked_at": "2026-12-03T07:02:00+09:00",
+      "last_checked_at": "2026-12-04T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -76,6 +100,30 @@
           "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
           "source_urls": [],
           "checked_at": "2026-12-03T07:02:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -91,9 +139,9 @@
     {
       "id": "project_docs",
       "status": "QUALIFIED",
-      "missing": "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
+      "missing": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
       "impact": "添付v2との差分監査ができない。",
-      "last_checked_at": "2026-12-03T07:02:00+09:00",
+      "last_checked_at": "2026-12-04T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -119,6 +167,30 @@
           "result": "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
           "source_urls": [],
           "checked_at": "2026-12-03T07:02:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -134,9 +206,9 @@
     {
       "id": "stale_cross_asset",
       "status": "QUALIFIED",
-      "missing": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
-      "impact": "25日の株価と金利・為替・商品の同時反応を保留。",
-      "last_checked_at": "2026-12-03T07:02:00+09:00",
+      "missing": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は米株12月3日より1市場日古い12月2日値。市場日を表示し、米株との同時因果から除外。",
+      "impact": "12月3日米株と金利・為替・商品の同時反応を保留。",
+      "last_checked_at": "2026-12-04T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -162,6 +234,30 @@
           "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
           "source_urls": [],
           "checked_at": "2026-12-03T07:02:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は12月2日同日終値を確認できず、12月1日値を市場日付きで保持し、株価との同時因果から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は米株12月3日より1市場日古い12月2日値。市場日を表示し、米株との同時因果から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は米株12月3日より1市場日古い12月2日値。市場日を表示し、米株との同時因果から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は米株12月3日より1市場日古い12月2日値。市場日を表示し、米株との同時因果から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-04T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -173,49 +269,6 @@
       ],
       "excluded_from_publication": true,
       "first_seen_at": "2026-11-24T06:55:00+09:00"
-    },
-    {
-      "id": "japan_stock_coverage",
-      "status": "QUALIFIED",
-      "attempts": [
-        {
-          "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "日本17業種・34銘柄は12月1日付の保存済み完全スナップショットを使用。12月2日朝の再取得は8/17業種・13/34銘柄で失敗し、失敗結果で上書きしなかった。",
-          "source_urls": [],
-          "checked_at": "2026-12-02T07:08:00+09:00"
-        },
-        {
-          "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。",
-          "source_urls": [],
-          "checked_at": "2026-12-03T07:02:00+09:00"
-        },
-        {
-          "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。",
-          "source_urls": [],
-          "checked_at": "2026-12-03T07:02:00+09:00"
-        },
-        {
-          "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。",
-          "source_urls": [],
-          "checked_at": "2026-12-03T07:02:00+09:00"
-        }
-      ],
-      "first_seen_at": "2026-11-26T06:55:00+09:00",
-      "missing": "日本17業種・34銘柄の12月2日再取得は8/17業種・23/34銘柄にとどまったため不採用。12月1日完全スナップショットを履歴として保持し、12月2日の業種・個別強弱には使用しない。",
-      "impact": "12月2日当日の業種・個別強弱を除外。12月1日完全スナップショットは履歴として保持。",
-      "last_checked_at": "2026-12-03T07:02:00+09:00",
-      "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
-      "affected_components": [
-        "japan_market",
-        "japan_stocks"
-      ],
-      "excluded_claims": [
-        "未確認項目に依存する断定"
-      ],
-      "excluded_from_publication": true
     }
   ]
 }

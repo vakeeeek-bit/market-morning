@@ -1,11 +1,11 @@
 {
   "updated_at": "2026-12-03 17:18:21 JST",
   "market_date": "2026-12-03",
-  "data_phase": "大引け後",
+  "data_phase": "データ異常・検証保留",
   "data_state": {
-    "kind": "normal",
-    "label": "通常取引日",
-    "message": "取引日データを正常取得"
+    "kind": "data_error",
+    "label": "データ異常",
+    "message": "取得日の不一致により、2026-12-03の整合済み保存データを表示"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1034,20 +1034,20 @@
     "market_date": "2026-12-03",
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "対象なし",
+    "status": "判定保留",
     "checks": [],
     "previous_condition": "米SOX−2.59%の日本株織り込み / ISMサービス・米雇用統計 / 12月2日米公式金利",
     "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "鉄鋼・非鉄 +5.12% / 電機・精密 +4.54% / 機械 +3.40%",
+    "market_reaction": "日付不一致のため比較しません",
     "unexpected_gap": "比較対象なし",
     "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "修正対象なし",
+    "revision": "データ整合後に再検証",
     "today_watch": [
       "米SOX−2.59%の日本株織り込み",
       "ISMサービス・米雇用統計",
       "12月2日米公式金利"
     ],
-    "note": "的中・外れを採点するものではありません。前回の見方と実績の差から、今日の監視点を修正します。"
+    "note": "取得日の不一致により、2026-12-03の整合済み保存データを表示"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1056,12 +1056,11 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-03",
-      "report_target_market_date": "2026-12-02",
       "sector_market_date": "2026-12-03",
       "stock_market_date": "2026-12-03",
-      "benchmark_market_date": "2026-12-03",
+      "benchmark_market_date": null,
       "aligned": true,
-      "benchmark_aligned": true
+      "benchmark_aligned": false
     }
   },
   "market_regime": {
@@ -1192,10 +1191,10 @@
       "category": "海外株",
       "assessment": "向かい風",
       "status": "observed",
-      "market_value": 9626.7979,
+      "market_value": 9626.7998,
       "change_pct": -2.59,
       "transmission_path": "国内半導体関連の投資家心理に波及",
-      "reason": "PHLX半導体株指数（SOX） 9626.7979、前日比 -2.59%（2026-12-02）→ 国内半導体関連の投資家心理に波及",
+      "reason": "PHLX半導体株指数（SOX） 9626.7998、前日比 -2.59%（2026-12-02）→ 国内半導体関連の投資家心理に波及",
       "affected_sectors": [
         "電機・精密",
         "機械"
@@ -1214,24 +1213,24 @@
     {
       "driver": "ドル円",
       "category": "為替",
-      "assessment": "中立",
+      "assessment": "外需に追い風／輸入コストに向かい風",
       "status": "observed",
-      "market_value": 159.611,
-      "change_pct": 0.03,
+      "market_value": 160.71,
+      "change_pct": 0.69,
       "transmission_path": "輸出採算と輸入コストが変化",
-      "reason": "USD/JPY 159.611、前日比 +0.03%（2026-12-01）→ 輸出採算と輸入コストが変化",
+      "reason": "USD/JPY 160.71、前日比 +0.69%（2026-12-02）→ 輸出採算と輸入コストが変化",
       "affected_sectors": [
         "自動車・輸送機",
         "機械",
         "小売"
       ],
-      "market_date": "2026-12-01",
+      "market_date": "2026-12-02",
       "selection_factors": {
         "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 3,
         "影響業種数": 3,
         "ニュース重要度": 3,
-        "値動き": 1
+        "値動き": 2
       },
       "pricing_status": "同日または既反映の参考値",
       "change_condition": "為替が反転し、自動車・機械の相対方向も変われば見方を修正する"
@@ -1241,10 +1240,10 @@
       "category": "海外株",
       "assessment": "向かい風",
       "status": "observed",
-      "market_value": 27367.5547,
+      "market_value": 27367.5605,
       "change_pct": -0.57,
       "transmission_path": "国内グロース株の投資家心理に波及",
-      "reason": "NASDAQ100 27367.5547、前日比 -0.57%（2026-12-02）→ 国内グロース株の投資家心理に波及",
+      "reason": "NASDAQ100 27367.5605、前日比 -0.57%（2026-12-02）→ 国内グロース株の投資家心理に波及",
       "affected_sectors": [
         "電機・精密",
         "情報通信・サービス"
@@ -1814,7 +1813,7 @@
     "stance": "主要指数がそろって上昇",
     "reason": "日経平均型ETF +1.50%、TOPIX連動ETF +1.68%",
     "tailwinds": [
-      "明確な追い風は確認できず"
+      "ドル円：外需に追い風／輸入コストに向かい風"
     ],
     "headwinds": [
       "米10年金利：高PER株に向かい風",

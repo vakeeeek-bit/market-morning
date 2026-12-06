@@ -1,0 +1,164 @@
+{
+  "report_date": "2026-12-07",
+  "target_market_date": "2026-12-04",
+  "updated_at": "2026-12-07T06:55:00+09:00",
+  "publication_mode": "verified_news",
+  "coverage_status": "partial",
+  "coverage_note": "一次資料・公式指数を実読できた4件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
+  "articles": [
+    {
+      "id": "dec4-nikkei",
+      "title": "日経平均59,944.73円、2.70%安",
+      "published_date": "2026-12-04",
+      "publisher": "Nikkei Indexes",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261204&idx=nk225",
+      "fact": "日経平均は1,665.17円安の59,944.73円。高値62,157.84円、安値59,748.54円。",
+      "analysis": "17業種とTOPIXを併用し、半導体・景気敏感の下落と内需の相対耐性を評価。",
+      "limitations": "材料別寄与は指数だけで断定しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-07T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261204&idx=nk225",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec4-bls-jobs",
+      "title": "米11月雇用は6千人減、失業率4.0%",
+      "published_date": "2026-12-04",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/empsit.htm",
+      "fact": "非農業部門雇用者数−6,000人、失業率4.0%、平均時給前月比+0.2%。9月・10月は合計7.8万人下方改定。",
+      "analysis": "労働需要減速は金利低下要因だが、景気・利益懸念も増す。",
+      "limitations": "米株下落の単独原因とは断定しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-07T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.bls.gov/news.release/empsit.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec4-sox",
+      "title": "SOXは6.40%下落",
+      "published_date": "2026-12-04",
+      "publisher": "Nasdaq",
+      "source_url": "https://indexes.nasdaq.com/Index/Overview/SOX",
+      "fact": "SOXは9,362.48、前日比−639.81（−6.40%）。",
+      "analysis": "大型AI・半導体の集中調整が日本の半導体製造装置へ逆風候補。",
+      "limitations": "個別AI材料の寄与率は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-07T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://indexes.nasdaq.com/Index/Overview/SOX",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec6-ukmto",
+      "title": "UAE東方海域でタンカー攻撃が相次ぐ",
+      "published_date": "2026-12-06",
+      "publisher": "UK Maritime Trade Operations",
+      "source_url": "https://www.ukmto.org/recent-incidents",
+      "fact": "UKMTOは12月4〜6日にフジャイラ／ホール・ファッカーン沖などで複数のタンカーへの攻撃を公表。12月6日の事案では乗員は全員無事、環境影響なし。",
+      "analysis": "供給経路・保険料リスクは増えたが、月曜の価格反応を待つ。",
+      "limitations": "攻撃主体と市場反応は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-07T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.ukmto.org/recent-incidents",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    }
+  ],
+  "collected_at": "2026-12-07T06:55:00+09:00",
+  "edition": "live"
+}

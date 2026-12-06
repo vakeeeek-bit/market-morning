@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T06:55:00+09:00",
-  "source_report_date": "2026-12-04",
+  "updated_at": "2026-12-07T06:55:00+09:00",
+  "source_report_date": "2026-12-07",
   "items": [
     {
       "id": "contracts",
       "status": "QUALIFIED",
-      "missing": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
+      "missing": "Gold・Silver・WTI・Brent・Copperは12月4日値を取得したが先物限月を特定できず、商品・在庫に依存する断定から除外。",
       "impact": "商品・在庫・先物限月に依存する分析を除外。",
-      "last_checked_at": "2026-12-04T06:55:00+09:00",
+      "last_checked_at": "2026-12-07T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -57,6 +57,12 @@
           "result": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
           "source_urls": [],
           "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月7日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは12月4日値を取得したが先物限月を特定できず、商品・在庫に依存する断定から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-07T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -74,7 +80,7 @@
       "status": "QUALIFIED",
       "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
       "impact": "網羅性を前提とする断定を除外。",
-      "last_checked_at": "2026-12-04T06:55:00+09:00",
+      "last_checked_at": "2026-12-07T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -124,6 +130,12 @@
           "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
           "source_urls": [],
           "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月7日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-07T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -139,9 +151,9 @@
     {
       "id": "project_docs",
       "status": "QUALIFIED",
-      "missing": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
+      "missing": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
       "impact": "添付v2との差分監査ができない。",
-      "last_checked_at": "2026-12-04T06:55:00+09:00",
+      "last_checked_at": "2026-12-07T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -191,6 +203,12 @@
           "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainのスキーマ・検証・Actionsを適用。",
           "source_urls": [],
           "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月7日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-07T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -206,9 +224,9 @@
     {
       "id": "stale_cross_asset",
       "status": "QUALIFIED",
-      "missing": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は米株12月3日より1市場日古い12月2日値。市場日を表示し、米株との同時因果から除外。",
+      "missing": "米2年・10年債利回りは米株12月4日より1市場日古い12月3日値。FX・商品は12月4日、暗号資産は12月5日で、異時点を分離。",
       "impact": "12月3日米株と金利・為替・商品の同時反応を保留。",
-      "last_checked_at": "2026-12-04T06:55:00+09:00",
+      "last_checked_at": "2026-12-07T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -258,6 +276,12 @@
           "result": "米2年・10年債利回り、DXY、USD/JPY、EUR/USD、商品、暗号資産は米株12月3日より1市場日古い12月2日値。市場日を表示し、米株との同時因果から除外。",
           "source_urls": [],
           "checked_at": "2026-12-04T06:55:00+09:00"
+        },
+        {
+          "method": "12月7日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "米2年・10年債利回りは米株12月4日より1市場日古い12月3日値。FX・商品は12月4日、暗号資産は12月5日で、異時点を分離。",
+          "source_urls": [],
+          "checked_at": "2026-12-07T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -269,6 +293,33 @@
       ],
       "excluded_from_publication": true,
       "first_seen_at": "2026-11-24T06:55:00+09:00"
+    },
+    {
+      "id": "weekend_market_reaction",
+      "status": "QUALIFIED",
+      "missing": "12月4〜6日のUAE沖タンカー攻撃後の月曜現物・原油・為替反応は未確認。",
+      "impact": "地政学材料の価格への寄与と日本株影響を条件付き表現に限定。",
+      "last_checked_at": "2026-12-07T06:55:00+09:00",
+      "next_action": "12月7日の原油・海運・空運・保険・為替の初動を再確認。",
+      "attempts": [
+        {
+          "method": "UKMTO一次資料と週末市場日程の照合",
+          "result": "事実は確認、市場は休場中で反応未確認。",
+          "source_urls": [
+            "https://www.ukmto.org/recent-incidents"
+          ],
+          "checked_at": "2026-12-07T06:55:00+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report",
+        "japan_stocks"
+      ],
+      "excluded_claims": [
+        "週末事案が特定資産を動かしたとの断定"
+      ],
+      "excluded_from_publication": true,
+      "first_seen_at": "2026-12-07T06:55:00+09:00"
     }
   ]
 }

@@ -1033,30 +1033,34 @@
   "scenario_review": {
     "market_date": "2026-12-04",
     "title": "昨日のシナリオ検証 → 今日への修正",
-    "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "休場・検証保留",
+    "basis": "前回の注目業種をTOPIX-17業種ETFの12月4日実績と照合し、12月7日へ見方を修正",
+    "status": "検証済み",
     "checks": [
       {
+        "sector": "電機・精密",
+        "result": "−3.49%、TOPIX比−1.68ptで追随失敗"
+      },
+      {
         "sector": "機械",
-        "result": "休場・次回取引日に確認"
+        "result": "−4.01%、TOPIX比−2.20ptで追随失敗"
       },
       {
         "sector": "小売",
-        "result": "休場・次回取引日に確認"
+        "result": "+0.40%、TOPIX比+2.21ptで相対優位"
       }
     ],
-    "previous_condition": "米SOX+3.90%の日本4日織り込み / 米雇用統計 / 前日急伸業種の持続性",
-    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "休場のため新しい現物株の結果はありません",
-    "unexpected_gap": "機械は下位3 / 小売は上位3",
-    "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "先物・海外材料は監視し、現物株の判断は次の取引日まで保留",
+    "previous_condition": "米SOX+3.90%への追随 / 前日急伸業種の持続性 / 市場幅維持",
+    "condition_result": "半導体・機械は下落し、17業種は3上昇・14下落。前回の上振れ条件は不成立。",
+    "market_reaction": "日経−2.70%、TOPIX−1.73%。電機・機械・非鉄が下位、小売・食品・運輸が上昇。",
+    "unexpected_gap": "米SOX高への追随ではなく、日本半導体は先に反落し、米SOXも同夜に急落。",
+    "gap_reason": "前日急伸の反動、AI集中調整などが同時にあり単一原因は断定しない。",
+    "revision": "12月7日は半導体二段安を基本リスクとし、内需・小型の相対耐性を確認。",
     "today_watch": [
-      "米SOX+3.90%の日本4日織り込み",
-      "米雇用統計",
-      "前日急伸業種の持続性"
+      "米SOX−6.40%の日本7日追加織り込み",
+      "内需・小型の相対耐性",
+      "週末海上事案後の原油・海運初動"
     ],
-    "note": "東証現物は休場です。前営業日の実績は保持し、次の取引日に見方を修正します。"
+    "note": "日本4日終値とその後の米4日終値、週末事案の時系列を分離。"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1065,7 +1069,7 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-04",
-      "report_target_market_date": "2026-12-03",
+      "report_target_market_date": "2026-12-04",
       "sector_market_date": "2026-12-04",
       "stock_market_date": "2026-12-04",
       "benchmark_market_date": "2026-12-04",

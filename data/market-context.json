@@ -7,11 +7,11 @@
   "freshness": {
     "status": "current",
     "latest_report_date": "2026-12-08",
-    "source_report_count": 12,
+    "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
-  "headline": "AI・半導体の集中リスクから市場内部の拡散リスクへ",
-  "summary": "180日超のAI投資・金利・円・地政学の文脈を維持。12月7日はNVIDIA開示統制問題とTesla統合協議終了が大型成長の不確実性を増やし、SOXだけでなくRussell・資本財も下落。日本は機械・自動車が相対耐性。",
+  "headline": "市場の見方がどう変わったかを3つのテーマで確認",
+  "summary": "約半年の重要な転換点を時系列でたどり、直近のニュースがそれまでの見方をどう変えたかを示します。確認できない変化は作らず、反証も併記します。",
   "themes": [
     {
       "theme": "米物価と金融政策",
@@ -92,6 +92,15 @@
             "dec4-bls-jobs",
             "dec4-sox"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "title": "FOMC前に米株の弱さが市場内部へ拡大",
+          "fact": "S&P500−1.02%、Russell2000−1.72%、VIX+7.34%。",
+          "market_impact": "大型成長だけでなく小型・資本財も下落。金利は12月4日値のため同時因果は保留。",
+          "source_ids": [
+            "dec7-us-market"
+          ]
         }
       ],
       "initial_view": {
@@ -99,16 +108,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-04",
-        "text": "雇用−6千人、失業率4.0%、平均時給前年比+3.0%。"
+        "date": "2026-12-07",
+        "text": "FOMC前にS&P500−1.02%、Russell2000−1.72%。"
       },
       "market_reaction": {
-        "date": "2026-12-04",
-        "text": "米金利は低下報道、SOX−6.40%、NASDAQ100−2.59%。弱い雇用だけを株安の単独原因にしない。"
+        "date": "2026-12-07",
+        "text": "VIX+7.34%、小型・資本財も下落。金利同時値は未確認。"
       },
-      "current_view": "雇用減速とFOMC前の政策再評価。金利低下が高PER株を直ちに支えなかった点を重視。",
-      "japan_impact": "金利低下は高PER支援候補だが、AI利益懸念と景気懸念が上回れば半導体・景気敏感に逆風。",
-      "counter_evidence": "S&P500は値上がり銘柄数が値下がりを上回り、Russellの下げも小さい。全面的な景気悲観ではない。",
+      "current_view": "FOMC前の政策再評価に加え、利益・景気懸念へ弱さが広がった可能性。金利同時値を待つ。",
+      "japan_impact": "日本の機械・銀行は米景気敏感安との方向一致を確認。機械は日本7日に上昇しており波及は未確定。",
+      "counter_evidence": "日本の機械・自動車は上昇し、米国の弱さが一様に波及していない。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -157,7 +166,8 @@
         "dec3-ism-services",
         "dec3-nvidia-hearing",
         "dec4-bls-jobs",
-        "dec4-sox"
+        "dec4-sox",
+        "dec7-us-market"
       ]
     },
     {
@@ -238,6 +248,17 @@
             "dec4-nikkei",
             "dec4-sox"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "title": "NVIDIA開示統制問題とTesla急落",
+          "fact": "NVIDIAは四半期報告書提出遅延と独立調査を公表。Tesla・SpaceXは統合協議を終了。",
+          "market_impact": "NVIDIA−5.76%、Tesla−10.37%、SOX−3.96%。市場全体の単独原因とはしない。",
+          "source_ids": [
+            "dec4-nvidia-nt10q",
+            "dec7-tesla-spacex",
+            "dec7-us-market"
+          ]
         }
       ],
       "initial_view": {
@@ -245,16 +266,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-04",
-        "text": "日本電機・精密−3.49%、米SOX−6.40%。"
+        "date": "2026-12-07",
+        "text": "NVIDIA提出遅延・独立調査、Tesla統合協議終了。"
       },
       "market_reaction": {
-        "date": "2026-12-04",
-        "text": "前回の反発は持続せず、採算・集中度への選別が再燃。"
+        "date": "2026-12-07",
+        "text": "NVIDIA−5.76%、Tesla−10.37%、SOX−3.96%。"
       },
-      "current_view": "AI需要テーマは維持するが、株価は採算・資本支出・政策不確実性に敏感。短期は下げ止まり確認を優先。",
-      "japan_impact": "半導体製造装置・電機は二段安リスク。TOPIX・内需が相対耐性を保てるかを確認。",
-      "counter_evidence": "S&P500 BreadthとRussellは指数下落ほど弱くなく、AI以外への全面波及は未確認。",
+      "current_view": "AI需要テーマは維持するが、採算・政策に加えガバナンスと企業固有イベントへの感応度が上昇。",
+      "japan_impact": "半導体製造装置・電子部品はセンチメント逆風。日本電機ETFの下げは限定的で追加織り込みを確認。",
+      "counter_evidence": "日本の機械・自動車は上昇し、米大型グロース固有の下落にとどまる可能性。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -308,7 +329,10 @@
         "dec3-ism-services",
         "dec3-nvidia-hearing",
         "dec4-nikkei",
-        "dec4-sox"
+        "dec4-sox",
+        "dec4-nvidia-nt10q",
+        "dec7-tesla-spacex",
+        "dec7-us-market"
       ]
     },
     {
@@ -397,6 +421,15 @@
           "source_ids": [
             "dec6-ukmto"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "title": "日本は指数安でも業種分岐",
+          "fact": "日経−0.54%、TOPIX−0.60%。日経225は81上昇・143下落。",
+          "market_impact": "17業種ではエネルギー・医薬・機械・自動車が上昇、素材・銀行が下落。",
+          "source_ids": [
+            "dec7-nikkei"
+          ]
         }
       ],
       "initial_view": {
@@ -404,16 +437,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-04",
-        "text": "日経−2.70%、TOPIX−1.73%、USD/JPYは12月4日160.94。"
+        "date": "2026-12-07",
+        "text": "日経−0.54%、TOPIX−0.60%。日経225は下落銘柄優勢。"
       },
       "market_reaction": {
-        "date": "2026-12-04",
-        "text": "小売・食品・運輸が相対優位、銀行は−2.38%。"
+        "date": "2026-12-07",
+        "text": "エネルギー・医薬・機械・自動車は上昇、素材・銀行は下落。"
       },
-      "current_view": "円安は輸出採算支援より輸入コスト・当局警戒が強く意識される局面。日銀12月会合前の金利・為替反応を確認。",
-      "japan_impact": "輸出株への円安支援は半導体安で相殺。小売には輸入コスト逆風、銀行は政策期待と景気懸念の綱引き。",
-      "counter_evidence": "自動車・輸送機は−0.56%とTOPIXより底堅く、円安支援が完全に消えたわけではない。",
+      "current_view": "円安・日銀正常化を背景にしつつ、指数一方向ではなく業種選別を重視。",
+      "japan_impact": "機械・自動車の耐性と銀行の弱さを、同日金利・為替取得後に再評価。",
+      "counter_evidence": "日本34銘柄は12月4日で日付不一致のため、個別Breadthは判断に使わない。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -467,16 +500,12 @@
         "dec3-ism-services",
         "dec3-nvidia-hearing",
         "dec4-nikkei",
-        "dec6-ukmto"
+        "dec6-ukmto",
+        "dec7-nikkei"
       ]
     }
   ],
-  "scenario_change_conditions": [
-    "SOXと日本半導体が同時反発",
-    "Russell・資本財の下げ止まり",
-    "日本機械・自動車のTOPIX超過継続",
-    "同日米金利とUSD/JPYの再取得"
-  ],
+  "scenario_change_conditions": [],
   "sources": [
     {
       "id": "fed-apr29",
@@ -815,6 +844,13 @@
       "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
     },
     {
+      "id": "dec7-us-market",
+      "title": "How major US stock indexes fared Monday 12/7/2026",
+      "publisher": "Associated Press",
+      "published_at": "2026-12-07",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d6b55f296c12d0c2611bacf28426635b"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -1023,6 +1059,20 @@
       "publisher": "Nikkei Indexes",
       "published_at": "2026-12-04",
       "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261204&idx=nk225"
+    },
+    {
+      "id": "dec4-nvidia-nt10q",
+      "title": "NVIDIA、四半期報告書の提出遅延を通知",
+      "publisher": "U.S. SEC / NVIDIA",
+      "published_at": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000251/nvda-20261025.htm"
+    },
+    {
+      "id": "dec7-tesla-spacex",
+      "title": "TeslaとSpaceX、統合協議を終了",
+      "publisher": "U.S. SEC / Tesla",
+      "published_at": "2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026080728/tsla-20261207.htm"
     },
     {
       "id": "boj-apr28",
@@ -1303,6 +1353,13 @@
       "publisher": "UK Maritime Trade Operations",
       "published_at": "2026-12-06",
       "url": "https://www.ukmto.org/recent-incidents"
+    },
+    {
+      "id": "dec7-nikkei",
+      "title": "日経平均59,623.36円、0.54%安",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-07",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261207&idx=nk225"
     }
   ]
 }

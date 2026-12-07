@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-08 05:14:23 JST",
-  "market_date": "2026-12-04",
-  "data_phase": "データ異常・検証保留",
+  "updated_at": "2026-12-08 06:55:00 JST",
+  "market_date": "2026-12-07",
+  "data_phase": "日本34銘柄BLOCK・指数/17業種のみ確認済み",
   "data_state": {
     "kind": "data_error",
-    "label": "データ異常",
-    "message": "日付が一致しないため判定しません。朝レポート=2026-12-07、セクター=2026-12-07、銘柄=2026-12-04"
+    "label": "個別銘柄データ停止",
+    "message": "17業種は2026-12-07、34銘柄は2026-12-04で不一致。個別銘柄Breadth・ランキングを公開対象から除外しました。"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
-  "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
+  "scope": "市場方向はNikkei Indexes/JPXの12月7日公式値、業種評価はTOPIX-17業種ETFを使用。日付不一致の主要34銘柄は表示・分析に使用しない。",
   "sector_ranking": [
     {
       "ticker": "1618.T",
@@ -232,935 +232,156 @@
       "status": "取得成功"
     }
   ],
-  "sector_stock_ranking": [
-    {
-      "sector": "食品",
-      "stocks": [
-        {
-          "ticker": "2502.T",
-          "name": "アサヒグループHD",
-          "sector": "食品",
-          "price": 1827.5,
-          "change_pct": 1.44,
-          "return_5d_pct": 3.04,
-          "volume": 4547600,
-          "volume_ratio_20d": 0.62,
-          "trading_value_proxy_yen": 8310739000,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "2802.T",
-          "name": "味の素",
-          "sector": "食品",
-          "price": 4344.0,
-          "change_pct": -2.82,
-          "return_5d_pct": 5.54,
-          "volume": 2695100,
-          "volume_ratio_20d": 0.5,
-          "trading_value_proxy_yen": 11707514400,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "エネルギー資源",
-      "stocks": [
-        {
-          "ticker": "1605.T",
-          "name": "INPEX",
-          "sector": "エネルギー資源",
-          "price": 3460.0,
-          "change_pct": -1.2,
-          "return_5d_pct": 2.64,
-          "volume": 3546400,
-          "volume_ratio_20d": 0.64,
-          "trading_value_proxy_yen": 12270544000,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "5020.T",
-          "name": "ENEOS HD",
-          "sector": "エネルギー資源",
-          "price": 1239.0,
-          "change_pct": -2.21,
-          "return_5d_pct": 2.69,
-          "volume": 7172100,
-          "volume_ratio_20d": 0.67,
-          "trading_value_proxy_yen": 8886231900,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "建設・資材",
-      "stocks": [
-        {
-          "ticker": "1925.T",
-          "name": "大和ハウス工業",
-          "sector": "建設・資材",
-          "price": 2304.5,
-          "change_pct": -0.37,
-          "return_5d_pct": -0.5,
-          "volume": 3185900,
-          "volume_ratio_20d": 0.75,
-          "trading_value_proxy_yen": 7341906550,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "1801.T",
-          "name": "大成建設",
-          "sector": "建設・資材",
-          "price": 11490.0,
-          "change_pct": -3.2,
-          "return_5d_pct": 2.91,
-          "volume": 719200,
-          "volume_ratio_20d": 0.58,
-          "trading_value_proxy_yen": 8263608000,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "素材・化学",
-      "stocks": [
-        {
-          "ticker": "4063.T",
-          "name": "信越化学工業",
-          "sector": "素材・化学",
-          "price": 5979.0,
-          "change_pct": -3.35,
-          "return_5d_pct": 6.01,
-          "volume": 5771300,
-          "volume_ratio_20d": 0.93,
-          "trading_value_proxy_yen": 34506602700,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "4188.T",
-          "name": "三菱ケミカルグループ",
-          "sector": "素材・化学",
-          "price": 1102.5,
-          "change_pct": -4.01,
-          "return_5d_pct": 6.68,
-          "volume": 4417600,
-          "volume_ratio_20d": 0.73,
-          "trading_value_proxy_yen": 4870404000,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "医薬品",
-      "stocks": [
-        {
-          "ticker": "4568.T",
-          "name": "第一三共",
-          "sector": "医薬品",
-          "price": 2941.5,
-          "change_pct": 2.15,
-          "return_5d_pct": 2.42,
-          "volume": 7220700,
-          "volume_ratio_20d": 1.08,
-          "trading_value_proxy_yen": 21239689050,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "4502.T",
-          "name": "武田薬品工業",
-          "sector": "医薬品",
-          "price": 7394.0,
-          "change_pct": -0.26,
-          "return_5d_pct": 0.72,
-          "volume": 3453900,
-          "volume_ratio_20d": 0.61,
-          "trading_value_proxy_yen": 25538136600,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "自動車・輸送機",
-      "stocks": [
-        {
-          "ticker": "7203.T",
-          "name": "トヨタ自動車",
-          "sector": "自動車・輸送機",
-          "price": 3474.0,
-          "change_pct": 0.78,
-          "return_5d_pct": 2.66,
-          "volume": 23654400,
-          "volume_ratio_20d": 0.99,
-          "trading_value_proxy_yen": 82175385600,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "7267.T",
-          "name": "本田技研工業",
-          "sector": "自動車・輸送機",
-          "price": 1834.0,
-          "change_pct": 0.71,
-          "return_5d_pct": 3.27,
-          "volume": 16183300,
-          "volume_ratio_20d": 1.09,
-          "trading_value_proxy_yen": 29680172200,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "鉄鋼・非鉄",
-      "stocks": [
-        {
-          "ticker": "5401.T",
-          "name": "日本製鉄",
-          "sector": "鉄鋼・非鉄",
-          "price": 683.7,
-          "change_pct": -1.44,
-          "return_5d_pct": -0.19,
-          "volume": 25943900,
-          "volume_ratio_20d": 0.77,
-          "trading_value_proxy_yen": 17737844747,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "5713.T",
-          "name": "住友金属鉱山",
-          "sector": "鉄鋼・非鉄",
-          "price": 6273.0,
-          "change_pct": -5.27,
-          "return_5d_pct": 2.17,
-          "volume": 2568800,
-          "volume_ratio_20d": 0.68,
-          "trading_value_proxy_yen": 16114082400,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "機械",
-      "stocks": [
-        {
-          "ticker": "7011.T",
-          "name": "三菱重工業",
-          "sector": "機械",
-          "price": 3037.0,
-          "change_pct": -2.32,
-          "return_5d_pct": 10.72,
-          "volume": 16402100,
-          "volume_ratio_20d": 0.53,
-          "trading_value_proxy_yen": 49813177700,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "6301.T",
-          "name": "小松製作所",
-          "sector": "機械",
-          "price": 6045.0,
-          "change_pct": -2.55,
-          "return_5d_pct": 2.16,
-          "volume": 2361300,
-          "volume_ratio_20d": 0.78,
-          "trading_value_proxy_yen": 14274058500,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "電機・精密",
-      "stocks": [
-        {
-          "ticker": "6501.T",
-          "name": "日立製作所",
-          "sector": "電機・精密",
-          "price": 5682.0,
-          "change_pct": -1.49,
-          "return_5d_pct": 9.95,
-          "volume": 8928000,
-          "volume_ratio_20d": 0.71,
-          "trading_value_proxy_yen": 50728896000,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "6758.T",
-          "name": "ソニーグループ",
-          "sector": "電機・精密",
-          "price": 4247.0,
-          "change_pct": -2.12,
-          "return_5d_pct": -3.76,
-          "volume": 11621400,
-          "volume_ratio_20d": 0.58,
-          "trading_value_proxy_yen": 49356085800,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "情報通信・サービス",
-      "stocks": [
-        {
-          "ticker": "9432.T",
-          "name": "NTT",
-          "sector": "情報通信・サービス",
-          "price": 173.5,
-          "change_pct": 2.3,
-          "return_5d_pct": 2.85,
-          "volume": 180840100,
-          "volume_ratio_20d": 0.93,
-          "trading_value_proxy_yen": 31375757350,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "9984.T",
-          "name": "ソフトバンクグループ",
-          "sector": "情報通信・サービス",
-          "price": 3169.0,
-          "change_pct": -7.04,
-          "return_5d_pct": 6.18,
-          "volume": 71917800,
-          "volume_ratio_20d": 0.86,
-          "trading_value_proxy_yen": 227907508200,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "電力・ガス",
-      "stocks": [
-        {
-          "ticker": "9503.T",
-          "name": "関西電力",
-          "sector": "電力・ガス",
-          "price": 2734.0,
-          "change_pct": -1.0,
-          "return_5d_pct": 5.28,
-          "volume": 2182500,
-          "volume_ratio_20d": 0.65,
-          "trading_value_proxy_yen": 5966955000,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "9501.T",
-          "name": "東京電力HD",
-          "sector": "電力・ガス",
-          "price": 421.8,
-          "change_pct": -6.99,
-          "return_5d_pct": -2.79,
-          "volume": 30611600,
-          "volume_ratio_20d": 1.13,
-          "trading_value_proxy_yen": 12911972506,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "運輸・物流",
-      "stocks": [
-        {
-          "ticker": "9020.T",
-          "name": "JR東日本",
-          "sector": "運輸・物流",
-          "price": 3981.0,
-          "change_pct": 0.18,
-          "return_5d_pct": -1.09,
-          "volume": 3329600,
-          "volume_ratio_20d": 0.88,
-          "trading_value_proxy_yen": 13255137600,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "9101.T",
-          "name": "日本郵船",
-          "sector": "運輸・物流",
-          "price": 6923.0,
-          "change_pct": -0.89,
-          "return_5d_pct": 2.61,
-          "volume": 1990600,
-          "volume_ratio_20d": 0.81,
-          "trading_value_proxy_yen": 13780923800,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "商社・卸売",
-      "stocks": [
-        {
-          "ticker": "8001.T",
-          "name": "伊藤忠商事",
-          "sector": "商社・卸売",
-          "price": 2356.0,
-          "change_pct": -0.19,
-          "return_5d_pct": 2.19,
-          "volume": 11146700,
-          "volume_ratio_20d": 0.71,
-          "trading_value_proxy_yen": 26261625200,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "8058.T",
-          "name": "三菱商事",
-          "sector": "商社・卸売",
-          "price": 5335.0,
-          "change_pct": -1.6,
-          "return_5d_pct": 3.49,
-          "volume": 7259300,
-          "volume_ratio_20d": 0.74,
-          "trading_value_proxy_yen": 38728365500,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "小売",
-      "stocks": [
-        {
-          "ticker": "9983.T",
-          "name": "ファーストリテイリング",
-          "sector": "小売",
-          "price": 78890.0,
-          "change_pct": -0.14,
-          "return_5d_pct": -7.55,
-          "volume": 919400,
-          "volume_ratio_20d": 0.65,
-          "trading_value_proxy_yen": 72531466000,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "8267.T",
-          "name": "イオン",
-          "sector": "小売",
-          "price": 1170.0,
-          "change_pct": -0.26,
-          "return_5d_pct": -3.39,
-          "volume": 12209100,
-          "volume_ratio_20d": 1.2,
-          "trading_value_proxy_yen": 14284647000,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "銀行",
-      "stocks": [
-        {
-          "ticker": "8306.T",
-          "name": "三菱UFJ FG",
-          "sector": "銀行",
-          "price": 3271.0,
-          "change_pct": -2.47,
-          "return_5d_pct": 2.47,
-          "volume": 25439400,
-          "volume_ratio_20d": 0.7,
-          "trading_value_proxy_yen": 83212277400,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "8316.T",
-          "name": "三井住友FG",
-          "sector": "銀行",
-          "price": 3125.0,
-          "change_pct": -2.5,
-          "return_5d_pct": 2.46,
-          "volume": 17535500,
-          "volume_ratio_20d": 0.8,
-          "trading_value_proxy_yen": 54798437500,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "金融（銀行除く）",
-      "stocks": [
-        {
-          "ticker": "8766.T",
-          "name": "東京海上HD",
-          "sector": "金融（銀行除く）",
-          "price": 605.1,
-          "change_pct": 0.03,
-          "return_5d_pct": 1.8,
-          "volume": 75936000,
-          "volume_ratio_20d": 0.96,
-          "trading_value_proxy_yen": 45948871746,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "8591.T",
-          "name": "オリックス",
-          "sector": "金融（銀行除く）",
-          "price": 5458.0,
-          "change_pct": -2.78,
-          "return_5d_pct": -1.27,
-          "volume": 3264700,
-          "volume_ratio_20d": 0.78,
-          "trading_value_proxy_yen": 17818732600,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    },
-    {
-      "sector": "不動産",
-      "stocks": [
-        {
-          "ticker": "8801.T",
-          "name": "三井不動産",
-          "sector": "不動産",
-          "price": 1503.5,
-          "change_pct": -1.25,
-          "return_5d_pct": -2.24,
-          "volume": 9763300,
-          "volume_ratio_20d": 0.97,
-          "trading_value_proxy_yen": 14679121550,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        },
-        {
-          "ticker": "8802.T",
-          "name": "三菱地所",
-          "sector": "不動産",
-          "price": 3983.0,
-          "change_pct": -2.19,
-          "return_5d_pct": -2.85,
-          "volume": 4599500,
-          "volume_ratio_20d": 0.89,
-          "trading_value_proxy_yen": 18319808500,
-          "market_date": "2026-12-04",
-          "status": "取得成功"
-        }
-      ]
-    }
-  ],
-  "trading_value_ranking": [
-    {
-      "ticker": "9984.T",
-      "name": "ソフトバンクグループ",
-      "sector": "情報通信・サービス",
-      "price": 3169.0,
-      "change_pct": -7.04,
-      "return_5d_pct": 6.18,
-      "volume": 71917800,
-      "volume_ratio_20d": 0.86,
-      "trading_value_proxy_yen": 227907508200,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8306.T",
-      "name": "三菱UFJ FG",
-      "sector": "銀行",
-      "price": 3271.0,
-      "change_pct": -2.47,
-      "return_5d_pct": 2.47,
-      "volume": 25439400,
-      "volume_ratio_20d": 0.7,
-      "trading_value_proxy_yen": 83212277400,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "7203.T",
-      "name": "トヨタ自動車",
-      "sector": "自動車・輸送機",
-      "price": 3474.0,
-      "change_pct": 0.78,
-      "return_5d_pct": 2.66,
-      "volume": 23654400,
-      "volume_ratio_20d": 0.99,
-      "trading_value_proxy_yen": 82175385600,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "9983.T",
-      "name": "ファーストリテイリング",
-      "sector": "小売",
-      "price": 78890.0,
-      "change_pct": -0.14,
-      "return_5d_pct": -7.55,
-      "volume": 919400,
-      "volume_ratio_20d": 0.65,
-      "trading_value_proxy_yen": 72531466000,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8316.T",
-      "name": "三井住友FG",
-      "sector": "銀行",
-      "price": 3125.0,
-      "change_pct": -2.5,
-      "return_5d_pct": 2.46,
-      "volume": 17535500,
-      "volume_ratio_20d": 0.8,
-      "trading_value_proxy_yen": 54798437500,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "6501.T",
-      "name": "日立製作所",
-      "sector": "電機・精密",
-      "price": 5682.0,
-      "change_pct": -1.49,
-      "return_5d_pct": 9.95,
-      "volume": 8928000,
-      "volume_ratio_20d": 0.71,
-      "trading_value_proxy_yen": 50728896000,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "7011.T",
-      "name": "三菱重工業",
-      "sector": "機械",
-      "price": 3037.0,
-      "change_pct": -2.32,
-      "return_5d_pct": 10.72,
-      "volume": 16402100,
-      "volume_ratio_20d": 0.53,
-      "trading_value_proxy_yen": 49813177700,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "6758.T",
-      "name": "ソニーグループ",
-      "sector": "電機・精密",
-      "price": 4247.0,
-      "change_pct": -2.12,
-      "return_5d_pct": -3.76,
-      "volume": 11621400,
-      "volume_ratio_20d": 0.58,
-      "trading_value_proxy_yen": 49356085800,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8766.T",
-      "name": "東京海上HD",
-      "sector": "金融（銀行除く）",
-      "price": 605.1,
-      "change_pct": 0.03,
-      "return_5d_pct": 1.8,
-      "volume": 75936000,
-      "volume_ratio_20d": 0.96,
-      "trading_value_proxy_yen": 45948871746,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8058.T",
-      "name": "三菱商事",
-      "sector": "商社・卸売",
-      "price": 5335.0,
-      "change_pct": -1.6,
-      "return_5d_pct": 3.49,
-      "volume": 7259300,
-      "volume_ratio_20d": 0.74,
-      "trading_value_proxy_yen": 38728365500,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    }
-  ],
-  "volume_surge_ranking": [
-    {
-      "ticker": "8267.T",
-      "name": "イオン",
-      "sector": "小売",
-      "price": 1170.0,
-      "change_pct": -0.26,
-      "return_5d_pct": -3.39,
-      "volume": 12209100,
-      "volume_ratio_20d": 1.2,
-      "trading_value_proxy_yen": 14284647000,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "9501.T",
-      "name": "東京電力HD",
-      "sector": "電力・ガス",
-      "price": 421.8,
-      "change_pct": -6.99,
-      "return_5d_pct": -2.79,
-      "volume": 30611600,
-      "volume_ratio_20d": 1.13,
-      "trading_value_proxy_yen": 12911972506,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "7267.T",
-      "name": "本田技研工業",
-      "sector": "自動車・輸送機",
-      "price": 1834.0,
-      "change_pct": 0.71,
-      "return_5d_pct": 3.27,
-      "volume": 16183300,
-      "volume_ratio_20d": 1.09,
-      "trading_value_proxy_yen": 29680172200,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "4568.T",
-      "name": "第一三共",
-      "sector": "医薬品",
-      "price": 2941.5,
-      "change_pct": 2.15,
-      "return_5d_pct": 2.42,
-      "volume": 7220700,
-      "volume_ratio_20d": 1.08,
-      "trading_value_proxy_yen": 21239689050,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "7203.T",
-      "name": "トヨタ自動車",
-      "sector": "自動車・輸送機",
-      "price": 3474.0,
-      "change_pct": 0.78,
-      "return_5d_pct": 2.66,
-      "volume": 23654400,
-      "volume_ratio_20d": 0.99,
-      "trading_value_proxy_yen": 82175385600,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8801.T",
-      "name": "三井不動産",
-      "sector": "不動産",
-      "price": 1503.5,
-      "change_pct": -1.25,
-      "return_5d_pct": -2.24,
-      "volume": 9763300,
-      "volume_ratio_20d": 0.97,
-      "trading_value_proxy_yen": 14679121550,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8766.T",
-      "name": "東京海上HD",
-      "sector": "金融（銀行除く）",
-      "price": 605.1,
-      "change_pct": 0.03,
-      "return_5d_pct": 1.8,
-      "volume": 75936000,
-      "volume_ratio_20d": 0.96,
-      "trading_value_proxy_yen": 45948871746,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "4063.T",
-      "name": "信越化学工業",
-      "sector": "素材・化学",
-      "price": 5979.0,
-      "change_pct": -3.35,
-      "return_5d_pct": 6.01,
-      "volume": 5771300,
-      "volume_ratio_20d": 0.93,
-      "trading_value_proxy_yen": 34506602700,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "9432.T",
-      "name": "NTT",
-      "sector": "情報通信・サービス",
-      "price": 173.5,
-      "change_pct": 2.3,
-      "return_5d_pct": 2.85,
-      "volume": 180840100,
-      "volume_ratio_20d": 0.93,
-      "trading_value_proxy_yen": 31375757350,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8802.T",
-      "name": "三菱地所",
-      "sector": "不動産",
-      "price": 3983.0,
-      "change_pct": -2.19,
-      "return_5d_pct": -2.85,
-      "volume": 4599500,
-      "volume_ratio_20d": 0.89,
-      "trading_value_proxy_yen": 18319808500,
-      "market_date": "2026-12-04",
-      "status": "取得成功"
-    }
-  ],
+  "sector_stock_ranking": [],
+  "trading_value_ranking": [],
+  "volume_surge_ranking": [],
   "market_internals": {
-    "nikkei_proxy_change_pct": -0.61,
-    "topix_proxy_change_pct": -0.49,
-    "relative": "日付不一致"
+    "nikkei_change_pct": -0.54,
+    "nikkei_close": 59623.36,
+    "topix_change_pct": -0.6,
+    "topix_close": 3892.88,
+    "nikkei225_breadth": "81上昇・143下落・1変わらず（225銘柄内）",
+    "relative": "日経・TOPIXとも下落。17業種ETFは8上昇・9下落で全面安ではない。"
   },
   "scenario_review": {
-    "market_date": "2026-12-04",
+    "market_date": "2026-12-07",
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
     "status": "判定保留",
     "checks": [
       {
-        "label": "12月7日17業種と34銘柄の同日整合",
-        "result": "検証待ち（34銘柄は12月4日で不一致）"
+        "label": "17業種と34銘柄の同日整合",
+        "result": "34銘柄は日付不一致のためBLOCK・非表示"
+      },
+      {
+        "label": "公式指数と17業種の確認",
+        "result": "日経・TOPIXと17/17業種を12月7日で確認"
       }
     ],
     "previous_condition": "前回レポートに明示された条件なし",
     "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "日付不一致のため比較しません",
-    "unexpected_gap": "比較対象なし",
-    "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "データ整合後に再検証",
-    "today_watch": [],
-    "note": "日付が一致しないため判定しません。朝レポート=2026-12-07、セクター=2026-12-07、銘柄=2026-12-04"
+    "market_reaction": "日経−0.54%、TOPIX−0.60%。17業種は8上昇・9下落。",
+    "unexpected_gap": "機械・自動車は上昇し、米テック安の一様な波及は未確認。",
+    "gap_reason": "米企業固有材料と日本業種固有の値動きが併存。寄与率は断定しない。",
+    "revision": "半導体の追加織り込みと機械・自動車の持続性を分けて確認。",
+    "today_watch": [
+      "日本半導体のTOPIX比",
+      "機械・自動車の持続性",
+      "素材・銀行の下げ止まり"
+    ],
+    "note": "34銘柄はBLOCKとして除外。公式指数・17業種だけで今日への修正を記録。"
   },
   "data_quality": {
     "sector_total": 17,
     "sector_available": 17,
     "stock_total": 34,
-    "stock_available": 34,
+    "stock_available": 0,
     "date_alignment": {
       "expected_market_date": "2026-12-07",
       "report_target_market_date": "2026-12-07",
       "sector_market_date": "2026-12-07",
-      "stock_market_date": "2026-12-04",
+      "stock_market_date": null,
       "benchmark_market_date": "2026-12-07",
       "aligned": false,
-      "benchmark_aligned": false
+      "benchmark_aligned": true
     }
   },
   "market_regime": {
-    "headline": "主要指数がそろって下落",
-    "headline_reason": "日経平均型ETF -0.61%、TOPIX連動ETF -0.49%",
+    "headline": "日経・TOPIXは下落、17業種は8上昇・9下落",
+    "headline_reason": "日経平均−0.54%、TOPIX−0.60%。エネルギー・医薬・機械・自動車は上昇。",
     "scoreboard": [
       {
-        "label": "日経平均型ETF",
-        "value": -0.61,
+        "label": "日経平均",
+        "value": -0.54,
         "unit": "%",
-        "meaning": "プラスなら日経平均型が上昇"
+        "meaning": "2026-12-07公式終値 59,623.36円"
       },
       {
-        "label": "TOPIX連動ETF",
-        "value": -0.49,
+        "label": "TOPIX",
+        "value": -0.6,
         "unit": "%",
-        "meaning": "市場全体の方向"
+        "meaning": "2026-12-07公式終値 3,892.88"
       }
     ],
-    "divergence_alert": null,
+    "divergence_alert": "17業種は8上昇・9下落。指数下落を全面安と扱わない。",
     "dimensions": [
       {
         "axis": "大型株/小型株",
-        "label": "小型株優位",
-        "result": "小型株優位",
-        "status": "estimated",
-        "left_label": "大型株",
-        "right_label": "小型株",
-        "left_value": -1.47,
-        "right_value": -0.21,
-        "spread_pt": -1.26,
-        "detail": "大型株 -1.47% ／ 小型株 -0.21%",
-        "reason": "相対騰落：大型株 -1.47%／小型株 -0.21%（差 -1.26pt）",
-        "basis": "S&P500とRussell2000の同日騰落率比較",
-        "market_date": "2026-12-04"
+        "label": "大型株優位",
+        "result": "大型株優位",
+        "status": "observed",
+        "left_label": "S&P500",
+        "right_label": "Russell2000",
+        "left_value": -1.02,
+        "right_value": -1.72,
+        "spread_pt": 0.7,
+        "detail": "S&P500 -1.02% ／ Russell2000 -1.72%",
+        "reason": "相対騰落：S&P500 -1.02%／Russell2000 -1.72%（差 +0.70pt）",
+        "basis": "S&P500とRussell2000の12月7日騰落率比較",
+        "market_date": "2026-12-07"
       },
       {
         "axis": "グロース/バリュー（代理）",
         "label": "ダウ型優位",
         "result": "ダウ型優位",
-        "status": "estimated",
-        "left_label": "大型ハイテク",
-        "right_label": "ダウ型",
-        "left_value": -2.59,
-        "right_value": -0.77,
-        "spread_pt": -1.82,
-        "detail": "大型ハイテク -2.59% ／ ダウ型 -0.77%",
-        "reason": "相対騰落：大型ハイテク -2.59%／ダウ型 -0.77%（差 -1.82pt）",
-        "basis": "NASDAQ100とNYダウの同日騰落率による代理比較",
-        "market_date": "2026-12-04"
+        "status": "observed",
+        "left_label": "NASDAQ100",
+        "right_label": "NYダウ",
+        "left_value": -1.64,
+        "right_value": -0.67,
+        "spread_pt": -0.97,
+        "detail": "NASDAQ100 -1.64% ／ NYダウ -0.67%",
+        "reason": "相対騰落：NASDAQ100 -1.64%／NYダウ -0.67%（差 -0.97pt）",
+        "basis": "NASDAQ100とNYダウの12月7日騰落率による代理比較",
+        "market_date": "2026-12-07"
       },
       {
         "axis": "景気敏感/ディフェンシブ",
         "label": "ディフェンシブ優位",
         "result": "ディフェンシブ優位",
-        "status": "estimated",
-        "left_label": "景気敏感",
-        "right_label": "ディフェンシブ",
-        "left_value": -0.29,
-        "right_value": 0.68,
-        "spread_pt": -0.97,
-        "detail": "景気敏感 -0.29% ／ ディフェンシブ +0.68%",
-        "reason": "相対騰落：景気敏感 -0.29%／ディフェンシブ +0.68%（差 -0.97pt）",
-        "basis": "米Sector SPDR ETFの同日平均騰落率比較",
-        "market_date": "2026-12-04"
+        "status": "observed",
+        "left_label": "景気敏感ETF平均",
+        "right_label": "ディフェンシブETF平均",
+        "left_value": -1.67,
+        "right_value": -0.25,
+        "spread_pt": -1.42,
+        "detail": "景気敏感ETF平均 -1.67% ／ ディフェンシブETF平均 -0.25%",
+        "reason": "相対騰落：景気敏感ETF平均 -1.67%／ディフェンシブETF平均 -0.25%（差 -1.42pt）",
+        "basis": "米Sector SPDR ETFの12月7日平均騰落率比較",
+        "market_date": "2026-12-07"
       },
       {
         "axis": "半導体/市場全体",
         "label": "市場全体優位",
         "result": "市場全体優位",
-        "status": "estimated",
-        "left_label": "半導体",
-        "right_label": "市場全体",
-        "left_value": -6.4,
-        "right_value": -1.47,
-        "spread_pt": -4.93,
-        "detail": "半導体 -6.40% ／ 市場全体 -1.47%",
-        "reason": "相対騰落：半導体 -6.40%／市場全体 -1.47%（差 -4.93pt）",
-        "basis": "SOXとS&P500の同日騰落率比較",
-        "market_date": "2026-12-04"
+        "status": "observed",
+        "left_label": "SOX",
+        "right_label": "S&P500",
+        "left_value": -3.96,
+        "right_value": -1.02,
+        "spread_pt": -2.94,
+        "detail": "SOX -3.96% ／ S&P500 -1.02%",
+        "reason": "相対騰落：SOX -3.96%／S&P500 -1.02%（差 -2.94pt）",
+        "basis": "SOXとS&P500の12月7日騰落率比較",
+        "market_date": "2026-12-07"
       },
       {
         "axis": "金融/市場全体",
         "label": "金融優位",
         "result": "金融優位",
-        "status": "estimated",
-        "left_label": "金融",
-        "right_label": "市場全体",
-        "left_value": -0.27,
-        "right_value": -1.47,
-        "spread_pt": 1.2,
-        "detail": "金融 -0.27% ／ 市場全体 -1.47%",
-        "reason": "相対騰落：金融 -0.27%／市場全体 -1.47%（差 +1.20pt）",
-        "basis": "XLFとS&P500の同日騰落率比較",
-        "market_date": "2026-12-04"
+        "status": "observed",
+        "left_label": "XLF",
+        "right_label": "S&P500",
+        "left_value": -0.35,
+        "right_value": -1.02,
+        "spread_pt": 0.67,
+        "detail": "XLF -0.35% ／ S&P500 -1.02%",
+        "reason": "相対騰落：XLF -0.35%／S&P500 -1.02%（差 +0.67pt）",
+        "basis": "XLFとS&P500の12月7日騰落率比較",
+        "market_date": "2026-12-07"
       }
     ],
-    "method_note": "冒頭の市場方向は日経平均・TOPIX連動ETFの同日騰落だけで判定します。詳細軸は確認済みの同日米指数・業種ETFによる相対比較で、投資主体別フローではありません。34銘柄を市場全体の広がりには使用しません。"
+    "method_note": "日本の方向はNikkei Indexes/JPXの公式値、米国の詳細軸は12月7日同日指数・業種ETFによる相対比較。日付不一致の34銘柄を市場幅・ランキングに使用しません。"
   },
   "key_drivers": [
     {
@@ -1168,98 +389,73 @@
       "category": "海外株",
       "assessment": "向かい風",
       "status": "observed",
-      "market_value": 9362.4805,
-      "change_pct": -6.4,
+      "market_value": 8991.8457,
+      "change_pct": -3.96,
       "transmission_path": "国内半導体関連の投資家心理に波及",
-      "reason": "PHLX半導体株指数（SOX） 9362.4805、前日比 -6.40%（2026-12-04）→ 国内半導体関連の投資家心理に波及",
+      "reason": "米国半導体株 8991.8457、前日比 -3.96%（2026-12-07）→ 国内半導体関連の投資家心理に波及",
       "affected_sectors": [
         "電機・精密",
         "機械"
       ],
-      "market_date": "2026-12-04",
+      "market_date": "2026-12-07",
       "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
+        "日本株現物への織り込み": "翌営業日の追加反応を確認",
         "日本株への波及範囲": 3,
         "影響業種数": 2,
         "ニュース重要度": 3,
         "値動き": 3
       },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "米半導体株が反転するか、日本の電機・精密が追随しなければ影響を弱く見る"
-    },
-    {
-      "driver": "ドル円",
-      "category": "為替",
-      "assessment": "中立",
-      "status": "observed",
-      "market_value": 160.935,
-      "change_pct": 0.22,
-      "transmission_path": "輸出採算と輸入コストが変化",
-      "reason": "USD/JPY 160.935、前日比 +0.22%（2026-12-04）→ 輸出採算と輸入コストが変化",
-      "affected_sectors": [
-        "自動車・輸送機",
-        "機械",
-        "小売"
-      ],
-      "market_date": "2026-12-04",
-      "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
-        "日本株への波及範囲": 3,
-        "影響業種数": 3,
-        "ニュース重要度": 3,
-        "値動き": 1
-      },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "為替が反転し、自動車・機械の相対方向も変われば見方を修正する"
-    },
-    {
-      "driver": "米10年金利",
-      "category": "金利",
-      "assessment": "中立",
-      "status": "observed",
-      "market_value": 5.08,
-      "change_pct": 0.2,
-      "transmission_path": "高PER株の割引率と銀行収益期待が変化",
-      "reason": "米10年債利回り 5.08、前日比 +0.20%（2026-12-03）→ 高PER株の割引率と銀行収益期待が変化",
-      "affected_sectors": [
-        "電機・精密",
-        "情報通信・サービス",
-        "銀行"
-      ],
-      "market_date": "2026-12-03",
-      "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
-        "日本株への波及範囲": 3,
-        "影響業種数": 3,
-        "ニュース重要度": 3,
-        "値動き": 1
-      },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "金利の方向が反転し、電機・精密や銀行の反応も変われば見方を修正する"
+      "pricing_status": "日本株現物に未反映",
+      "change_condition": "SOXが反発するか、日本半導体がTOPIXを上回れば影響を弱く見る"
     },
     {
       "driver": "米国大型ハイテク株",
       "category": "海外株",
       "assessment": "向かい風",
       "status": "observed",
-      "market_value": 26895.3906,
-      "change_pct": -2.59,
+      "market_value": 26454.1836,
+      "change_pct": -1.64,
       "transmission_path": "国内グロース株の投資家心理に波及",
-      "reason": "NASDAQ100 26895.3906、前日比 -2.59%（2026-12-04）→ 国内グロース株の投資家心理に波及",
+      "reason": "米国大型ハイテク株 26454.1836、前日比 -1.64%（2026-12-07）→ 国内グロース株の投資家心理に波及",
       "affected_sectors": [
         "電機・精密",
         "情報通信・サービス"
       ],
-      "market_date": "2026-12-04",
+      "market_date": "2026-12-07",
       "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
-        "日本株への波及範囲": 2,
+        "日本株現物への織り込み": "翌営業日の追加反応を確認",
+        "日本株への波及範囲": 3,
         "影響業種数": 2,
-        "ニュース重要度": 2,
+        "ニュース重要度": 3,
         "値動き": 3
       },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "米国ハイテク株が反転し、日本のグロース株が追随しなければ影響を弱く見る"
+      "pricing_status": "日本株現物に未反映",
+      "change_condition": "NASDAQ100が反発し、日本のグロース株が追随するか"
+    },
+    {
+      "driver": "米国小型株",
+      "category": "海外株",
+      "assessment": "向かい風",
+      "status": "observed",
+      "market_value": 2725.2556,
+      "change_pct": -1.72,
+      "transmission_path": "景気敏感・中小型へのリスク許容度に波及",
+      "reason": "米国小型株 2725.2556、前日比 -1.72%（2026-12-07）→ 景気敏感・中小型へのリスク許容度に波及",
+      "affected_sectors": [
+        "機械",
+        "素材・化学",
+        "銀行"
+      ],
+      "market_date": "2026-12-07",
+      "selection_factors": {
+        "日本株現物への織り込み": "翌営業日の追加反応を確認",
+        "日本株への波及範囲": 3,
+        "影響業種数": 3,
+        "ニュース重要度": 3,
+        "値動き": 3
+      },
+      "pricing_status": "日本株現物に未反映",
+      "change_condition": "Russell2000と米資本財が反発し、日本の機械・銀行も改善するか"
     }
   ],
   "rotation_read": {
@@ -1812,19 +1008,25 @@
     }
   ],
   "morning_summary": {
-    "stance": "主要指数がそろって下落",
-    "reason": "日経平均型ETF -0.61%、TOPIX連動ETF -0.49%",
+    "stance": "指数安の中で業種選別",
+    "reason": "日経平均−0.54%、TOPIX−0.60%だが17業種は8上昇・9下落。",
     "tailwinds": [
-      "明確な追い風は確認できず"
-    ],
-    "headwinds": [
-      "米国半導体株：向かい風",
-      "米国大型ハイテク株：向かい風"
-    ],
-    "focus_sectors": [
       "エネルギー資源",
       "医薬品",
-      "機械"
+      "機械",
+      "自動車・輸送機"
+    ],
+    "headwinds": [
+      "米国半導体株",
+      "米国大型ハイテク株",
+      "日本の鉄鋼・非鉄",
+      "日本の素材・化学"
+    ],
+    "focus_sectors": [
+      "半導体・電機",
+      "機械・自動車",
+      "エネルギー資源・医薬",
+      "素材・銀行"
     ]
   },
   "methodology": {

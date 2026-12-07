@@ -2,33 +2,149 @@
   "version": "1.0",
   "description": "確認済み一次資料の表示設定",
   "items": {
-    "dec4-nikkei": {
+    "dec7-nikkei": {
       "primary_page": "japan",
       "priority": 100,
       "attention_points": [
-        "日経平均59,944.73円、2.70%安"
+        "日経225内のBreadthで市場全体ではない"
       ]
     },
-    "dec4-bls-jobs": {
+    "dec4-nvidia-nt10q": {
       "primary_page": "world",
       "priority": 95,
       "attention_points": [
-        "米11月雇用は6千人減、失業率4.0%"
+        "調査結果と最終影響は未確定"
       ]
     },
-    "dec4-sox": {
+    "dec7-tesla-spacex": {
       "primary_page": "world",
-      "priority": 100,
+      "priority": 85,
       "attention_points": [
-        "SOXは9,362.48、6.40%下落"
-      ]
-    },
-    "dec6-ukmto": {
-      "primary_page": "world",
-      "priority": 90,
-      "attention_points": [
-        "UAE東方海域の複数事案、市場反応は未確認"
+        "市場全体下落の単独原因とはしない"
       ]
     }
-  }
+  },
+  "report_date": "2026-12-08",
+  "target_market_date": "2026-12-07",
+  "updated_at": "2026-12-08T06:55:00+09:00",
+  "collected_at": "2026-12-08T06:55:00+09:00",
+  "edition": "live",
+  "coverage_status": "partial",
+  "coverage_note": "一次資料・公式指数を実読できた3件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
+  "articles": [
+    {
+      "id": "dec7-nikkei",
+      "title": "日経平均59,623.36円、0.54%安",
+      "published_date": "2026-12-07",
+      "publisher": "Nikkei Indexes",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261207&idx=nk225",
+      "fact": "日経平均は321.37円安の59,623.36円。81銘柄上昇、143銘柄下落、1銘柄変わらず。",
+      "analysis": "TOPIX・17業種と併用し、指数安と業種選別を評価。",
+      "limitations": "日経225内のBreadthで市場全体ではない。",
+      "market_reaction_status": "verified",
+      "market_reaction": "日経平均−0.54%、TOPIX−0.60%",
+      "verified_at": "2026-12-08T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261207&idx=nk225",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec4-nvidia-nt10q",
+      "title": "NVIDIA、四半期報告書の提出遅延を通知",
+      "published_date": "2026-12-04",
+      "publisher": "U.S. SEC / NVIDIA",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000251/nvda-20261025.htm",
+      "fact": "NVIDIAは四半期報告書を期限内に提出できず、独立調査、台湾向け規制対象製品の出荷・コンプライアンス再評価、従来の開示統制評価への不依拠を公表。",
+      "analysis": "ガバナンスと輸出規制対応の不確実性が増えた。",
+      "limitations": "調査結果・最終影響は未確定。",
+      "market_reaction_status": "verified",
+      "market_reaction": "NVIDIA株は12月7日に5.76%安",
+      "verified_at": "2026-12-08T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000251/nvda-20261025.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec7-tesla-spacex",
+      "title": "TeslaとSpaceX、統合協議を終了",
+      "published_date": "2026-12-07",
+      "publisher": "U.S. SEC / Tesla",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026080728/tsla-20261207.htm",
+      "fact": "TeslaとSpaceXの特別委員会は評価・その他条件で合意できず、統合協議を終了。",
+      "analysis": "大型グロースの企業固有イベントリスクを示す。",
+      "limitations": "市場全体下落の単独原因とはしない。",
+      "market_reaction_status": "verified",
+      "market_reaction": "Tesla株は12月7日に10.37%安",
+      "verified_at": "2026-12-08T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026080728/tsla-20261207.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    }
+  ]
 }

@@ -1,17 +1,17 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T06:55:00+09:00",
-  "report_date": "2026-12-07",
+  "updated_at": "2026-12-08T06:55:00+09:00",
+  "report_date": "2026-12-08",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-06",
+  "period_end": "2026-12-07",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-07",
-    "source_report_count": 11,
+    "latest_report_date": "2026-12-08",
+    "source_report_count": 12,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
-  "headline": "市場の見方がどう変わったかを3つのテーマで確認",
-  "summary": "約半年の重要な転換点を時系列でたどり、直近のニュースがそれまでの見方をどう変えたかを示します。確認できない変化は作らず、反証も併記します。",
+  "headline": "AI・半導体の集中リスクから市場内部の拡散リスクへ",
+  "summary": "180日超のAI投資・金利・円・地政学の文脈を維持。12月7日はNVIDIA開示統制問題とTesla統合協議終了が大型成長の不確実性を増やし、SOXだけでなくRussell・資本財も下落。日本は機械・自動車が相対耐性。",
   "themes": [
     {
       "theme": "米物価と金融政策",
@@ -471,7 +471,12 @@
       ]
     }
   ],
-  "scenario_change_conditions": [],
+  "scenario_change_conditions": [
+    "SOXと日本半導体が同時反発",
+    "Russell・資本財の下げ止まり",
+    "日本機械・自動車のTOPIX超過継続",
+    "同日米金利とUSD/JPYの再取得"
+  ],
   "sources": [
     {
       "id": "fed-apr29",

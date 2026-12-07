@@ -1035,7 +1035,12 @@
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
     "status": "判定保留",
-    "checks": [],
+    "checks": [
+      {
+        "label": "12月7日17業種と34銘柄の同日整合",
+        "result": "検証待ち（34銘柄は12月4日で不一致）"
+      }
+    ],
     "previous_condition": "前回レポートに明示された条件なし",
     "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
     "market_reaction": "日付不一致のため比較しません",
@@ -1052,7 +1057,7 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-07",
-      "report_target_market_date": "2026-12-04",
+      "report_target_market_date": "2026-12-07",
       "sector_market_date": "2026-12-07",
       "stock_market_date": "2026-12-04",
       "benchmark_market_date": "2026-12-07",

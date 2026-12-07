@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07 07:05:28 JST",
+  "updated_at": "2026-12-07 11:41:12 JST",
   "market_date": "2026-12-04",
-  "data_phase": "取引開始前",
+  "data_phase": "前営業日終値（本日取引中）",
   "data_state": {
     "kind": "normal",
     "label": "通常取引日",
@@ -1034,16 +1034,16 @@
     "market_date": "2026-12-04",
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "寄り付き前・検証保留",
+    "status": "大引け待ち",
     "checks": [],
     "previous_condition": "前回レポートに明示された条件なし",
-    "condition_result": "本日の条件と日本株現物の反応はまだ発生・確認していません",
-    "market_reaction": "本日の日本株現物は寄り付き前",
-    "unexpected_gap": "新しい取引結果がないため比較しません",
+    "condition_result": "表示中の業種実績は前営業日の終値です",
+    "market_reaction": "本日の終値はまだ取得していません",
+    "unexpected_gap": "当日終値が揃ってから比較します",
     "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "本日の大引け後、実際の条件・市場反応・想定との差を確認して修正",
+    "revision": "大引け後に注目業種と市場全体の相対順位を確認",
     "today_watch": [],
-    "note": "前営業日の値動きを、本日シナリオの結果として採点しません。"
+    "note": "前営業日の実績を本日シナリオの結果として採点しません。"
   },
   "data_quality": {
     "sector_total": 17,

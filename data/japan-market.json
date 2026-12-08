@@ -1,11 +1,11 @@
 {
   "updated_at": "2026-12-08 17:19:46 JST",
   "market_date": "2026-12-08",
-  "data_phase": "大引け後",
+  "data_phase": "データ異常・検証保留",
   "data_state": {
-    "kind": "normal",
-    "label": "通常取引日",
-    "message": "取引日データを正常取得"
+    "kind": "data_error",
+    "label": "データ異常",
+    "message": "取得日の不一致により、2026-12-08の整合済み保存データを表示"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1034,16 +1034,16 @@
     "market_date": "2026-12-08",
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "対象なし",
+    "status": "判定保留",
     "checks": [],
     "previous_condition": "前回レポートに明示された条件なし",
     "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "鉄鋼・非鉄 +2.19% / 銀行 +0.82% / 素材・化学 +0.48%",
+    "market_reaction": "日付不一致のため比較しません",
     "unexpected_gap": "比較対象なし",
     "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "修正対象なし",
+    "revision": "データ整合後に再検証",
     "today_watch": [],
-    "note": "的中・外れを採点するものではありません。前回の見方と実績の差から、今日の監視点を修正します。"
+    "note": "取得日の不一致により、2026-12-08の整合済み保存データを表示"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1052,12 +1052,11 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-08",
-      "report_target_market_date": "2026-12-07",
       "sector_market_date": "2026-12-08",
       "stock_market_date": "2026-12-08",
-      "benchmark_market_date": "2026-12-08",
+      "benchmark_market_date": null,
       "aligned": true,
-      "benchmark_aligned": true
+      "benchmark_aligned": false
     }
   },
   "market_regime": {

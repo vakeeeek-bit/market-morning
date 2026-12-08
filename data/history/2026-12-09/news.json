@@ -1,0 +1,164 @@
+{
+  "report_date": "2026-12-09",
+  "target_market_date": "2026-12-08",
+  "updated_at": "2026-12-09T06:55:00+09:00",
+  "publication_mode": "verified_news",
+  "coverage_status": "partial",
+  "coverage_note": "一次資料・公式指数を実読できた4件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
+  "collected_at": "2026-12-09T06:55:00+09:00",
+  "edition": "live",
+  "articles": [
+    {
+      "id": "dec8-nikkei",
+      "title": "日経平均60,012.33円、0.65%高",
+      "published_date": "2026-12-08",
+      "publisher": "Nikkei Indexes",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261208&idx=nk225",
+      "fact": "日経平均は388.97円高の60,012.33円。102銘柄上昇、122銘柄下落、1銘柄変わらず。",
+      "analysis": "TOPIX・17業種と併用し、日経主導の狭い上昇を評価。",
+      "limitations": "日経225内のBreadthで市場全体ではない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-09T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261208&idx=nk225",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec8-topix",
+      "title": "TOPIXは3,893.24、0.01%高",
+      "published_date": "2026-12-08",
+      "publisher": "JPX",
+      "source_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
+      "fact": "TOPIXは12月8日15:30に3,893.24、前日比+0.36（+0.01%）。",
+      "analysis": "日経+0.65%との乖離を市場幅評価に使用。",
+      "limitations": "公式終値であり、材料別寄与は示さない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-09T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec8-japan-gdp",
+      "title": "7-9月期GDP2次速報、実質前期比-0.2%",
+      "published_date": "2026-12-08",
+      "publisher": "内閣府",
+      "source_url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe263_2/gdemenuja.html",
+      "fact": "実質GDPは前期比-0.2%、名目GDPは前期比+0.3%。",
+      "analysis": "国内景気の確認材料だが市場の単独原因とはしない。",
+      "limitations": "速報値・2次速報の区別と改定可能性を保持。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-09T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe263_2/gdemenuja.html",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec8-9-fomc-calendar",
+      "title": "FOMCは12月8-9日開催",
+      "published_date": "2026-12-08",
+      "publisher": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "fact": "声明は12月9日14:00 ET、会見14:30 ET（日本時間10日04:00、04:30）。",
+      "analysis": "結果前のため方向を置かず、発表後の同日反応を確認する。",
+      "limitations": "予定であって決定・実績ではない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-09T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    }
+  ]
+}

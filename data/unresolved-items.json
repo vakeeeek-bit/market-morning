@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:55:00+09:00",
+  "updated_at": "2026-12-09T06:55:00+09:00",
   "source_report_date": "2026-12-08",
   "items": [
     {
       "id": "contracts",
       "status": "QUALIFIED",
-      "missing": "Gold・Silver・WTI・Brent・Copperは12月4日値を取得したが先物限月を特定できず、商品・在庫に依存する断定から除外。",
+      "missing": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
       "impact": "商品・在庫・先物限月に依存する分析を除外。",
-      "last_checked_at": "2026-12-08T06:55:00+09:00",
+      "last_checked_at": "2026-12-09T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -75,6 +75,30 @@
           "result": "Gold・Silver・WTI・Brent・Copperは12月4日値を取得したが先物限月を特定できず、商品・在庫に依存する断定から除外。",
           "source_urls": [],
           "checked_at": "2026-12-08T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -92,7 +116,7 @@
       "status": "QUALIFIED",
       "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
       "impact": "網羅性を前提とする断定を除外。",
-      "last_checked_at": "2026-12-08T06:55:00+09:00",
+      "last_checked_at": "2026-12-09T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -160,6 +184,30 @@
           "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
           "source_urls": [],
           "checked_at": "2026-12-08T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -177,7 +225,7 @@
       "status": "QUALIFIED",
       "missing": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
       "impact": "添付v2との差分監査ができない。",
-      "last_checked_at": "2026-12-08T06:55:00+09:00",
+      "last_checked_at": "2026-12-09T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -245,6 +293,30 @@
           "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
           "source_urls": [],
           "checked_at": "2026-12-08T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -260,9 +332,9 @@
     {
       "id": "stale_cross_asset",
       "status": "QUALIFIED",
-      "missing": "米2年・10年債利回り、USD/JPY、DXY、EUR/USD、商品は米株12月7日より1市場日以上古い12月4日値。米株との同時因果から除外。米金利差は同じ12月4日の4.79%と5.01%だけで+22bpを計算。",
-      "impact": "12月7日株価と12月4日金利・FX・商品の同時反応を保留。",
-      "last_checked_at": "2026-12-08T06:55:00+09:00",
+      "missing": "DXY、米2年・10年債利回り、商品、暗号資産は米株12月8日より1市場日古い12月7日値。米株との同時因果から除外。米金利差は同じ12月7日のみで+22bp。",
+      "impact": "12月8日株価と12月7日DXY・米金利・商品・暗号資産の同時反応を保留。",
+      "last_checked_at": "2026-12-09T06:55:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -330,6 +402,30 @@
           "result": "米2年・10年債利回り、USD/JPY、DXY、EUR/USD、商品は米株12月7日より1市場日以上古い12月4日値。米株との同時因果から除外。米金利差は同じ12月4日の4.79%と5.01%だけで+22bpを計算。",
           "source_urls": [],
           "checked_at": "2026-12-08T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "DXY、米2年・10年債利回り、商品、暗号資産は米株12月8日より1市場日古い12月7日値。米株との同時因果から除外。米金利差は同じ12月7日のみで+22bp。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "DXY、米2年・10年債利回り、商品、暗号資産は米株12月8日より1市場日古い12月7日値。米株との同時因果から除外。米金利差は同じ12月7日のみで+22bp。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "DXY、米2年・10年債利回り、商品、暗号資産は米株12月8日より1市場日古い12月7日値。米株との同時因果から除外。米金利差は同じ12月7日のみで+22bp。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "DXY、米2年・10年債利回り、商品、暗号資産は米株12月8日より1市場日古い12月7日値。米株との同時因果から除外。米金利差は同じ12月7日のみで+22bp。",
+          "source_urls": [],
+          "checked_at": "2026-12-09T06:55:00+09:00"
         }
       ],
       "affected_components": [
@@ -341,30 +437,6 @@
       ],
       "excluded_from_publication": true,
       "first_seen_at": "2026-11-24T06:55:00+09:00"
-    },
-    {
-      "id": "japan_market_date_mismatch",
-      "status": "BLOCK",
-      "missing": "日本17業種は12月7日、34銘柄は12月4日。再取得は1/17業種・9/34銘柄で品質ゲート未達。",
-      "impact": "日本株実績の統合単位、34銘柄Breadth・ランキングを停止。公式指数・17業種だけを別の確認済み材料として使用。",
-      "last_checked_at": "2026-12-08T06:55:00+09:00",
-      "next_action": "次回取得で17/17業種・34/34銘柄を同一12月7日基準で再取得。",
-      "attempts": [
-        {
-          "method": "scripts/update_japan_market.py再取得",
-          "result": "YFinance rate limit。1/17業種・9/34銘柄で不採用、既存データを保全。",
-          "source_urls": [],
-          "checked_at": "2026-12-08T06:55:00+09:00"
-        }
-      ],
-      "affected_components": [
-        "japan_market"
-      ],
-      "excluded_claims": [
-        "34銘柄Breadth・騰落ランキング・統合日本株実績"
-      ],
-      "excluded_from_publication": true,
-      "first_seen_at": "2026-12-08T06:55:00+09:00"
     }
   ]
 }

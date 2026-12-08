@@ -2,50 +2,57 @@
   "version": "1.0",
   "description": "確認済み一次資料の表示設定",
   "items": {
-    "dec7-nikkei": {
+    "dec8-nikkei": {
       "primary_page": "japan",
       "priority": 100,
       "attention_points": [
-        "日経225内のBreadthで市場全体ではない"
+        "日経225内の騰落で市場全体ではない"
       ]
     },
-    "dec4-nvidia-nt10q": {
-      "primary_page": "world",
+    "dec8-topix": {
+      "primary_page": "japan",
       "priority": 95,
       "attention_points": [
-        "調査結果と最終影響は未確定"
+        "日経との乖離を確認"
       ]
     },
-    "dec7-tesla-spacex": {
+    "dec8-japan-gdp": {
+      "primary_page": "japan",
+      "priority": 90,
+      "attention_points": [
+        "市場の単独原因とはしない"
+      ]
+    },
+    "dec8-9-fomc-calendar": {
       "primary_page": "world",
       "priority": 85,
       "attention_points": [
-        "市場全体下落の単独原因とはしない"
+        "予定と決定を分離"
       ]
     }
   },
-  "report_date": "2026-12-08",
-  "target_market_date": "2026-12-07",
-  "updated_at": "2026-12-08T06:55:00+09:00",
-  "collected_at": "2026-12-08T06:55:00+09:00",
+  "report_date": "2026-12-09",
+  "target_market_date": "2026-12-08",
+  "updated_at": "2026-12-09T06:55:00+09:00",
+  "collected_at": "2026-12-09T06:55:00+09:00",
   "edition": "live",
   "coverage_status": "partial",
-  "coverage_note": "一次資料・公式指数を実読できた3件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
+  "coverage_note": "一次資料・公式指数を実読できた4件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
   "articles": [
     {
-      "id": "dec7-nikkei",
-      "title": "日経平均59,623.36円、0.54%安",
-      "published_date": "2026-12-07",
+      "id": "dec8-nikkei",
+      "title": "日経平均60,012.33円、0.65%高",
+      "published_date": "2026-12-08",
       "publisher": "Nikkei Indexes",
-      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261207&idx=nk225",
-      "fact": "日経平均は321.37円安の59,623.36円。81銘柄上昇、143銘柄下落、1銘柄変わらず。",
-      "analysis": "TOPIX・17業種と併用し、指数安と業種選別を評価。",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261208&idx=nk225",
+      "fact": "日経平均は388.97円高の60,012.33円。102銘柄上昇、122銘柄下落、1銘柄変わらず。",
+      "analysis": "TOPIX・17業種と併用し、日経主導の狭い上昇を評価。",
       "limitations": "日経225内のBreadthで市場全体ではない。",
-      "market_reaction_status": "verified",
-      "market_reaction": "日経平均−0.54%、TOPIX−0.60%",
-      "verified_at": "2026-12-08T06:55:00+09:00",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-09T06:55:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261207&idx=nk225",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261208&idx=nk225",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -71,19 +78,19 @@
       }
     },
     {
-      "id": "dec4-nvidia-nt10q",
-      "title": "NVIDIA、四半期報告書の提出遅延を通知",
-      "published_date": "2026-12-04",
-      "publisher": "U.S. SEC / NVIDIA",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000251/nvda-20261025.htm",
-      "fact": "NVIDIAは四半期報告書を期限内に提出できず、独立調査、台湾向け規制対象製品の出荷・コンプライアンス再評価、従来の開示統制評価への不依拠を公表。",
-      "analysis": "ガバナンスと輸出規制対応の不確実性が増えた。",
-      "limitations": "調査結果・最終影響は未確定。",
-      "market_reaction_status": "verified",
-      "market_reaction": "NVIDIA株は12月7日に5.76%安",
-      "verified_at": "2026-12-08T06:55:00+09:00",
+      "id": "dec8-topix",
+      "title": "TOPIXは3,893.24、0.01%高",
+      "published_date": "2026-12-08",
+      "publisher": "JPX",
+      "source_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
+      "fact": "TOPIXは12月8日15:30に3,893.24、前日比+0.36（+0.01%）。",
+      "analysis": "日経+0.65%との乖離を市場幅評価に使用。",
+      "limitations": "公式終値であり、材料別寄与は示さない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-09T06:55:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000251/nvda-20261025.htm",
+      "verification_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -109,19 +116,57 @@
       }
     },
     {
-      "id": "dec7-tesla-spacex",
-      "title": "TeslaとSpaceX、統合協議を終了",
-      "published_date": "2026-12-07",
-      "publisher": "U.S. SEC / Tesla",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026080728/tsla-20261207.htm",
-      "fact": "TeslaとSpaceXの特別委員会は評価・その他条件で合意できず、統合協議を終了。",
-      "analysis": "大型グロースの企業固有イベントリスクを示す。",
-      "limitations": "市場全体下落の単独原因とはしない。",
-      "market_reaction_status": "verified",
-      "market_reaction": "Tesla株は12月7日に10.37%安",
-      "verified_at": "2026-12-08T06:55:00+09:00",
+      "id": "dec8-japan-gdp",
+      "title": "7-9月期GDP2次速報、実質前期比-0.2%",
+      "published_date": "2026-12-08",
+      "publisher": "内閣府",
+      "source_url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe263_2/gdemenuja.html",
+      "fact": "実質GDPは前期比-0.2%、名目GDPは前期比+0.3%。",
+      "analysis": "国内景気の確認材料だが市場の単独原因とはしない。",
+      "limitations": "速報値・2次速報の区別と改定可能性を保持。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-09T06:55:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026080728/tsla-20261207.htm",
+      "verification_url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe263_2/gdemenuja.html",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec8-9-fomc-calendar",
+      "title": "FOMCは12月8-9日開催",
+      "published_date": "2026-12-08",
+      "publisher": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "fact": "声明は12月9日14:00 ET、会見14:30 ET（日本時間10日04:00、04:30）。",
+      "analysis": "結果前のため方向を置かず、発表後の同日反応を確認する。",
+      "limitations": "予定であって決定・実績ではない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-09T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "verification_status": "PASS",
       "verification": {
         "source_read": {

@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-09T06:55:00+09:00",
-  "report_date": "2026-12-09",
+  "updated_at": "2026-12-10T06:46:00+09:00",
+  "report_date": "2026-12-10",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-08",
+  "period_end": "2026-12-09",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-09",
+    "latest_report_date": "2026-12-10",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -16,6 +16,190 @@
     {
       "theme": "米物価と金融政策",
       "timeline": [
+        {
+          "date": "2026-03-18",
+          "title": "FRBは利下げを急がず据え置き",
+          "fact": "FOMCは政策金利を3.50〜3.75%に据え置き、インフレはなおやや高いと説明しました。",
+          "market_impact": "景気を支える利下げ期待より、物価と中東情勢を見極める姿勢が優先されました。",
+          "source_ids": [
+            "fed-mar18"
+          ]
+        },
+        {
+          "date": "2026-04-29",
+          "title": "高金利の長期化が市場の前提に",
+          "fact": "FOMCは3.50〜3.75%を維持しました。",
+          "market_impact": "株式市場では、成長率だけでなく高い資本コストに耐えられる利益と財務が重視される状態が続きました。",
+          "source_ids": [
+            "fed-apr29"
+          ]
+        },
+        {
+          "date": "2026-09-16",
+          "title": "FRBが0.25%利上げ",
+          "fact": "FOMCは政策金利を3.75〜4.00%へ引き上げました。",
+          "market_impact": "物価再加速への警戒が政策変更につながり、高PER株への金利負担が一段と意識されました。",
+          "source_ids": [
+            "fed-sep16"
+          ]
+        },
+        {
+          "date": "2026-10-14",
+          "title": "CPI上振れで追加利上げ観測が再燃",
+          "fact": "米9月CPIは前月比+0.6%、前年比+3.7%。NASDAQ総合は1.88%安、Russell2000は約1.9%安でした。",
+          "market_impact": "高金利が長引くとの見方から、将来利益と借入資金への依存が大きい銘柄ほど売られました。",
+          "source_ids": [
+            "oct15-0",
+            "reaction14"
+          ]
+        },
+        {
+          "date": "2026-10-15",
+          "title": "米PPIと小売が公表",
+          "fact": "PPIの物価上昇と名目小売の増加を確認。前月改定も反映",
+          "market_impact": "物価警戒は残るが主要指数は反発。単一指標から値動きを断定しない",
+          "source_ids": [
+            "oct16-ppi",
+            "oct16-retail",
+            "reaction15"
+          ]
+        },
+        {
+          "date": "2026-10-16",
+          "title": "物価警戒の中で安全資産需要",
+          "fact": "AI・半導体株が下落する一方、国債には逃避需要が入りました。",
+          "market_impact": "『物価高なら金利高・株安』だけでは説明できず、信用不安を加えて読む局面です。",
+          "source_ids": [
+            "us-close-1016"
+          ]
+        },
+        {
+          "date": "2026-10-19",
+          "title": "輸入物価と実体生産を確認",
+          "fact": "16日輸入物価上昇と生産増を一次確認。景気と物価は別に評価（19日朝の確認整理）",
+          "market_impact": "物価警戒は維持。ただし金利は古い正本で当日方向を断定しない",
+          "source_ids": [
+            "oct19-0",
+            "oct19-1"
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "title": "20日朝の認識更新",
+          "fact": "19日米AI反発報道と新制裁を確認。正本値は16日、金利15日",
+          "market_impact": "昨日の一律慎重姿勢を条件付きで弱める。ただし反発の広がりと企業利益・資金調達改善を伴うまで信用不安解消とはしない。",
+          "source_ids": [
+            "oct20-reaction",
+            "oct20-0"
+          ]
+        },
+        {
+          "date": "2026-10-28",
+          "title": "FOMCは据え置き、反対2名は利上げを選好",
+          "fact": "FOMCは政策金利を3.75〜4.00%に据え置いた。採決は10対2で、Cook理事とHammack総裁は0.25ポイント利上げを選好した。",
+          "market_impact": "据え置き後も米株は小幅高、SOXはS&P500を1.47ポイント上回った。ただし米金利正本は10月27日で、決定後の金利反応は未確認。",
+          "source_ids": [
+            "oct29-fomc",
+            "oct28-market"
+          ]
+        },
+        {
+          "date": "2026-10-29",
+          "title": "成長加速とPCE物価の粘着を同時確認",
+          "fact": "米Q3実質GDPは年率+3.4%、9月PCE物価は前年比+3.6%、コア+3.1%。",
+          "market_impact": "景気の底堅さとインフレ粘着が同居し、NASDAQ100は下落、小型株・金融は上昇。単独因果は断定しない。",
+          "source_ids": [
+            "oct30-us-gdp",
+            "oct30-us-pce",
+            "oct30-market"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "title": "週明けは米雇用・物価イベント待ち",
+          "fact": "30日ECIは前期比+0.8%、今週はISM・JOLTS・雇用統計、来週はCPIを予定。",
+          "market_impact": "同日米金利が未収集のため金利因果は保留。",
+          "source_ids": [
+            "nov2-weekend"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "title": "ISM拡大と価格圧力",
+          "fact": "PMI55.5、価格75.2。米金利2日値は未確認。",
+          "market_impact": "XLI・XLB・XLF上昇、ハイテク下落。単独因果は保留。",
+          "source_ids": [
+            "nov3-ism",
+            "nov3-market"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "title": "ISMサービスは拡大・価格高止まり",
+          "fact": "PMI54.5、雇用51.4、価格73.0。",
+          "market_impact": "米株は広く上昇。同日金利と指標単独寄与は保留。",
+          "source_ids": [
+            "nov5-ism",
+            "nov5-market"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "title": "生産性改善でもFRBの引き締め姿勢継続",
+          "fact": "Q3非農業部門生産性は年率+3.6%。ハマック総裁は制約的スタンスへの移行を支持。",
+          "market_impact": "同日株価は急落。金利反応は基準日差で保留。",
+          "source_ids": [
+            "nov6-bls",
+            "nov6-hammack",
+            "nov6-market"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "title": "米雇用は底堅く賃金も増加",
+          "fact": "非農業部門雇用+16.5万人、失業率4.1%、平均時給前月比+0.4%。過去2か月は合計+8.4万人改定。",
+          "market_impact": "景気急減速観測を後退させる一方、金利高止まりリスクを残した。",
+          "source_ids": [
+            "nov9-bls"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "title": "日米株が広く反発",
+          "fact": "日本は日経平均+2.33%、TOPIX+2.97%。米国は主要6指数と11業種ETF代理が全て上昇し、SOX+6.85%。",
+          "market_impact": "VIXは19.92へ低下。ただしNVIDIA逆行安とNASDAQ新安値超過で内部選別は残存。",
+          "source_ids": [
+            "nov10-market-rebound"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "title": "CPI上振れで米株が反落",
+          "fact": "10月CPIは総合+0.4%、コア+0.3%前月比。米主要6指数は下落。",
+          "market_impact": "米金利とドルが上昇し、情報技術ETF代理が11業種最下位。",
+          "source_ids": [
+            "nov11-us-cpi",
+            "nov11-us-market"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "title": "CPI後の株安からAI主導で反発",
+          "fact": "11日は米債券市場休場の中、S&P500+1.31%、VIX-10.12%。",
+          "market_impact": "同日金利を確認できないため、金融政策期待の変化を株価だけから断定しない。",
+          "source_ids": [
+            "nov12-us-market"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "title": "PPI前に米小型株が劣後",
+          "fact": "11月12日は米主要6指数が下落し、Russell2000が最弱。",
+          "market_impact": "Russell2000-1.66%、VIX+6.92%。",
+          "source_ids": [
+            "nov13-us-market"
+          ]
+        },
         {
           "date": "2026-11-13",
           "title": "米PPI上昇と金利警戒",
@@ -111,6 +295,17 @@
             "dec8-nikkei",
             "dec8-topix"
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "title": "FOMCは25bp利上げ、株は急落後に回復",
+          "fact": "政策金利を4.00〜4.25%へ引き上げ、2027年末中央値は4.6%。",
+          "market_impact": "S&P500は発表後最大1.4%下落から+0.01%へ回復。SOX+3.29%、Russell+0.68%。",
+          "source_ids": [
+            "dec9-fomc",
+            "dec9-fomc-projections",
+            "dec9-us-market"
+          ]
         }
       ],
       "initial_view": {
@@ -118,16 +313,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-08",
-        "text": "FOMC結果前にS&P500+0.48%、NASDAQ100+0.90%。結果は未発表。"
+        "date": "2026-12-09",
+        "text": "FOMCは25bp利上げ、2027年末の政策金利中央値は4.6%。"
       },
       "market_reaction": {
-        "date": "2026-12-08",
-        "text": "VIX-6.15%だがRussell-0.32%、米取引所Breadthはマイナス。金利同時値は未確認。"
+        "date": "2026-12-09",
+        "text": "S&P500は最大1.4%下落後にほぼ横ばい、NASDAQ+0.16%、Russell+0.68%。FOMC後の同日金利値は未取得。"
       },
-      "current_view": "FOMC前に大型株は反発したが市場内部は未改善。政策結果と同日金利を待ち、広いリスクオンとは評価しない。",
-      "japan_impact": "日経寄与型には支援候補。銀行・輸出株はFOMC後の同日金利・USD/JPY取得後に再評価。",
-      "counter_evidence": "VIX低下と大型株上昇は警戒後退を示す一方、SOX・Russell・Breadthは追随していない。",
+      "current_view": "利上げと追加引き締め経路は確認したが、株式は急落を吸収。インフレ警戒は継続し、CPI後の金利・ドルで再評価。",
+      "japan_impact": "SOX・小型株反発は半導体・機械の支援候補。銀行・輸出株はFOMC後の同日金利・USD/JPY取得後に再評価。",
+      "counter_evidence": "株価回復は政策ショック吸収を示す一方、FOMCは追加利上げを示唆しCPIは未発表。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -181,12 +376,273 @@
         "dec8-nikkei",
         "dec8-topix",
         "dec8-japan-gdp",
-        "dec8-9-fomc-calendar"
+        "dec8-9-fomc-calendar",
+        "dec9-fomc",
+        "dec9-fomc-projections",
+        "dec9-us-market",
+        "dec10-cpi-schedule"
       ]
     },
     {
       "theme": "AI・半導体：需要拡大から採算選別へ",
       "timeline": [
+        {
+          "date": "2026-04-16",
+          "title": "ASML・TSMCがAI需要の強さを確認",
+          "fact": "両社の見通しは、クラウド各社のAI向け設備投資と先端半導体需要の継続を示しました。",
+          "market_impact": "AI投資の持続性が確認され、半導体装置・先端ロジックへの成長期待が相場を支えました。",
+          "source_ids": [
+            "ai-apr16"
+          ]
+        },
+        {
+          "date": "2026-07-20",
+          "title": "ASML株上昇、期待が株価へ集中",
+          "fact": "ASML株は年初来約60%上昇し、AI設備需要への期待が一段と高まりました。",
+          "market_impact": "実需の強さと同時に、株価へ織り込まれた期待の大きさもリスクになりました。",
+          "source_ids": [
+            "ai-jul20"
+          ]
+        },
+        {
+          "date": "2026-09-14",
+          "title": "AI投資の採算懸念で半導体が急落",
+          "fact": "AI投資の減速警戒を受け、米半導体株が大きく売られました。",
+          "market_impact": "『需要が増えるか』だけでなく、『巨額投資を利益で回収できるか』が評価軸に加わりました。",
+          "source_ids": [
+            "ai-sep14"
+          ]
+        },
+        {
+          "date": "2026-10-14",
+          "title": "強い需要見通しでも株価は下落",
+          "fact": "ASMLは2028年まで需要が供給を上回る見通しを示しましたが、SOXは約4%下落しました。",
+          "market_impact": "需要崩壊ではなく、金利上昇・資金調達負担・高い株価評価が実需の強さを上回ったと整理できます。",
+          "source_ids": [
+            "oct15-2",
+            "reaction14"
+          ]
+        },
+        {
+          "date": "2026-10-15",
+          "title": "実需の強さと株価の選別が続く",
+          "fact": "TSMCは増益・強いQ4見通し。米主要指数反発でも半導体弱含み",
+          "market_impact": "設備需要と負債・評価倍率を分離。全面回復は未確認",
+          "source_ids": [
+            "oct16-tsmc",
+            "reaction15"
+          ]
+        },
+        {
+          "date": "2026-10-16",
+          "title": "AI投資の資金調達へ焦点移動",
+          "fact": "CoreWeave株は12%安、債券利回りは15%超。SOXは8日続落しました。",
+          "market_impact": "需要の有無より、誰が高い資本コストで投資を継続できるかが評価軸になりました。",
+          "source_ids": [
+            "ai-credit-1016",
+            "us-close-1016"
+          ]
+        },
+        {
+          "date": "2026-10-19",
+          "title": "週明けは実需・信用・評価を分離",
+          "fact": "16日正本は半導体・NASDAQ100がダウより大幅安（19日朝の確認整理）",
+          "market_impact": "TSMC需要の強さだけでAI信用不安解消とは扱わない",
+          "source_ids": [
+            "us-close-1016",
+            "oct19-3"
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "title": "20日朝の認識更新",
+          "fact": "19日米AI反発報道と新制裁を確認。正本値は16日、金利15日",
+          "market_impact": "昨日の一律慎重姿勢を条件付きで弱める。ただし反発の広がりと企業利益・資金調達改善を伴うまで信用不安解消とはしない。",
+          "source_ids": [
+            "oct20-reaction",
+            "oct20-0"
+          ]
+        },
+        {
+          "date": "2026-10-21",
+          "title": "AI・半導体が反発",
+          "fact": "Reutersは情報技術とSOXの上昇を報道。外部値は正本価格に採用しない。",
+          "market_impact": "20日の価値株優位から21日はAI・半導体へ日次で回転した。",
+          "source_ids": [
+            "oct22-market"
+          ]
+        },
+        {
+          "date": "2026-10-22",
+          "title": "AI投資採算懸念で半導体が再び急落",
+          "fact": "ReutersはNASDAQが2.60%、SOXが6.7%下落したと報道。外部値は正本価格に採用しない。",
+          "market_impact": "前日の反発から一転し、需要の有無より投資回収と資本コストへの警戒が優勢になった。",
+          "source_ids": [
+            "oct23-market"
+          ]
+        },
+        {
+          "date": "2026-10-23",
+          "title": "SOXは小幅反発、全面回復ではない",
+          "fact": "正本でSOX+0.44%、XLK+0.49%。S&P500は-0.52%。",
+          "market_impact": "22日の急落後に半導体は下げ止まったが、11業種中上昇は3業種。",
+          "source_ids": [
+            "oct26-market"
+          ]
+        },
+        {
+          "date": "2026-10-26",
+          "title": "週明けは反発の持続性を検証",
+          "fact": "23日正本のSOX反発と、11業種中3業種のみ上昇という狭さを分けて確認。",
+          "market_impact": "半導体を一方向の逆風から、国内市場幅を伴うか確認する段階へ変更。",
+          "source_ids": [
+            "oct26-market"
+          ]
+        },
+        {
+          "date": "2026-10-27",
+          "title": "半導体反発が加速する一方、業種幅は縮小",
+          "fact": "SOX+3.60%、NASDAQ100+1.29%。米11業種ETFは5上昇・6下落。",
+          "market_impact": "AI需要期待は回復したが、指数上昇は半導体・大型グロースへの集中を伴う。",
+          "source_ids": [
+            "oct28-market"
+          ]
+        },
+        {
+          "date": "2026-10-29",
+          "title": "Alphabet決算後に大型テック集中が逆回転",
+          "fact": "NASDAQ100-1.38%、SOX-1.42%に対しRussell2000+1.01%。11業種ETF代理は9上昇。",
+          "market_impact": "AI需要の有無より、巨額投資の回収と資本負担が再び評価軸になった。",
+          "source_ids": [
+            "oct30-market"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Intel後に半導体急落",
+          "fact": "Intel Q3後の30日、SOX-7.20%、NASDAQ100-3.46%。",
+          "market_impact": "AI・半導体集中の逆回転が拡大。",
+          "source_ids": [
+            "nov2-intel",
+            "nov2-market"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "title": "半導体続落と大型AI光接続取引",
+          "fact": "SOX-3.37%。MarvellはLumentum買収の最終契約。",
+          "market_impact": "中期需要期待と短期の希薄化・統合リスクが併存。",
+          "source_ids": [
+            "nov3-marvell",
+            "nov3-market"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "title": "広い株高の裏で半導体逆行安",
+          "fact": "SOX-3.13%、XLK-0.01%、8/11業種ETF上昇。",
+          "market_impact": "AI集中から非半導体へのローテーション。",
+          "source_ids": [
+            "nov5-market"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "title": "SOX-12.25%、AI投資選別が全面急落へ",
+          "fact": "SOX-12.25%、NASDAQ100-6.36%、XLK-8.00%、VIX+69.66%。",
+          "market_impact": "AI関連の売りが11業種すべてへ拡大。",
+          "source_ids": [
+            "nov6-market",
+            "nov6-ap"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "title": "急落後に半導体が自律反発",
+          "fact": "SOX+4.21%、NASDAQ100+1.35%だが前日の下落を取り戻せず、NASDAQは週間4週続落。",
+          "market_impact": "AI投資テーマは崩壊ではなく高ボラの採算選別局面。日本は同日全面安。",
+          "source_ids": [
+            "nov9-reuters-us",
+            "nov9-reuters-jp"
+          ]
+        },
+        {
+          "date": "2026-11-08",
+          "title": "週末時点でも調整継続を基本線",
+          "fact": "6日はSOXが反発した一方、NASDAQは週間4週続落。日本は6日に全面安となった。",
+          "market_impact": "単日の反発をトレンド転換とせず、9日は市場幅とVIXを確認する。",
+          "source_ids": [
+            "nov9-reuters-us",
+            "nov9-reuters-jp"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "title": "CPI後はテックが相対劣後",
+          "fact": "NASDAQ-0.74%、NASDAQ100-0.60%、SOX-0.35%。",
+          "market_impact": "XLK-1.15%が業種最下位。ただしSOXはS&P500並みで全面崩れではない。",
+          "source_ids": [
+            "nov11-us-market"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "title": "CoreWeave決算後に半導体が急反発",
+          "fact": "CoreWeaveは通期売上高見通しを130億〜133億ドルへ引き上げ。SOX+5.66%、NASDAQ100+2.28%。",
+          "market_impact": "AI需要懸念が和らいだが、単日反発であり高CAPEX・資金調達負担は残る。",
+          "source_ids": [
+            "nov12-coreweave",
+            "nov12-us-market"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "title": "NVIDIA CEO交代",
+          "fact": "NVIDIAはフアン氏の即時辞任とクレス氏の暫定CEO就任を発表。",
+          "market_impact": "SOX-0.54%、日本電機精密ETF代理-1.31%。",
+          "source_ids": [
+            "nov13-nvidia",
+            "nov13-us-market",
+            "nov13-japan-market"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "title": "半導体・情報技術へ売り集中",
+          "fact": "NVIDIA経営移行後の不透明感とPPIが重なった。",
+          "market_impact": "SOX-3.43%、NASDAQ100-1.22%、XLK-2.01%。",
+          "source_ids": [
+            "nov16-us-close"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "title": "NVIDIA四半期決算",
+          "fact": "NVIDIAの8～10月期売上高は1,158億ドル、前年同期比103%増。データセンター部門は1,076億ドルで110%増えた。",
+          "market_impact": "18日の米取引でNVIDIA株は下落。NASDAQ総合は上昇。",
+          "source_ids": [
+            "nov19-nv"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "title": "半導体売りが世界株へ拡大",
+          "fact": "SOX−10.73%、NASDAQ100−5.61%、S&P500−3.70%。",
+          "market_impact": "米11業種は1上昇・10下落、XLK−7.27%、VIX+26.20%。AI・半導体の評価調整が広範化した。",
+          "source_ids": [
+            "nov23-market"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "title": "NVIDIA CEO復帰で半導体が急反発",
+          "fact": "NVIDIAはJensen Huang氏のCEO復帰を発表。SOXは14.03%上昇した。",
+          "market_impact": "経営不確実性の一部後退でAI関連株が買い戻されたが、20日急落前水準の完全回復とAI投資採算懸念の解消は未確認。",
+          "source_ids": [
+            "nov24-nvidia",
+            "nov24-market"
+          ]
+        },
         {
           "date": "2026-11-24",
           "title": "日本反発後に米半導体が再反落",
@@ -283,6 +739,15 @@
             "dec8-nikkei",
             "dec8-topix"
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "title": "SOX・小型株がFOMC後に反発",
+          "fact": "SOX+3.29%、NASDAQ100+0.60%、Russell2000+0.68%。",
+          "market_impact": "前日のSOX-0.65%、Russell-0.32%から反転し、半導体・小型へ物色が拡大。",
+          "source_ids": [
+            "dec9-us-market"
+          ]
         }
       ],
       "initial_view": {
@@ -290,16 +755,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-08",
-        "text": "NASDAQ100+0.90%に対しSOX-0.65%。"
+        "date": "2026-12-09",
+        "text": "SOX+3.29%、NASDAQ100+0.60%、Russell2000+0.68%。"
       },
       "market_reaction": {
-        "date": "2026-12-08",
-        "text": "XLK+1.48%でも半導体指数は下落し、大型テックと半導体内部が分岐。"
+        "date": "2026-12-09",
+        "text": "半導体・小型・素材・資本財が相対優位。日本9日の電機安には未反映。"
       },
-      "current_view": "AI需要テーマは維持するが、12月8日の反発は大型テック中心。半導体全体の底打ちは未確認。",
-      "japan_impact": "情報通信は支援候補、半導体製造装置・電子部品はSOX劣後を反証として監視。",
-      "counter_evidence": "日本の電機・精密は+0.17%で小幅上昇し、SOX下落がそのまま波及していない。",
+      "current_view": "AI・半導体の変動性は高いが、前日の大型偏重からSOX・小型へ物色が広がった。持続性は日本株追随とCPI後で確認。",
+      "japan_impact": "電機・精密と機械の買い戻し候補。10日にTOPIXを上回れなければ波及不発。",
+      "counter_evidence": "日本9日の電機・精密は-1.62%。米反発は日本引け後で未織り込み。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -360,12 +825,234 @@
         "dec8-nikkei",
         "dec8-topix",
         "dec8-japan-gdp",
-        "dec8-9-fomc-calendar"
+        "dec8-9-fomc-calendar",
+        "dec9-us-market",
+        "dec9-nikkei",
+        "dec9-topix"
       ]
     },
     {
       "theme": "日銀・円相場と日本株",
       "timeline": [
+        {
+          "date": "2026-04-28",
+          "title": "日銀は0.75%を維持",
+          "fact": "日銀は無担保コール翌日物を0.75%程度に誘導しましたが、3委員は1.0%への引き上げを提案しました。",
+          "market_impact": "据え置きでも利上げ方向への圧力が明確になり、銀行・不動産・為替の選別材料になりました。",
+          "source_ids": [
+            "boj-apr28"
+          ]
+        },
+        {
+          "date": "2026-06-16",
+          "title": "日銀が1.0%へ利上げ",
+          "fact": "日銀は政策金利を1.0%程度へ引き上げ、物価上振れリスクと原油高を理由に金融緩和度を調整しました。",
+          "market_impact": "銀行には利ざや期待、住宅・不動産や高PER株には割引率上昇が意識されました。",
+          "source_ids": [
+            "boj-jun16"
+          ]
+        },
+        {
+          "date": "2026-09-18",
+          "title": "日銀が1.25%へ追加利上げ",
+          "fact": "日銀は政策金利を1.25%程度へ引き上げ、AI需要・原油・円安による物価上振れリスクを指摘しました。",
+          "market_impact": "利上げだけでは円高が定着せず、日本株では金利恩恵と輸入コストの影響が分かれました。",
+          "source_ids": [
+            "boj-sep18"
+          ]
+        },
+        {
+          "date": "2026-10-14",
+          "title": "米CPI後にドル高、日米金利差を再評価",
+          "fact": "米CPI上振れで追加利上げ観測が強まり、ドルは18か月ぶり高値圏へ上昇しました。",
+          "market_impact": "円安は輸出採算を支える一方、原油・輸入物価を通じて内需企業と家計の負担を増やします。",
+          "source_ids": [
+            "global-oct14"
+          ]
+        },
+        {
+          "date": "2026-10-15",
+          "title": "小枝委員が適時調整に言及",
+          "fact": "経済・物価に応じた政策調整の見解。新規決定ではない",
+          "market_impact": "銀行・不動産・輸出の反応を金利・為替と照合する",
+          "source_ids": [
+            "oct16-boj"
+          ]
+        },
+        {
+          "date": "2026-10-17",
+          "title": "日銀正常化の継続",
+          "fact": "物価が想定以上なら引き締めを速める必要性が示されました。",
+          "market_impact": "銀行の利ざや、不動産・高PERの割引率、円相場の三経路を確認します。",
+          "source_ids": [
+            "imf-boj-1017"
+          ]
+        },
+        {
+          "date": "2026-10-19",
+          "title": "政策発言と新規決定を区別",
+          "fact": "日銀16日挨拶は利上げ継続を説明。新法の免除も確認（19日朝の確認整理）",
+          "market_impact": "銀行・輸出・運輸の見方は金利・円・原油の実測で変更",
+          "source_ids": [
+            "oct19-5",
+            "oct19-2"
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "title": "20日朝の認識更新",
+          "fact": "19日米AI反発報道と新制裁を確認。正本値は16日、金利15日",
+          "market_impact": "昨日の一律慎重姿勢を条件付きで弱める。ただし反発の広がりと企業利益・資金調達改善を伴うまで信用不安解消とはしない。",
+          "source_ids": [
+            "oct20-reaction",
+            "oct20-0"
+          ]
+        },
+        {
+          "date": "2026-10-23",
+          "title": "CPIと金融システムリスクを会合前に確認",
+          "fact": "9月CPIは総合・生鮮除くとも前年比+2.1%。日銀はAI市場調整とNBFI連関を点検。",
+          "market_impact": "銀行・不動産・円敏感株は政策決定と金融安定評価を分けて確認。",
+          "source_ids": [
+            "oct26-cpi",
+            "oct26-boj"
+          ]
+        },
+        {
+          "date": "2026-10-27",
+          "title": "サービス価格と銀行高を会合前に確認",
+          "fact": "9月SPPIは前年比+3.7%。日本27日は銀行+2.55%、日経平均型+1.71%。",
+          "market_impact": "サービス価格の粘着性と会合前の金利感応株上昇を確認したが、単独因果は未確認。",
+          "source_ids": [
+            "oct28-boj-sppi",
+            "oct28-japan-market"
+          ]
+        },
+        {
+          "date": "2026-10-29",
+          "title": "日銀会合前に銀行高、機械・電機安",
+          "fact": "銀行+2.12%、公益+1.97%に対し機械-2.44%、電機精密-2.22%。日銀決定は30日予定。",
+          "market_impact": "金利敏感株の相対優位候補だが、決定前の価格であり政策結果を織り込んだと断定しない。",
+          "source_ids": [
+            "oct30-boj-schedule",
+            "oct30-japan-market"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "title": "日銀据え置き後の週明け",
+          "fact": "日銀は1.25%据え置き、物価上振れ、ETF売却加速を決定。",
+          "market_impact": "銀行・不動産・円の週明け反応を監視。",
+          "source_ids": [
+            "nov2-boj"
+          ]
+        },
+        {
+          "date": "2026-11-03",
+          "title": "日銀全文公表と日本休場",
+          "fact": "日銀は展望全文を公表。3日は東証現物休場。",
+          "market_impact": "2日は銀行-1.94%、不動産+1.08%。4日の再評価を待つ。",
+          "source_ids": [
+            "nov3-boj",
+            "nov3-jpx",
+            "nov3-market"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "title": "TOPIX優位と企業決算分化",
+          "fact": "日経平均型-1.34%、TOPIX型+0.24%。8058+7.88%、9432-6.02%。",
+          "market_impact": "商社・内需優位、電機精密劣後。",
+          "source_ids": [
+            "nov5-japan-market",
+            "nov5-mitsubishi",
+            "nov5-boj"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "title": "TOPIX・自動車が相対優位",
+          "fact": "日経平均型-2.02%、TOPIX型+0.39%、自動車+10.29%、7203+16.68%。",
+          "market_impact": "トヨタ決算と内需ローテーションが日経平均型の下落を相殺。",
+          "source_ids": [
+            "nov6-toyota",
+            "nov6-market"
+          ]
+        },
+        {
+          "date": "2026-11-07",
+          "title": "植田総裁が経常黒字と企業行動を講演",
+          "fact": "日銀はIMF講演全文を公表。11月10日に10月会合の主な意見を公表予定。",
+          "market_impact": "週末公表で反応は未確認。新規政策決定とは扱わない。",
+          "source_ids": [
+            "nov9-boj"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "title": "日銀主な意見に利上げ継続論",
+          "fact": "追加利上げ継続や中立金利への接近を唱える意見を確認。",
+          "market_impact": "新規政策決定ではなく、次回会合の確定経路とは扱わない。",
+          "source_ids": [
+            "nov11-boj-opinions"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "title": "日本は銀行・電機優位で続伸",
+          "fact": "日経平均+1.31%、TOPIX+0.92%。銀行ETF代理+2.31%で首位。",
+          "market_impact": "日銀企業物価前の金利感応株上昇だが、国内金利との単独因果は未確認。",
+          "source_ids": [
+            "nov12-honda"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "title": "10月企業物価は前年比+7.1%",
+          "fact": "円ベース輸入物価は前年比+24.8%でコスト圧力を再確認。",
+          "market_impact": "TOPIX+0.20%、銀行-0.55%、不動産+2.80%。",
+          "source_ids": [
+            "nov13-boj-cgpi",
+            "nov13-japan-market"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "title": "日本株は内需優位",
+          "fact": "日経平均+0.53%、TOPIX+0.11%。",
+          "market_impact": "17業種ETF代理は11上昇・6下落、小売・食品・運輸物流が上位。",
+          "source_ids": [
+            "nov16-japan-close"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "title": "日本GDP公表待ち",
+          "fact": "7-9月期GDP 1次速報は11月16日08:50公表予定。",
+          "market_impact": "公表前のため方向は未確認。円・国内金利・銀行と内需の反応待ち。",
+          "source_ids": [
+            "nov16-jp-gdp-schedule"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "title": "10月貿易統計速報",
+          "fact": "日本の10月輸出額は前年比20.5%増、数量は5.8%増。輸入額は21.6%増えた一方、数量は0.2%減。貿易赤字は4,765億円だった。",
+          "market_impact": "日本の18日終値は日経平均が59,024.28円（+0.28%）。TOPIX連動ETFは0.64%下落し、17業種ETFのうち14業種が下落した。",
+          "source_ids": [
+            "nov19-trade"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "title": "10月全国CPIはコア2.2%",
+          "fact": "総合+2.3%、生鮮食品除く総合+2.2%、生鮮食品・エネルギー除く総合+2.2%。",
+          "market_impact": "日銀正常化観測を残すが、同日の株価急落をCPI単独の反応とは扱わない。",
+          "source_ids": [
+            "nov23-jp-cpi",
+            "nov23-market"
+          ]
+        },
         {
           "date": "2026-11-23",
           "title": "東京市場は祝日休場",
@@ -468,6 +1155,16 @@
             "dec8-nikkei",
             "dec8-topix"
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "title": "日本は銀行・電機安、内需・情報通信高",
+          "fact": "日経-1.10%、TOPIX-0.57%。情報通信・食品・運輸が上昇、銀行・エネルギー・電機が下落。",
+          "market_impact": "前日の鉄鋼・銀行優位から業種リーダーが交代。",
+          "source_ids": [
+            "dec9-nikkei",
+            "dec9-topix"
+          ]
         }
       ],
       "initial_view": {
@@ -475,16 +1172,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-08",
-        "text": "日経+0.65%、TOPIX+0.01%。実質GDPは前期比-0.2%、日銀17時USD/JPY中値160.53。"
+        "date": "2026-12-09",
+        "text": "日経-1.10%、TOPIX-0.57%、銀行-2.24%、情報通信+2.02%。"
       },
       "market_reaction": {
-        "date": "2026-12-08",
-        "text": "鉄鋼・非鉄+2.19%、銀行+0.82%が上位、エネルギー-1.49%、自動車-1.40%が下位。"
+        "date": "2026-12-09",
+        "text": "銀行・輸出系が弱く、食品・運輸・情報通信が相対優位。"
       },
-      "current_view": "円安水準と日銀正常化の中期背景は維持するが、足元は日経主導と業種交代を重視。国内景気の弱さを単一原因にしない。",
-      "japan_impact": "日経寄与型、鉄鋼・銀行の持続性と、エネルギー・自動車の下げ止まりを分けて確認。",
-      "counter_evidence": "同日保存データは17/17業種・34/34銘柄で整合したが、日経225内は下落銘柄が上回り、広い上昇ではない。",
+      "current_view": "日銀会合前でも銀行優位は一方向ではない。FOMC後の円・国内金利と業種反応を同時確認する。",
+      "japan_impact": "銀行・自動車と内需・情報通信の相対強弱が政策織り込みの確認点。",
+      "counter_evidence": "日銀会合は12月17〜18日の予定で、利上げは未決定。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -543,7 +1240,11 @@
         "dec8-nikkei",
         "dec8-topix",
         "dec8-japan-gdp",
-        "dec8-9-fomc-calendar"
+        "dec8-9-fomc-calendar",
+        "dec9-nikkei",
+        "dec9-topix",
+        "dec17-boj-schedule",
+        "dec9-fomc"
       ]
     }
   ],
@@ -921,6 +1622,34 @@
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
+      "id": "dec9-fomc",
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve Board",
+      "published_at": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "id": "dec9-fomc-projections",
+      "title": "FOMC Economic Projections December 2026",
+      "publisher": "Federal Reserve Board",
+      "published_at": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "id": "dec9-us-market",
+      "title": "How major US stock indexes fared Wednesday 12/9/2026",
+      "publisher": "Associated Press",
+      "published_at": "2026-12-09",
+      "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
+    },
+    {
+      "id": "dec10-cpi-schedule",
+      "title": "Schedule of Selected Releases for December 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "published_at": "2026-12-07",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -1143,6 +1872,20 @@
       "publisher": "U.S. SEC / Tesla",
       "published_at": "2026-12-07",
       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026080728/tsla-20261207.htm"
+    },
+    {
+      "id": "dec9-nikkei",
+      "title": "日経平均日次サマリー 2026年12月9日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-09",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225"
+    },
+    {
+      "id": "dec9-topix",
+      "title": "TOPIX 2026年12月9日終値",
+      "publisher": "JPX",
+      "published_at": "2026-12-09",
+      "url": "https://www.jpx.co.jp/markets/indices/realvalues/"
     },
     {
       "id": "boj-apr28",
@@ -1430,6 +2173,13 @@
       "publisher": "Nikkei Indexes",
       "published_at": "2026-12-07",
       "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261207&idx=nk225"
+    },
+    {
+      "id": "dec17-boj-schedule",
+      "title": "Monetary Policy Meeting Schedule 2026",
+      "publisher": "Bank of Japan",
+      "published_at": "2026-12-04",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/"
     }
   ]
 }

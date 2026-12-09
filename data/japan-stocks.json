@@ -1,22 +1,22 @@
 {
-  "report_date": "2026-12-09",
-  "target_market_date": "2026-12-08",
-  "updated_at": "2026-12-09T06:55:00+09:00",
+  "report_date": "2026-12-10",
+  "target_market_date": "2026-12-09",
+  "updated_at": "2026-12-10T06:46:00+09:00",
   "report_type": "daily",
   "japan_quick_view": {
-    "headline": "日経主導の反発、鉄鋼・銀行へローテーション",
-    "summary": "日経は上昇したがTOPIX横ばい、日経225内も下落銘柄優勢。米大型テック反発は支援候補だがSOX・小型株の弱さが反証。実質GDPマイナスと鉄鋼・銀行高を同時に保持し、単一物語にまとめない。",
+    "headline": "FOMC後のSOX反発を追う一方、日本は内需・情報通信へ回転",
+    "summary": "日本は半導体・銀行が下落する一方、情報通信・食品・運輸が上昇。米国はFOMC利上げ直後の下落を戻し、半導体・小型株が前日の弱さから反発した。今日の日本株はSOX反発の追随力を確認するが、FOMCの追加引き締め示唆と今夜のCPIを同時に反証として置く。",
     "top_materials": [
-      "日本8日は日経平均60,012.33円（+0.65%）に対しTOPIXは3,893.24（+0.01%）。日経225は102上昇・122下落・1変わらずで、指数上昇を市場全体の上昇とは扱わない。17業種では鉄鋼・非鉄+2.19%、銀行+0.82%が上位、エネルギー資源-1.49%、自動車-1.40%が下位。",
-      "米8日はS&P500+0.48%、NASDAQ総合+0.84%、NASDAQ100+0.90%、ダウ+0.63%。一方SOX-0.65%、Russell2000-0.32%、NYSE・Nasdaqとも下落銘柄が上昇銘柄を上回り、XLC+1.69%・XLK+1.48%中心の狭い反発。",
-      "内閣府の7-9月期GDP2次速報は実質前期比-0.2%、名目前期比+0.3%。国内景気の弱さは確認材料だが、同日の業種別値動きの単独原因とは断定しない。",
-      "FOMCは12月8-9日開催、声明は日本時間10日04:00、会見04:30。結果発表前であり、利上げ・据え置き等を決定済みとして扱わない。12月10日22:30の米CPIも予想値未確認。",
-      "前回の『米テック安が小型・資本財へ拡大』から、今回は大型テックが反発した一方、SOX・小型株・Breadthは追随せず。日本も前回上位のエネルギー・自動車が下位へ反転し、鉄鋼・銀行が上位へ交代したため、全面的なリスクオンへの認識変更は見送る。"
+      "日本9日は日経平均59,354.99円（-1.10%）、TOPIX3,870.89（-0.57%）。17業種ETFでは情報通信・サービス+2.02%、食品+1.49%、運輸・物流+1.10%、小売+0.99%の4業種のみ上昇し、銀行-2.24%、エネルギー資源-1.99%、電機・精密-1.62%が下位。指数安を全面安とはせず、業種ローテーションとして分けて確認する。",
+      "FOMCは9日、政策金利を25bp引き上げ4.00〜4.25%とすることを全会一致で決定。インフレは高止まりと評価し、2027年末の政策金利中央値は4.6%。予定から決定へ更新したが、今後の毎会合の結果を確定したものではない。",
+      "米9日はS&P500+0.01%、NASDAQ総合+0.16%、NASDAQ100+0.60%、ダウ-0.01%。発表直後にS&P500は最大1.4%下げた後ほぼ横ばいまで戻り、SOX+3.29%、Russell2000+0.68%、素材+1.27%、資本財+1.09%が相対優位。前日の大型株だけの反発から、半導体・小型へ広がった。",
+      "米CPIは10日22:30 JSTに公表予定。時刻はBLS公式日程で確認したが、市場予想値は未確認で、上振れ・下振れを先回りしない。FOMC後の金利経路はCPIと同日米2年・10年、USD/JPYの反応で再評価する。",
+      "日銀会合は12月17〜18日。現時点では開催予定であり、利上げを決定済みとは扱わない。FOMC後の円・国内金利と、銀行・輸出株の相対反応が日本株への変更条件。"
     ],
     "individual_news_review": {
       "status": "partial",
       "story_count": 0,
-      "scope": "確認済み企業固有材料は0件。未調査や取得不能を『材料なし』とは扱わない"
+      "scope": "確認済み企業固有材料は0件。未調査や取得不能を「材料なし」と扱わない"
     },
     "total_story_count": 0,
     "top_stories": []
@@ -27,23 +27,23 @@
   "data_quality": {
     "overall": "QUALIFIED",
     "missing": [
-      "DXY、米2年・10年債利回り、商品、暗号資産は米株12月8日より1市場日古い12月7日値。株価との同時因果から除外。米金利差は同じ12月7日の4.79%と5.01%だけで+22bpを計算。",
+      "DXY、USD/JPY、EUR/USD、米2年・10年債利回り、商品、暗号資産は米株12月9日より1市場日古い12月8日値。FOMC後の同時因果から除外。米金利差は同じ12月8日の4.83%と5.01%だけで+18bpを計算。",
       "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品・在庫・限月に依存する断定から除外。",
-      "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+      "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
       "Project添付の正本4点はGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainを適用。"
     ],
     "differences": [
-      "米国株・VIX・米業種・日本指数・17業種・34銘柄・日銀17時FXは12月8日。DXY・米金利・商品・暗号資産は12月7日。値種別と市場日を分離。"
+      "米国株・VIX・米業種は12月9日。日本指数・17業種・34銘柄も12月9日だが、日本引け後の米FOMC反応は未反映。金利・為替・商品・暗号資産は12月8日。"
     ],
     "excluded": [
-      "12月8日株価と12月7日DXY・米金利・商品・暗号資産の同時因果",
+      "12月9日米株と12月8日金利・為替・商品・暗号資産の同時因果",
       "先物限月不明の商品断定",
       "未確認の全開示・評価変更・通商・制裁"
     ],
     "cautions": [
-      "日経225の102上昇・122下落は225銘柄内のBreadthで市場全体ではない。",
-      "米Breadthは取引所別の上昇・下落銘柄比であり、全銘柄の精密な騰落レシオではない。",
-      "USD/JPY・EUR/USDは日銀17:00気配レンジ中値でNY終値ではない。"
+      "17業種ETFは市場全体の銘柄Breadthではない。",
+      "東証プライムBreadthは二次情報集計で、17業種ETFの方向と母集団が異なる。",
+      "USD/JPY・EUR/USDは日足値でFOMC後の時点値ではない。"
     ]
   },
   "analyst_rating_changes": {
@@ -65,96 +65,97 @@
   },
   "sector_implications": [
     {
-      "sector": "半導体・情報通信",
-      "impact": "混合",
-      "reason": "NASDAQ100・XLK上昇は支援だがSOX下落が反証。"
-    },
-    {
-      "sector": "鉄鋼・非鉄、銀行",
+      "sector": "半導体・電機、機械",
       "impact": "追い風候補",
-      "reason": "12月8日17業種で+2.19%、+0.82%。持続性は未確認。"
+      "reason": "米SOX+3.29%、Russell+0.68%。日本9日の電機安への伝達は10日に確認。"
     },
     {
-      "sector": "自動車・エネルギー",
-      "impact": "向かい風",
-      "reason": "12月8日17業種で-1.40%、-1.49%。日銀17時USD/JPYは160.53。"
+      "sector": "情報通信、食品、運輸",
+      "impact": "相対優位",
+      "reason": "日本9日の17業種で+2.02%、+1.49%、+1.10%。"
+    },
+    {
+      "sector": "銀行・自動車",
+      "impact": "混合",
+      "reason": "日本9日は銀行-2.24%、自動車-0.51%。FOMC後の金利・円は同時値未取得。"
     }
   ],
   "scenarios": [
     {
       "name": "ベース",
-      "conditions": "大型テックは底堅いがSOX・小型・Breadthは改善せず。",
-      "impact_on_japan": "日経寄与型と鉄鋼・銀行が支える一方、TOPIXは方向感限定。",
+      "conditions": "FOMC後の金利上昇懸念は残るがSOX・小型株の反発が続き、CPI待ちで主要指数は方向限定。",
+      "impact_on_japan": "半導体・機械に買い戻し候補、内需・情報通信は相対優位を維持。",
       "strong_sectors": [
-        "情報通信",
-        "鉄鋼・非鉄",
-        "銀行"
+        "半導体・電機",
+        "機械",
+        "情報通信"
       ],
       "weak_sectors": [
-        "自動車",
+        "銀行",
         "エネルギー"
       ],
-      "invalidation": "SOX・Russell・Breadthが同時改善、または大型テックが反落。"
+      "invalidation": "SOX反落、米金利・USD/JPY急変、または日本半導体がTOPIXを下回る。"
     },
     {
       "name": "上振れ",
-      "conditions": "FOMC後に金利が安定し、SOX・Russell・米Breadthが反発。",
-      "impact_on_japan": "半導体とTOPIXが日経に追随し市場幅拡大。",
+      "conditions": "CPIがインフレ再加速を示さず、米金利とドルが安定しSOX・Russellが続伸。",
+      "impact_on_japan": "電機・精密、機械が反発し、TOPIXの値上がり業種数も拡大。",
       "strong_sectors": [
         "半導体・電機",
         "機械",
         "情報通信"
       ],
       "weak_sectors": [],
-      "invalidation": "SOX劣後と日本Breadth悪化。"
+      "invalidation": "CPI後の金利上昇とSOX劣後。"
     },
     {
       "name": "下振れ",
-      "conditions": "大型テックが反落し、SOX・小型の弱さが継続。",
-      "impact_on_japan": "日経主導の反発が失敗し、輸出・高PER株へ下落拡大。",
+      "conditions": "CPI上振れまたは追加利上げ観測で米金利・ドルが上昇し、FOMC後の株価回復が失敗。",
+      "impact_on_japan": "高PER株と外需が下落し、銀行も国内金利が追随しなければ支えにならない。",
       "strong_sectors": [
-        "生活必需",
-        "医薬"
+        "食品",
+        "運輸"
       ],
       "weak_sectors": [
         "半導体・電機",
-        "情報通信",
+        "機械",
         "自動車"
       ],
-      "invalidation": "米Breadth改善とTOPIXの明確な上昇。"
+      "invalidation": "米金利安定、SOX続伸、日本Breadth改善。"
     }
   ],
   "monitoring_points": [
     {
-      "point": "半導体の乖離",
-      "watch": "SOX、日本電機・精密、日経対TOPIX",
-      "change_condition": "SOXと日本半導体がともに市場を上回れば追い風へ。どちらかが劣後すれば限定反発。"
+      "point": "日本半導体の追随",
+      "watch": "SOX、電機・精密、機械、日経対TOPIX",
+      "change_condition": "電機・精密と機械がTOPIXを上回れば米半導体反発の波及を確認。劣後なら未伝達。"
     },
     {
-      "point": "市場幅",
-      "watch": "米取引所Breadth、日経225騰落、TOPIX、17業種",
-      "change_condition": "Breadthがプラス化しTOPIX・過半業種が上昇すれば広いリスクオンへ修正。"
+      "point": "FOMC後の金利・為替",
+      "watch": "米2年・10年、DXY、USD/JPY",
+      "change_condition": "12月9日同時値を確認後にのみ高PER・銀行・輸出株の因果を更新。"
     },
     {
-      "point": "鉄鋼・銀行の持続性",
-      "watch": "鉄鋼・非鉄、銀行、素材、同日金利",
-      "change_condition": "連続してTOPIX超過ならローテーション継続。反落なら一日限り。"
+      "point": "米CPI",
+      "watch": "総合・コア、米金利、SOX・Russell",
+      "change_condition": "公表後に金利上昇とSOX反落が同時なら下振れ。金利安定と市場幅拡大なら上振れ。"
     },
     {
-      "point": "FOMC後の伝達",
-      "watch": "米2年・10年、USD/JPY、NASDAQ100、銀行",
-      "change_condition": "結果後の同日時点データ取得後にのみ金利・為替因果を更新。"
+      "point": "日銀会合前の日本ローテーション",
+      "watch": "銀行、自動車、情報通信、食品・運輸",
+      "change_condition": "国内金利と円の方向に沿って銀行・輸出が反転すれば政策織り込みを再評価。"
     }
   ],
   "source_notes": [
-    "Nikkei Indexes: https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261208&idx=nk225",
+    "Nikkei Indexes: https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
     "JPX: https://www.jpx.co.jp/markets/indices/realvalues/",
-    "内閣府GDP: https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe263_2/gdemenuja.html",
-    "Federal Reserve: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "Bank of Japan FX: https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist.pdf"
+    "Federal Reserve: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "BLS calendar: https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "Bank of Japan: https://www.boj.or.jp/en/mopo/mpmsche_minu/"
   ],
   "publication_policy": {
     "status": "QUALIFIED",
+    "updated_at": "2026-12-10T06:46:00+09:00",
     "note": "異時点クロスアセット、限月不明商品、非網羅材料に依存する主張を除外し、確認済み単位を注釈付きで公開。品質基準は緩和しない。"
   }
 }

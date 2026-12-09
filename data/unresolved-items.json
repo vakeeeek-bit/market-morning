@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T06:55:00+09:00",
-  "source_report_date": "2026-12-08",
+  "updated_at": "2026-12-10T06:46:00+09:00",
+  "source_report_date": "2026-12-10",
   "items": [
     {
       "id": "contracts",
       "status": "QUALIFIED",
-      "missing": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+      "missing": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
       "impact": "商品・在庫・先物限月に依存する分析を除外。",
-      "last_checked_at": "2026-12-09T06:55:00+09:00",
+      "last_checked_at": "2026-12-10T06:46:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -99,6 +99,12 @@
           "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
           "source_urls": [],
           "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+          "source_urls": [],
+          "checked_at": "2026-12-10T06:46:00+09:00"
         }
       ],
       "affected_components": [
@@ -114,9 +120,9 @@
     {
       "id": "coverage",
       "status": "QUALIFIED",
-      "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
+      "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
       "impact": "網羅性を前提とする断定を除外。",
-      "last_checked_at": "2026-12-09T06:55:00+09:00",
+      "last_checked_at": "2026-12-10T06:46:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -208,6 +214,12 @@
           "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を『材料なし』『変更なし』と扱わない。",
           "source_urls": [],
           "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+          "source_urls": [],
+          "checked_at": "2026-12-10T06:46:00+09:00"
         }
       ],
       "affected_components": [
@@ -225,7 +237,7 @@
       "status": "QUALIFIED",
       "missing": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
       "impact": "添付v2との差分監査ができない。",
-      "last_checked_at": "2026-12-09T06:55:00+09:00",
+      "last_checked_at": "2026-12-10T06:46:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -317,6 +329,12 @@
           "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
           "source_urls": [],
           "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+          "source_urls": [],
+          "checked_at": "2026-12-10T06:46:00+09:00"
         }
       ],
       "affected_components": [
@@ -332,9 +350,9 @@
     {
       "id": "stale_cross_asset",
       "status": "QUALIFIED",
-      "missing": "DXY、米2年・10年債利回り、商品、暗号資産は米株12月8日より1市場日古い12月7日値。米株との同時因果から除外。米金利差は同じ12月7日のみで+22bp。",
+      "missing": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
       "impact": "12月8日株価と12月7日DXY・米金利・商品・暗号資産の同時反応を保留。",
-      "last_checked_at": "2026-12-09T06:55:00+09:00",
+      "last_checked_at": "2026-12-10T06:46:00+09:00",
       "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
@@ -426,6 +444,12 @@
           "result": "DXY、米2年・10年債利回り、商品、暗号資産は米株12月8日より1市場日古い12月7日値。米株との同時因果から除外。米金利差は同じ12月7日のみで+22bp。",
           "source_urls": [],
           "checked_at": "2026-12-09T06:55:00+09:00"
+        },
+        {
+          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+          "result": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
+          "source_urls": [],
+          "checked_at": "2026-12-10T06:46:00+09:00"
         }
       ],
       "affected_components": [

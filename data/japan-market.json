@@ -1034,15 +1034,23 @@
     "market_date": "2026-12-09",
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "対象なし",
-    "checks": [],
-    "previous_condition": "前回レポートに明示された条件なし",
-    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "情報通信・サービス +2.02% / 食品 +1.49% / 運輸・物流 +1.10%",
-    "unexpected_gap": "比較対象なし",
-    "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "修正対象なし",
-    "today_watch": [],
+    "status": "一部成立",
+    "checks": [
+      "前回のSOX弱含みは日本9日の電機・精密-1.62%として確認",
+      "前回上位の銀行は-2.24%、鉄鋼・非鉄は-1.42%へ反転",
+      "情報通信+2.02%、食品+1.49%、運輸+1.10%へ業種リーダーが交代"
+    ],
+    "previous_condition": "大型テック反発が続いてもSOX・市場幅が改善しなければ、日本は日経寄与型と鉄鋼・銀行中心の選別相場。",
+    "condition_result": "SOX弱含みは日本電機安として表れた一方、鉄鋼・銀行の相対優位は持続しなかった。",
+    "market_reaction": "日経-1.10%、TOPIX-0.57%。情報通信・食品・運輸が上昇し、銀行・エネルギー・電機が下落。",
+    "unexpected_gap": "銀行・鉄鋼の上位継続ではなく、内需・情報通信へ交代。",
+    "gap_reason": "FOMC前のポジション調整や個別需給の寄与は分離できず、単一原因は断定しない。",
+    "revision": "10日はFOMC後のSOX反発が日本電機・機械へ伝わるかを優先し、銀行優位は国内金利と円の同時反応確認まで保留。",
+    "today_watch": [
+      "電機・精密と機械のTOPIX比",
+      "銀行・自動車とUSD/JPY・国内金利",
+      "情報通信・食品・運輸の持続性"
+    ],
     "note": "的中・外れを採点するものではありません。前回の見方と実績の差から、今日の監視点を修正します。"
   },
   "data_quality": {
@@ -1052,7 +1060,7 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-09",
-      "report_target_market_date": "2026-12-08",
+      "report_target_market_date": "2026-12-09",
       "sector_market_date": "2026-12-09",
       "stock_market_date": "2026-12-09",
       "benchmark_market_date": "2026-12-09",
@@ -1159,102 +1167,100 @@
   },
   "key_drivers": [
     {
+      "driver": "FOMC 25bp利上げ",
+      "category": "金融政策",
+      "assessment": "混合",
+      "status": "confirmed",
+      "market_value": "4.00〜4.25%",
+      "transmission_path": "米金利・ドル円を通じて高PER株、銀行、輸出株へ波及",
+      "reason": "FOMCは政策金利を25bp引き上げ、4.00〜4.25%とした。",
+      "affected_sectors": [
+        "電機・精密",
+        "銀行",
+        "自動車・輸送機"
+      ],
+      "market_date": "2026-12-09",
+      "selection_factors": {
+        "日本株現物への織り込み": "日本株現物に未反映",
+        "日本株への波及範囲": 3,
+        "影響業種数": 3,
+        "ニュース重要度": 3,
+        "値動き": 3
+      },
+      "pricing_status": "日本株現物に未反映",
+      "change_condition": "FOMC後の同日米金利・USD/JPYと日本の銀行・輸出株反応が逆なら見方を修正"
+    },
+    {
       "driver": "米国半導体株",
       "category": "海外株",
-      "assessment": "向かい風",
+      "assessment": "追い風候補",
       "status": "observed",
-      "market_value": 8933.8203,
-      "change_pct": -0.65,
-      "transmission_path": "国内半導体関連の投資家心理に波及",
-      "reason": "PHLX半導体株指数（SOX） 8933.8203、前日比 -0.65%（2026-12-08）→ 国内半導体関連の投資家心理に波及",
+      "market_value": 9228.1445,
+      "change_pct": 3.29,
+      "transmission_path": "国内半導体・機械の投資家心理に波及",
+      "reason": "SOX+3.29%。日本9日引け後の反発。",
       "affected_sectors": [
         "電機・精密",
         "機械"
       ],
-      "market_date": "2026-12-08",
+      "market_date": "2026-12-09",
       "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
+        "日本株現物への織り込み": "日本株現物に未反映",
         "日本株への波及範囲": 3,
         "影響業種数": 2,
         "ニュース重要度": 3,
-        "値動き": 2
+        "値動き": 3
       },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "米半導体株が反転するか、日本の電機・精密が追随しなければ影響を弱く見る"
+      "pricing_status": "日本株現物に未反映",
+      "change_condition": "日本の電機・精密と機械がTOPIXを上回らなければ影響を弱く見る"
     },
     {
-      "driver": "ドル円",
-      "category": "為替",
-      "assessment": "中立",
-      "status": "observed",
-      "market_value": 160.332,
-      "change_pct": -0.25,
-      "transmission_path": "輸出採算と輸入コストが変化",
-      "reason": "USD/JPY 160.332、前日比 -0.25%（2026-12-08）→ 輸出採算と輸入コストが変化",
-      "affected_sectors": [
-        "自動車・輸送機",
-        "機械",
-        "小売"
-      ],
-      "market_date": "2026-12-08",
-      "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
-        "日本株への波及範囲": 3,
-        "影響業種数": 3,
-        "ニュース重要度": 3,
-        "値動き": 1
-      },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "為替が反転し、自動車・機械の相対方向も変われば見方を修正する"
-    },
-    {
-      "driver": "米10年金利",
-      "category": "金利",
-      "assessment": "中立",
-      "status": "observed",
-      "market_value": 5.01,
-      "change_pct": 0.0,
-      "transmission_path": "高PER株の割引率と銀行収益期待が変化",
-      "reason": "米10年債利回り 5.01、前日比 +0.00%（2026-12-07）→ 高PER株の割引率と銀行収益期待が変化",
-      "affected_sectors": [
-        "電機・精密",
-        "情報通信・サービス",
-        "銀行"
-      ],
-      "market_date": "2026-12-07",
-      "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
-        "日本株への波及範囲": 3,
-        "影響業種数": 3,
-        "ニュース重要度": 3,
-        "値動き": 1
-      },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "金利の方向が反転し、電機・精密や銀行の反応も変われば見方を修正する"
-    },
-    {
-      "driver": "米国大型ハイテク株",
+      "driver": "米国小型株",
       "category": "海外株",
-      "assessment": "追い風",
+      "assessment": "追い風候補",
       "status": "observed",
-      "market_value": 26691.3809,
-      "change_pct": 0.9,
-      "transmission_path": "国内グロース株の投資家心理に波及",
-      "reason": "NASDAQ100 26691.3809、前日比 +0.90%（2026-12-08）→ 国内グロース株の投資家心理に波及",
+      "market_value": 2734.8547,
+      "change_pct": 0.68,
+      "transmission_path": "リスク許容度改善を通じて日本の小型・景気敏感へ波及",
+      "reason": "Russell2000+0.68%、S&P500+0.01%を上回る。",
       "affected_sectors": [
-        "電機・精密",
-        "情報通信・サービス"
+        "機械",
+        "素材・化学"
       ],
-      "market_date": "2026-12-08",
+      "market_date": "2026-12-09",
       "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
+        "日本株現物への織り込み": "日本株現物に未反映",
         "日本株への波及範囲": 2,
         "影響業種数": 2,
         "ニュース重要度": 2,
         "値動き": 2
       },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "米国ハイテク株が反転し、日本のグロース株が追随しなければ影響を弱く見る"
+      "pricing_status": "日本株現物に未反映",
+      "change_condition": "日本の小型・景気敏感がTOPIXを下回れば波及不発"
+    },
+    {
+      "driver": "米CPI",
+      "category": "経済指標",
+      "assessment": "変更条件",
+      "status": "scheduled",
+      "market_value": "未発表",
+      "transmission_path": "米金利・ドル円を通じて高PER株、銀行、輸出株へ波及",
+      "reason": "12月10日22:30 JST公表予定。予想値未確認。",
+      "affected_sectors": [
+        "電機・精密",
+        "銀行",
+        "自動車・輸送機"
+      ],
+      "market_date": "2026-12-10",
+      "selection_factors": {
+        "日本株現物への織り込み": "日本株現物に未反映",
+        "日本株への波及範囲": 3,
+        "影響業種数": 3,
+        "ニュース重要度": 3,
+        "値動き": 1
+      },
+      "pricing_status": "日本株現物に未反映",
+      "change_condition": "公表後の米2年・10年、USD/JPY、SOXを同時確認して更新"
     }
   ],
   "rotation_read": {

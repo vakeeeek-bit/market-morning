@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:55:54",
+  "updated_at": "2026-12-09 15:48:33",
   "timezone": "Asia/Tokyo",
   "source": "Yahoo Finance via yfinance for market closes; FRED DGS2/DGS10 for US Treasury yields",
   "notes": {
@@ -82,24 +82,24 @@
     "nikkei225": {
       "name": "日経225",
       "ticker": "^N225",
-      "price": 60012.3281,
-      "previous": 59623.3594,
-      "change": 388.9688,
-      "change_pct": 0.65,
+      "price": 59354.9883,
+      "previous": 60012.3281,
+      "change": -657.3398,
+      "change_pct": -1.1,
       "status": "取得成功",
-      "market_date": "2026-12-08",
-      "previous_market_date": "2026-12-07"
+      "market_date": "2026-12-09",
+      "previous_market_date": "2026-12-08"
     },
     "topix": {
       "name": "TOPIX参考（1306 ETF）",
       "ticker": "1306.T",
-      "price": 409.6,
-      "previous": 409.2,
-      "change": 0.4,
-      "change_pct": 0.1,
+      "price": 406.6,
+      "previous": 409.6,
+      "change": -3.0,
+      "change_pct": -0.73,
       "status": "取得成功",
-      "market_date": "2026-12-08",
-      "previous_market_date": "2026-12-07"
+      "market_date": "2026-12-09",
+      "previous_market_date": "2026-12-08"
     },
     "dxy": {
       "name": "DXY",
@@ -287,7 +287,8 @@
       "change_pct": 0.32,
       "status": "取得成功",
       "market_date": "2026-12-08",
-      "previous_market_date": "2026-12-07"
+      "previous_market_date": "2026-12-07",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "silver": {
       "name": "Silver",
@@ -298,7 +299,8 @@
       "change_pct": 0.65,
       "status": "取得成功",
       "market_date": "2026-12-08",
-      "previous_market_date": "2026-12-07"
+      "previous_market_date": "2026-12-07",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "copper": {
       "name": "Copper",
@@ -309,7 +311,8 @@
       "change_pct": 0.61,
       "status": "取得成功",
       "market_date": "2026-12-08",
-      "previous_market_date": "2026-12-07"
+      "previous_market_date": "2026-12-07",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "wti": {
       "name": "WTI",
@@ -320,7 +323,8 @@
       "change_pct": 0.86,
       "status": "取得成功",
       "market_date": "2026-12-08",
-      "previous_market_date": "2026-12-07"
+      "previous_market_date": "2026-12-07",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "brent": {
       "name": "Brent",

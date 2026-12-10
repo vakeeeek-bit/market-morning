@@ -1,11 +1,11 @@
 {
   "updated_at": "2026-12-11T06:52:00+09:00",
   "market_date": "2026-12-10",
-  "data_phase": "大引け後",
+  "data_phase": "データ異常・検証保留",
   "data_state": {
-    "kind": "normal",
-    "label": "通常取引日",
-    "message": "取引日データを正常取得"
+    "kind": "data_error",
+    "label": "データ異常",
+    "message": "取得日の不一致により、2026-12-10の整合済み保存データを表示"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1033,26 +1033,17 @@
   "scenario_review": {
     "market_date": "2026-12-10",
     "title": "昨日のシナリオ検証 → 今日への修正",
-    "basis": "前回レポートの条件を12月10日日米終値と日本17業種実績で照合し、次の取引日へ見方を修正",
-    "status": "修正あり",
-    "checks": [
-      "前回監視の米SOX反発は10日の日本電機・精密+0.33%、機械+1.33%として一部伝達",
-      "日本17業種は15上昇・2下落でBreadth改善",
-      "日本引け後にSOX-4.69%、米11業種全面安となり、前回の上振れ条件は反転"
-    ],
-    "previous_condition": "SOX反発が日本の電機・機械へ伝わり、CPI後も市場幅が維持されるか。",
-    "condition_result": "日本10日には機械などへ伝達したが、米国10日終値ではSOX・小型・全業種が反落。",
-    "market_reaction": "日経+0.77%、TOPIX+0.61%、日本17業種15上昇。その後、米S&P500-2.91%、SOX-4.69%。",
-    "unexpected_gap": "日本の広い反発後に米国が全面安となり、日米の時系列が逆向き。",
-    "gap_reason": "日本引け後のCPI評価、利上げ観測、AI・NVIDIA懸念の寄与は分離できず、単一原因としない。",
-    "revision": "11日は米全面安の日本伝達と、10日上位内需の相対耐性を優先確認。",
-    "today_watch": [
-      "電機・精密と機械のTOPIX比",
-      "17業種の騰落",
-      "不動産・建設の相対耐性",
-      "同時点米金利・USD/JPY"
-    ],
-    "note": "的中・外れを採点するものではありません。前回の見方と実績の差から、今日の監視点を修正します。"
+    "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
+    "status": "判定保留",
+    "checks": [],
+    "previous_condition": "前回レポートに明示された条件なし",
+    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
+    "market_reaction": "日付不一致のため比較しません",
+    "unexpected_gap": "比較対象なし",
+    "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
+    "revision": "データ整合後に再検証",
+    "today_watch": [],
+    "note": "取得日の不一致により、2026-12-10の整合済み保存データを表示"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1061,12 +1052,11 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-10",
-      "report_target_market_date": "2026-12-10",
       "sector_market_date": "2026-12-10",
       "stock_market_date": "2026-12-10",
-      "benchmark_market_date": "2026-12-10",
+      "benchmark_market_date": null,
       "aligned": true,
-      "benchmark_aligned": true
+      "benchmark_aligned": false
     }
   },
   "market_regime": {
@@ -1168,77 +1158,102 @@
   },
   "key_drivers": [
     {
-      "driver": "米国株全面安",
-      "category": "海外株",
-      "assessment": "逆風",
+      "driver": "米10年金利",
+      "category": "金利",
+      "assessment": "高PER株に追い風",
       "status": "observed",
-      "market_value": 7046.5698,
-      "change_pct": -2.91,
-      "transmission_path": "リスク許容度低下を通じて日本の外需・高PER・景気敏感へ波及",
-      "reason": "S&P500-2.91%、全11業種下落、約95%の構成銘柄下落。",
+      "market_value": 4.92,
+      "change_pct": -1.8,
+      "transmission_path": "高PER株の割引率と銀行収益期待が変化",
+      "reason": "米10年債利回り 4.92、前日比 -1.80%（2026-12-09）→ 高PER株の割引率と銀行収益期待が変化",
       "affected_sectors": [
         "電機・精密",
-        "機械",
-        "情報・サービス"
+        "情報通信・サービス",
+        "銀行"
       ],
-      "market_date": "2026-12-10",
+      "market_date": "2026-12-09",
       "selection_factors": {
-        "日本株現物への織り込み": "日本株現物に未反映",
+        "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 3,
         "影響業種数": 3,
         "ニュース重要度": 3,
         "値動き": 3
       },
-      "pricing_status": "日本株現物に未反映",
-      "change_condition": "日本の電機・機械がTOPIXを上回りBreadthが過半なら逆風評価を弱める"
+      "pricing_status": "同日または既反映の参考値",
+      "change_condition": "金利の方向が反転し、電機・精密や銀行の反応も変われば見方を修正する"
     },
     {
       "driver": "米国半導体株",
       "category": "海外株",
-      "assessment": "逆風",
+      "assessment": "向かい風",
       "status": "observed",
       "market_value": 8794.9453,
       "change_pct": -4.69,
-      "transmission_path": "国内半導体・装置・電子部品の投資家心理に波及",
-      "reason": "SOX-4.69%、S&P500を1.78pt下回る。",
+      "transmission_path": "国内半導体関連の投資家心理に波及",
+      "reason": "PHLX半導体株指数（SOX） 8794.9453、前日比 -4.69%（2026-12-10）→ 国内半導体関連の投資家心理に波及",
       "affected_sectors": [
         "電機・精密",
         "機械"
       ],
       "market_date": "2026-12-10",
       "selection_factors": {
-        "日本株現物への織り込み": "日本株現物に未反映",
+        "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 3,
         "影響業種数": 2,
         "ニュース重要度": 3,
         "値動き": 3
       },
-      "pricing_status": "日本株現物に未反映",
-      "change_condition": "日本電機・機械がTOPIXを上回るかSOXが反発すれば修正"
+      "pricing_status": "同日または既反映の参考値",
+      "change_condition": "米半導体株が反転するか、日本の電機・精密が追随しなければ影響を弱く見る"
     },
     {
-      "driver": "米11月CPI",
-      "category": "経済指標",
-      "assessment": "混合・引き締め警戒",
-      "status": "confirmed",
-      "market_value": "総合-0.1%前月比、コア+0.2%",
-      "transmission_path": "利上げ観測・米金利・ドル円を通じて高PER・銀行・輸出へ波及",
-      "reason": "総合はエネルギー安、コアと住居費は上昇。",
+      "driver": "ドル円",
+      "category": "為替",
+      "assessment": "中立",
+      "status": "observed",
+      "market_value": 160.734,
+      "change_pct": 0.25,
+      "transmission_path": "輸出採算と輸入コストが変化",
+      "reason": "USD/JPY 160.734、前日比 +0.25%（2026-12-09）→ 輸出採算と輸入コストが変化",
       "affected_sectors": [
-        "電機・精密",
-        "銀行",
-        "自動車・輸送機"
+        "自動車・輸送機",
+        "機械",
+        "小売"
       ],
-      "market_date": "2026-12-10",
+      "market_date": "2026-12-09",
       "selection_factors": {
-        "日本株現物への織り込み": "日本株現物に未反映",
+        "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 3,
         "影響業種数": 3,
         "ニュース重要度": 3,
+        "値動き": 1
+      },
+      "pricing_status": "同日または既反映の参考値",
+      "change_condition": "為替が反転し、自動車・機械の相対方向も変われば見方を修正する"
+    },
+    {
+      "driver": "米国大型ハイテク株",
+      "category": "海外株",
+      "assessment": "向かい風",
+      "status": "observed",
+      "market_value": 25980.1172,
+      "change_pct": -3.25,
+      "transmission_path": "国内グロース株の投資家心理に波及",
+      "reason": "NASDAQ100 25980.1172、前日比 -3.25%（2026-12-10）→ 国内グロース株の投資家心理に波及",
+      "affected_sectors": [
+        "電機・精密",
+        "情報通信・サービス"
+      ],
+      "market_date": "2026-12-10",
+      "selection_factors": {
+        "日本株現物への織り込み": "同日または既反映の参考値",
+        "日本株への波及範囲": 2,
+        "影響業種数": 2,
+        "ニュース重要度": 2,
         "値動き": 3
       },
-      "pricing_status": "日本株現物に未反映",
-      "change_condition": "同日米2年・10年とUSD/JPY取得後に因果を更新"
+      "pricing_status": "同日または既反映の参考値",
+      "change_condition": "米国ハイテク株が反転し、日本のグロース株が追随しなければ影響を弱く見る"
     }
   ],
   "rotation_read": {
@@ -1794,10 +1809,11 @@
     "stance": "主要指数がそろって上昇",
     "reason": "日経平均型ETF +0.74%、TOPIX連動ETF +0.79%",
     "tailwinds": [
-      "明確な追い風は確認できず"
+      "米10年金利：高PER株に追い風"
     ],
     "headwinds": [
-      "明確な向かい風は確認できず"
+      "米国半導体株：向かい風",
+      "米国大型ハイテク株：向かい風"
     ],
     "focus_sectors": [
       "不動産",

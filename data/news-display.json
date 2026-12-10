@@ -2,75 +2,75 @@
   "version": 1,
   "description": "確認済みニュースの表示メタデータ。監査証跡はnews.jsonを正本とする。",
   "items": {
-    "dec9-nikkei": {
+    "dec10-nikkei": {
       "primary_page": "japan",
-      "priority": 95,
+      "priority": 100,
       "attention_points": [
-        "日経とTOPIXの差",
-        "電機・精密の追随"
+        "高値からの失速",
+        "米急落未反映"
       ]
     },
-    "dec9-topix": {
-      "primary_page": "japan",
-      "priority": 90,
-      "attention_points": [
-        "TOPIXの反発力"
-      ]
-    },
-    "dec9-fomc": {
+    "dec10-cpi": {
       "primary_page": "world",
       "priority": 100,
       "attention_points": [
-        "政策金利4.00〜4.25%",
-        "FOMC後の米金利とドル円"
+        "エネルギー寄与",
+        "住居費"
       ]
     },
-    "dec9-fomc-projections": {
+    "dec9-nvda-10q": {
       "primary_page": "world",
       "priority": 96,
       "attention_points": [
-        "2027年末政策金利中央値4.6%"
+        "内部統制",
+        "調査・訴訟"
       ]
     },
-    "dec10-cpi-schedule": {
-      "primary_page": "world",
-      "priority": 85,
-      "attention_points": [
-        "公表時刻22:30 JST",
-        "予想値未確認"
-      ]
-    },
-    "dec17-boj-schedule": {
+    "dec14-tankan": {
       "primary_page": "japan",
       "priority": 82,
+      "attention_points": [
+        "予定と結果を分離"
+      ]
+    },
+    "dec18-boj": {
+      "primary_page": "japan",
+      "priority": 88,
+      "attention_points": [
+        "国内金利と円"
+      ]
+    },
+    "dec17-ecb": {
+      "primary_page": "world",
+      "priority": 80,
       "attention_points": [
         "予定と決定を分離"
       ]
     }
   },
-  "report_date": "2026-12-10",
-  "target_market_date": "2026-12-09",
-  "updated_at": "2026-12-10T06:46:00+09:00",
+  "report_date": "2026-12-11",
+  "target_market_date": "2026-12-10",
+  "updated_at": "2026-12-11T06:52:00+09:00",
   "publication_mode": "verified_news",
   "coverage_status": "partial",
   "coverage_note": "一次資料・公式指数を実読できた6件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
-  "collected_at": "2026-12-10T06:46:00+09:00",
+  "collected_at": "2026-12-11T06:52:00+09:00",
   "edition": "live",
   "articles": [
     {
-      "id": "dec9-nikkei",
-      "title": "日経平均59,354.99円、1.10%安",
-      "published_date": "2026-12-09",
+      "id": "dec10-nikkei",
+      "title": "日経平均59,814.04円、0.77%高",
+      "published_date": "2026-12-10",
       "publisher": "Nikkei Indexes",
-      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
-      "fact": "日経平均は657.34円安の59,354.99円。",
-      "analysis": "TOPIX・17業種と併用し、半導体比重と業種ローテーションを評価。",
-      "limitations": "指数値は材料別寄与を示さない。",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225",
+      "fact": "日経平均は459.05円高の59,814.04円。高値60,446.61円から上げ幅を縮小。",
+      "analysis": "TOPIX・17業種と併用し、上昇の広がりと引けの失速を評価。",
+      "limitations": "日本引け後の米国急落は未反映。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-10T06:46:00+09:00",
+      "verified_at": "2026-12-11T06:52:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -96,133 +96,19 @@
       }
     },
     {
-      "id": "dec9-topix",
-      "title": "TOPIXは3,870.89、0.57%安",
-      "published_date": "2026-12-09",
-      "publisher": "JPX",
-      "source_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
-      "fact": "TOPIXは12月9日15:30に3,870.89、前日比-22.35（-0.57%）。",
-      "analysis": "日経-1.10%との乖離を市場幅評価に使用。",
-      "limitations": "公式終値であり材料別寄与は示さない。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-10T06:46:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "一次資料本文または公式指数本文を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・発表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "dec9-fomc",
-      "title": "FOMC、政策金利を4.00〜4.25%へ引き上げ",
-      "published_date": "2026-12-09",
-      "publisher": "Federal Reserve Board",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "fact": "FOMCは25bp利上げを全会一致で決定し、インフレは高止まりと評価。",
-      "analysis": "米金利・ドル円を介した日本株への伝達を監視。",
-      "limitations": "今後の各会合の決定を確約するものではない。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-10T06:46:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "一次資料本文または公式指数本文を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・発表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "dec9-fomc-projections",
-      "title": "FOMC、12月経済見通しを公表",
-      "published_date": "2026-12-09",
-      "publisher": "Federal Reserve Board",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "fact": "参加者中央値は2027年末の政策金利4.6%、2027年実質GDP成長率2.5%、PCEインフレ2.4%。",
-      "analysis": "追加引き締め経路の条件付き見通しとして扱う。",
-      "limitations": "予測であり将来の決定・実績ではない。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-10T06:46:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "一次資料本文または公式指数本文を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・発表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "dec10-cpi-schedule",
-      "title": "米11月CPIは12月10日公表予定",
-      "published_date": "2026-12-07",
+      "id": "dec10-cpi",
+      "title": "米11月CPI、総合-0.1%、コア+0.2%",
+      "published_date": "2026-12-10",
       "publisher": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "fact": "米11月CPIは12月10日08:30 ET（22:30 JST）公表予定。",
-      "analysis": "FOMC後の金利経路を再評価する変更条件。",
-      "limitations": "市場予想値と結果は未確認。",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "fact": "総合CPIは前月比-0.1%・前年比+3.7%、コアは+0.2%・+2.9%。エネルギー-4.6%、住居費+0.4%。",
+      "analysis": "総合鈍化と基調インフレの粘着性を分離して評価。",
+      "limitations": "市場予想値は一次資料ではなく、利上げ確率は二次情報。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-10T06:46:00+09:00",
+      "verified_at": "2026-12-11T06:52:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "verification_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -248,19 +134,133 @@
       }
     },
     {
-      "id": "dec17-boj-schedule",
+      "id": "dec9-nvda-10q",
+      "title": "NVIDIA、遅延していた10-Qを提出",
+      "published_date": "2026-12-09",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000319/nvda-20261025.htm",
+      "fact": "NVIDIAは10-Qを提出し、売上・利益増と、内部統制上の重要な不備、調査・訴訟を開示。",
+      "analysis": "AI・半導体のリスク許容度を悪化させる増幅材料候補。",
+      "limitations": "市場全体の下落を同社だけに帰属しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-11T06:52:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000319/nvda-20261025.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec14-tankan",
+      "title": "日銀短観は12月14日予定",
+      "published_date": "2026-12-10",
+      "publisher": "Bank of Japan",
+      "source_url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+      "fact": "日銀短観は12月14日に公表予定。",
+      "analysis": "景況感と設備投資を通じて機械・銀行・内需を再評価。",
+      "limitations": "結果・市場予想は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-11T06:52:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec18-boj",
       "title": "日銀会合は12月17〜18日",
-      "published_date": "2026-12-04",
+      "published_date": "2026-12-10",
       "publisher": "Bank of Japan",
       "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
-      "fact": "次回金融政策決定会合は12月17〜18日。",
-      "analysis": "銀行・輸出株の政策織り込みを確認する。",
-      "limitations": "開催予定であり政策変更は未決定。",
+      "fact": "次回金融政策決定会合は12月17〜18日、声明は18日予定。",
+      "analysis": "銀行・輸出株の政策織り込みを確認。",
+      "limitations": "開催予定で政策変更は未決定。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-10T06:46:00+09:00",
+      "verified_at": "2026-12-11T06:52:00+09:00",
       "source_type": "primary",
       "verification_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "一次資料本文または公式指数本文を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・発表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec17-ecb",
+      "title": "ECB理事会は12月16〜17日",
+      "published_date": "2026-12-10",
+      "publisher": "European Central Bank",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "fact": "ECB理事会は12月16〜17日、記者会見は17日予定。",
+      "analysis": "欧州金利・ユーロを介するグローバル金融条件を確認。",
+      "limitations": "政策結果・市場予想は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-11T06:52:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
       "verification_status": "PASS",
       "verification": {
         "source_read": {

@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T06:46:00+09:00",
-  "report_date": "2026-12-10",
+  "updated_at": "2026-12-11T06:52:00+09:00",
+  "report_date": "2026-12-11",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-09",
+  "period_end": "2026-12-10",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-10",
+    "latest_report_date": "2026-12-11",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -306,6 +306,16 @@
             "dec9-fomc-projections",
             "dec9-us-market"
           ]
+        },
+        {
+          "date": "2026-12-10",
+          "title": "CPI総合はエネルギー安、米株は全面安",
+          "fact": "総合CPI-0.1%前月比、コア+0.2%。エネルギー-4.6%、住居費+0.4%。",
+          "market_impact": "S&P500-2.91%、NASDAQ100-3.25%、11業種すべて下落。",
+          "source_ids": [
+            "dec10-cpi",
+            "dec10-us-market"
+          ]
         }
       ],
       "initial_view": {
@@ -313,16 +323,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-09",
-        "text": "FOMCは25bp利上げ、2027年末の政策金利中央値は4.6%。"
+        "date": "2026-12-10",
+        "text": "総合CPIは低下したが、コア・住居費は上昇。"
       },
       "market_reaction": {
-        "date": "2026-12-09",
-        "text": "S&P500は最大1.4%下落後にほぼ横ばい、NASDAQ+0.16%、Russell+0.68%。FOMC後の同日金利値は未取得。"
+        "date": "2026-12-10",
+        "text": "米主要指数は約3%安、VIX+26.53%、利上げ観測は上昇。"
       },
-      "current_view": "利上げと追加引き締め経路は確認したが、株式は急落を吸収。インフレ警戒は継続し、CPI後の金利・ドルで再評価。",
-      "japan_impact": "SOX・小型株反発は半導体・機械の支援候補。銀行・輸出株はFOMC後の同日金利・USD/JPY取得後に再評価。",
-      "counter_evidence": "株価回復は政策ショック吸収を示す一方、FOMCは追加利上げを示唆しCPIは未発表。",
+      "current_view": "総合鈍化だけで引き締め懸念は解消せず、基調物価と金融条件を分けて確認する。",
+      "japan_impact": "米全面安は日本10日終値に未反映。高PER・銀行・輸出株の金利・円因果は同時値取得まで保留。",
+      "counter_evidence": "総合CPI前月比は低下。日本10日のBreadthも改善しており、日本での伝達が限定的なら見方を弱める。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -380,7 +390,9 @@
         "dec9-fomc",
         "dec9-fomc-projections",
         "dec9-us-market",
-        "dec10-cpi-schedule"
+        "dec10-cpi-schedule",
+        "dec10-cpi",
+        "dec10-us-market"
       ]
     },
     {
@@ -748,6 +760,16 @@
           "source_ids": [
             "dec9-us-market"
           ]
+        },
+        {
+          "date": "2026-12-10",
+          "title": "NVIDIA開示と全面安で半導体が劣後",
+          "fact": "NVIDIAは10-Qで業績増と内部統制・調査・訴訟リスクを開示。",
+          "market_impact": "SOX-4.69%、NASDAQ100-3.25%。半導体は市場全体を劣後。",
+          "source_ids": [
+            "dec9-nvda-10q",
+            "dec10-us-market"
+          ]
         }
       ],
       "initial_view": {
@@ -755,16 +777,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-09",
-        "text": "SOX+3.29%、NASDAQ100+0.60%、Russell2000+0.68%。"
+        "date": "2026-12-10",
+        "text": "NVIDIAは遅延10-Qを提出し、業績増と統制・法務リスクを同時に開示。"
       },
       "market_reaction": {
-        "date": "2026-12-09",
-        "text": "半導体・小型・素材・資本財が相対優位。日本9日の電機安には未反映。"
+        "date": "2026-12-10",
+        "text": "SOX-4.69%、XLK-4.15%。全業種安のためNVIDIA単独要因とはしない。"
       },
-      "current_view": "AI・半導体の変動性は高いが、前日の大型偏重からSOX・小型へ物色が広がった。持続性は日本株追随とCPI後で確認。",
-      "japan_impact": "電機・精密と機械の買い戻し候補。10日にTOPIXを上回れなければ波及不発。",
-      "counter_evidence": "日本9日の電機・精密は-1.62%。米反発は日本引け後で未織り込み。",
+      "current_view": "前日のSOX反発は反転し、AI・半導体は需要成長より資金調達・統制・採算への選別が再び優勢。",
+      "japan_impact": "日本10日の電機・機械上昇には未反映。11日のTOPIX比と寄り後の戻りを確認する。",
+      "counter_evidence": "NVIDIAの売上・利益は大幅増。SOX反発と日本電機・機械の相対優位が戻れば懸念を弱める。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -828,7 +850,9 @@
         "dec8-9-fomc-calendar",
         "dec9-us-market",
         "dec9-nikkei",
-        "dec9-topix"
+        "dec9-topix",
+        "dec9-nvda-10q",
+        "dec10-us-market"
       ]
     },
     {
@@ -1165,6 +1189,16 @@
             "dec9-nikkei",
             "dec9-topix"
           ]
+        },
+        {
+          "date": "2026-12-10",
+          "title": "日本は広く上昇、その後米国が全面安",
+          "fact": "日経+0.77%、TOPIX+0.61%、17業種は15上昇。",
+          "market_impact": "不動産・建設・機械が上位。日本引け後に米主要指数は約3%下落。",
+          "source_ids": [
+            "dec10-nikkei",
+            "dec10-us-market"
+          ]
         }
       ],
       "initial_view": {
@@ -1172,16 +1206,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-09",
-        "text": "日経-1.10%、TOPIX-0.57%、銀行-2.24%、情報通信+2.02%。"
+        "date": "2026-12-10",
+        "text": "日本10日は日経・TOPIXが上昇し、17業種中15業種が上昇。"
       },
       "market_reaction": {
-        "date": "2026-12-09",
-        "text": "銀行・輸出系が弱く、食品・運輸・情報通信が相対優位。"
+        "date": "2026-12-10",
+        "text": "日本は高値から上げ幅を縮小。引け後の米全面安は未反映。"
       },
-      "current_view": "日銀会合前でも銀行優位は一方向ではない。FOMC後の円・国内金利と業種反応を同時確認する。",
-      "japan_impact": "銀行・自動車と内需・情報通信の相対強弱が政策織り込みの確認点。",
-      "counter_evidence": "日銀会合は12月17〜18日の予定で、利上げは未決定。",
+      "current_view": "日銀会合前の国内Breadthは改善したが、米リスクオフを受けた円・金利・業種反応が次の確認点。",
+      "japan_impact": "銀行・自動車の方向は同時点の円・国内外金利で更新。内需の相対耐性も確認する。",
+      "counter_evidence": "日本の値上がり業種が過半を維持し、電機・機械がTOPIXを上回れば米下落の伝達は限定的。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -1244,7 +1278,9 @@
         "dec9-nikkei",
         "dec9-topix",
         "dec17-boj-schedule",
-        "dec9-fomc"
+        "dec9-fomc",
+        "dec10-nikkei",
+        "dec10-us-market"
       ]
     }
   ],
@@ -1650,6 +1686,20 @@
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
+      "id": "dec10-cpi",
+      "title": "Consumer Price Index - November 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "published_at": "2026-12-10",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+      "id": "dec10-us-market",
+      "title": "How major US stock indexes fared Thursday 12/10/2026",
+      "publisher": "Associated Press",
+      "published_at": "2026-12-10",
+      "url": "https://apnews.com/article/stock-market-today-12-10-2026"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -1886,6 +1936,13 @@
       "publisher": "JPX",
       "published_at": "2026-12-09",
       "url": "https://www.jpx.co.jp/markets/indices/realvalues/"
+    },
+    {
+      "id": "dec9-nvda-10q",
+      "title": "NVIDIA Form 10-Q for quarter ended October 25, 2026",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "published_at": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000319/nvda-20261025.htm"
     },
     {
       "id": "boj-apr28",
@@ -2180,6 +2237,13 @@
       "publisher": "Bank of Japan",
       "published_at": "2026-12-04",
       "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/"
+    },
+    {
+      "id": "dec10-nikkei",
+      "title": "日経平均日次サマリー 2026年12月10日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-10",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
     }
   ]
 }

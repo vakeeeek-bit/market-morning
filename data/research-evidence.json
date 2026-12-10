@@ -1,31 +1,31 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-10",
-  "target_market_date": "2026-12-09",
-  "updated_at": "2026-12-10T06:46:00+09:00",
-  "scope_note": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、今後の公式日程を確認。異時点クロスアセットと非網羅材料は除外。",
+  "report_date": "2026-12-11",
+  "target_market_date": "2026-12-10",
+  "updated_at": "2026-12-11T06:52:00+09:00",
+  "scope_note": "12月10日日米市場、BLS CPI、NVIDIA SEC提出、日本17業種34銘柄、今後の公式日程を確認。異時点クロスアセットと非網羅材料は除外。",
   "research_coverage": {
     "status": "QUALIFIED",
     "directions": [
       {
         "id": "fixed_universe",
         "status": "PASS",
-        "evidence": "12月9日日米主要指数、VIX、米業種ETF代理、日本17業種34銘柄を確認。"
+        "evidence": "米主要指数・VIX・11業種、日本公式指数・17業種34銘柄を12月10日で確認。"
       },
       {
         "id": "cross_news",
         "status": "QUALIFIED",
-        "evidence": "FRB声明・経済見通し、BLS・日銀・ECB公式日程を確認。国内全開示・評価変更は非網羅。"
+        "evidence": "BLS、SEC、日銀、ECBを確認。国内全開示・通商・制裁は非網羅。"
       },
       {
         "id": "reverse_from_anomalies",
         "status": "PASS",
-        "evidence": "FOMC直後の急落から回復、SOX・Russellの相対優位、日本指数安と内需・情報通信高を逆引き。"
+        "evidence": "約3%の指数安、SOX劣後、全業種安、約95%下落から逆引き。"
       },
       {
         "id": "previous_day_change",
         "status": "PASS",
-        "evidence": "前日の大型偏重から半導体・小型へ広がり、日本は鉄鋼・銀行から内需・情報通信へ交代。"
+        "evidence": "前日のSOX・小型反発から全面安への反転を確認。"
       }
     ],
     "items": [
@@ -34,7 +34,7 @@
         "label": "米国・日本の指数と市場内部",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+        "evidence": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -189,6 +189,101 @@
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "publication_use": "selected"
@@ -198,7 +293,7 @@
         "label": "日本17業種・34銘柄",
         "tier": "Required",
         "status": "取得済",
-        "evidence": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+        "evidence": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -353,6 +448,101 @@
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "publication_use": "selected",
@@ -363,7 +553,7 @@
         "label": "政策・マクロ",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+        "evidence": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -518,6 +708,101 @@
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "publication_use": "selected"
@@ -527,7 +812,7 @@
         "label": "アナリスト評価変更",
         "tier": "Required",
         "status": "十分調査したが取得不能",
-        "evidence": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+        "evidence": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
         "impact_if_unavailable": "評価変更に依存する個別株判断を除外。",
         "attempts": [
           {
@@ -647,6 +932,101 @@
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "publication_use": "excluded"
@@ -656,7 +1036,7 @@
         "label": "国内企業開示",
         "tier": "Required",
         "status": "十分調査したが取得不能",
-        "evidence": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+        "evidence": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
         "impact_if_unavailable": "企業固有材料に依存する個別株判断を除外。",
         "attempts": [
           {
@@ -776,6 +1156,101 @@
               "https://www.jpx.co.jp/markets/indices/realvalues/"
             ],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の一次資料・現行main・Google Drive・再取得照合",
+            "result": "12月9日日米市場、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
+              "https://www.jpx.co.jp/markets/indices/realvalues/"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "12月10日日米終値、CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点項目を分離。",
+            "source_urls": [
+              "https://www.bls.gov/news.release/cpi.nr0.htm",
+              "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+            ],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "publication_use": "excluded"
@@ -786,17 +1261,16 @@
     "status": "PASS",
     "materials": [
       {
-        "headline": "日本は指数安でも内需・情報通信が上昇",
+        "headline": "日本10日は広く上昇、米急落は未反映",
         "fact": {
-          "text": "日本9日は日経平均59,354.99円（-1.10%）、TOPIX3,870.89（-0.57%）。17業種ETFでは情報通信・サービス+2.02%、食品+1.49%、運輸・物流+1.10%、小売+0.99%の4業種のみ上昇し、銀行-2.24%、エネルギー資源-1.99%、電機・精密-1.62%が下位。指数安を全面安とはせず、業種ローテーションとして分けて確認する。",
+          "text": "日本10日は日経平均59,814.04円（+0.77%）、TOPIX3,894.61（+0.61%）。17業種ETFは15上昇・2下落で、不動産+1.53%、建設・資材+1.50%、機械+1.33%が上位、医薬品-1.49%、食品-0.31%のみ下落した。ただし日本引け後の米国急落は未反映。",
           "source_urls": [
-            "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225",
-            "https://www.jpx.co.jp/markets/indices/realvalues/"
+            "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "日経-1.10%、TOPIX-0.57%、17業種は4上昇・13下落。",
+          "text": "日経+0.77%、TOPIX+0.61%、17業種15上昇。",
           "assets_checked": [
             "日経・TOPIX",
             "米主要指数",
@@ -805,14 +1279,14 @@
           ]
         },
         "market_internals": {
-          "text": "情報通信・食品・運輸が上昇、銀行・エネルギー・電機が下落。"
+          "text": "不動産・建設・機械が上位、医薬品・食品のみ下落。"
         },
         "market_pricing": {
-          "status": "priced",
-          "text": "priced"
+          "status": "partially_priced",
+          "text": "partially_priced"
         },
         "interpretation": {
-          "text": "業種リーダー交代を伴う選別相場。",
+          "text": "日本内部は改善したが米10日急落は未反映。",
           "confidence": "supported",
           "evidence": "一次資料・公式指数・同日終値。",
           "uncertainty": "材料別寄与と異時点クロスアセット。"
@@ -824,38 +1298,35 @@
             "日本業種相対"
           ],
           "affected_sectors": [
-            "情報通信",
-            "食品",
-            "運輸",
-            "銀行",
-            "電機"
+            "不動産",
+            "建設・資材",
+            "機械"
           ],
           "pricing_in_japan": "一部未反映",
-          "assessment": "業種リーダー交代を伴う選別相場。"
+          "assessment": "日本内部は改善したが米10日急落は未反映。"
         },
         "counter_evidence": [
-          "東証プライムでは値上がり銘柄が過半との二次情報",
-          "小売も上昇"
+          "高値から上げ幅縮小",
+          "米急落未反映"
         ],
         "change_conditions": [
-          "10日の電機・機械のTOPIX比",
-          "内需上位の持続"
+          "11日のBreadth",
+          "電機・機械のTOPIX比"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "指数安と全面安を混同しない。"
+        "conflict_resolution": "時系列を分離。"
       },
       {
-        "headline": "FOMCは25bp利上げ",
+        "headline": "米国は市場内部を伴う全面安",
         "fact": {
-          "text": "FOMCは9日、政策金利を25bp引き上げ4.00〜4.25%とすることを全会一致で決定。インフレは高止まりと評価し、2027年末の政策金利中央値は4.6%。予定から決定へ更新したが、今後の毎会合の結果を確定したものではない。",
+          "text": "米10日はS&P500-2.91%、NASDAQ100-3.25%、SOX-4.69%、ダウ-3.13%、Russell2000-2.99%。11業種ETFがすべて下落し、AP集計ではS&P500構成銘柄の約95%が下落、NASDAQは新高値18対新安値173で、狭い調整ではなく市場内部も弱い。",
           "source_urls": [
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+            "https://apnews.com/article/stock-market-today-12-10-2026"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "S&P500は発表後最大-1.4%から+0.01%へ回復。",
+          "text": "主要指数約3%安、VIX+26.53%。",
           "assets_checked": [
             "日経・TOPIX",
             "米主要指数",
@@ -864,77 +1335,20 @@
           ]
         },
         "market_internals": {
-          "text": "SOX・Russell・素材・資本財が相対優位。"
+          "text": "11業種全安、約95%下落、新安値優勢。"
         },
         "market_pricing": {
-          "status": "partially_priced",
-          "text": "partially_priced"
+          "status": "unpriced",
+          "text": "unpriced"
         },
         "interpretation": {
-          "text": "政策ショックを株式は吸収したが追加引き締め経路は残る。",
+          "text": "狭いテック調整ではなく広範なリスクオフ。",
           "confidence": "supported",
           "evidence": "一次資料・公式指数・同日終値。",
           "uncertainty": "材料別寄与と異時点クロスアセット。"
         },
         "japan_transmission": {
-          "economic_channel": "FOMC→米金利・ドル円→日本高PER・銀行・輸出",
-          "intermediate_reactions": [
-            "米株・金利・為替",
-            "日本業種相対"
-          ],
-          "affected_sectors": [
-            "電機・精密",
-            "銀行",
-            "自動車"
-          ],
-          "pricing_in_japan": "一部未反映",
-          "assessment": "政策ショックを株式は吸収したが追加引き締め経路は残る。"
-        },
-        "counter_evidence": [
-          "株価は急落を回復",
-          "米金利同時値は未取得"
-        ],
-        "change_conditions": [
-          "米CPI",
-          "米2年・10年",
-          "USD/JPY"
-        ],
-        "chronology_check": "PASS",
-        "conflict_resolution": "政策決定と市場反応、将来予測を分離。"
-      },
-      {
-        "headline": "米半導体・小型へ物色拡大",
-        "fact": {
-          "text": "米9日はS&P500+0.01%、NASDAQ総合+0.16%、NASDAQ100+0.60%、ダウ-0.01%。発表直後にS&P500は最大1.4%下げた後ほぼ横ばいまで戻り、SOX+3.29%、Russell2000+0.68%、素材+1.27%、資本財+1.09%が相対優位。前日の大型株だけの反発から、半導体・小型へ広がった。",
-          "source_urls": [
-            "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
-          ],
-          "verification_status": "PASS"
-        },
-        "observed_market_reaction": {
-          "text": "SOX+3.29%、Russell+0.68%、NASDAQ100+0.60%。",
-          "assets_checked": [
-            "日経・TOPIX",
-            "米主要指数",
-            "VIX",
-            "業種ETF"
-          ]
-        },
-        "market_internals": {
-          "text": "前日のSOX・Russell劣後から反転。"
-        },
-        "market_pricing": {
-          "status": "partially_priced",
-          "text": "partially_priced"
-        },
-        "interpretation": {
-          "text": "大型株だけの反発から市場内部が改善。",
-          "confidence": "supported",
-          "evidence": "一次資料・公式指数・同日終値。",
-          "uncertainty": "材料別寄与と異時点クロスアセット。"
-        },
-        "japan_transmission": {
-          "economic_channel": "米半導体・小型→日本半導体・機械",
+          "economic_channel": "米株→日本リスク許容度",
           "intermediate_reactions": [
             "米株・金利・為替",
             "日本業種相対"
@@ -942,34 +1356,33 @@
           "affected_sectors": [
             "電機・精密",
             "機械",
-            "素材"
+            "情報・サービス"
           ],
           "pricing_in_japan": "一部未反映",
-          "assessment": "大型株だけの反発から市場内部が改善。"
+          "assessment": "狭いテック調整ではなく広範なリスクオフ。"
         },
         "counter_evidence": [
-          "S&P500とダウはほぼ横ばい",
-          "CPI前で持続未確認"
+          "相対的には必需品・通信が小幅安",
+          "材料別寄与は分離不能"
         ],
         "change_conditions": [
-          "日本半導体の追随",
-          "CPI後のSOX・Russell"
+          "日本Breadth",
+          "SOX・VIX反転"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "FOMCと株高の同時発生を単純な好材料因果にしない。"
+        "conflict_resolution": "同時発生を単一原因にしない。"
       },
       {
-        "headline": "米CPIと日銀会合は未発表",
+        "headline": "CPI総合低下でもコアは粘着",
         "fact": {
-          "text": "米CPIは10日22:30 JSTに公表予定。時刻はBLS公式日程で確認したが、市場予想値は未確認で、上振れ・下振れを先回りしない。FOMC後の金利経路はCPIと同日米2年・10年、USD/JPYの反応で再評価する。 日銀会合は12月17〜18日。現時点では開催予定であり、利上げを決定済みとは扱わない。FOMC後の円・国内金利と、銀行・輸出株の相対反応が日本株への変更条件。",
+          "text": "米11月CPIは総合-0.1%前月比・+3.7%前年比、コア+0.2%前月比・+2.9%前年比。エネルギー-4.6%、ガソリン-8.6%が総合を押し下げる一方、住居費は+0.4%。総合鈍化だけで基調インフレ解消とは扱わない。",
           "source_urls": [
-            "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-            "https://www.boj.or.jp/en/mopo/mpmsche_minu/"
+            "https://www.bls.gov/news.release/cpi.nr0.htm"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "市場反応は未確認。",
+          "text": "発表後に米株は下落、利上げ観測上昇。",
           "assets_checked": [
             "日経・TOPIX",
             "米主要指数",
@@ -978,20 +1391,20 @@
           ]
         },
         "market_internals": {
-          "text": "予定段階。"
+          "text": "株式全面安。債券終値同時値は未取得。"
         },
         "market_pricing": {
-          "status": "unknown",
-          "text": "unknown"
+          "status": "partially_priced",
+          "text": "partially_priced"
         },
         "interpretation": {
-          "text": "観測可能な変更条件。",
+          "text": "エネルギー安と基調インフレを分離。",
           "confidence": "supported",
           "evidence": "一次資料・公式指数・同日終値。",
           "uncertainty": "材料別寄与と異時点クロスアセット。"
         },
         "japan_transmission": {
-          "economic_channel": "CPI・日銀→金利・為替→日本業種",
+          "economic_channel": "CPI→金利・ドル円→日本",
           "intermediate_reactions": [
             "米株・金利・為替",
             "日本業種相対"
@@ -1002,18 +1415,73 @@
             "自動車"
           ],
           "pricing_in_japan": "一部未反映",
-          "assessment": "観測可能な変更条件。"
+          "assessment": "エネルギー安と基調インフレを分離。"
         },
         "counter_evidence": [
-          "結果未発表",
-          "予想値未確認"
+          "総合は-0.1%",
+          "同時金利未取得"
         ],
         "change_conditions": [
-          "公表結果",
-          "同日金利・為替・株価"
+          "米2年・10年",
+          "USD/JPY"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "予定と決定・実績を分離。"
+        "conflict_resolution": "指標事実と市場解釈を分離。"
+      },
+      {
+        "headline": "NVIDIA 10-Qがリスクを開示",
+        "fact": {
+          "text": "NVIDIAは12月9日に遅延していた10-Qを提出。売上・利益の大幅増と同時に、内部統制上の重要な不備、複数の調査・訴訟を開示した。株価下落は確認できるが、米株全体の下落を同社だけで説明しない。",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000319/nvda-20261025.htm"
+          ],
+          "verification_status": "PASS"
+        },
+        "observed_market_reaction": {
+          "text": "NVIDIA株は下落、SOX-4.69%。",
+          "assets_checked": [
+            "日経・TOPIX",
+            "米主要指数",
+            "VIX",
+            "業種ETF"
+          ]
+        },
+        "market_internals": {
+          "text": "半導体が市場を劣後。"
+        },
+        "market_pricing": {
+          "status": "partially_priced",
+          "text": "partially_priced"
+        },
+        "interpretation": {
+          "text": "AI・半導体安の増幅材料候補。",
+          "confidence": "supported",
+          "evidence": "一次資料・公式指数・同日終値。",
+          "uncertainty": "材料別寄与と異時点クロスアセット。"
+        },
+        "japan_transmission": {
+          "economic_channel": "NVIDIA・SOX→日本半導体",
+          "intermediate_reactions": [
+            "米株・金利・為替",
+            "日本業種相対"
+          ],
+          "affected_sectors": [
+            "電機・精密",
+            "機械"
+          ],
+          "pricing_in_japan": "一部未反映",
+          "assessment": "AI・半導体安の増幅材料候補。"
+        },
+        "counter_evidence": [
+          "業績は大幅増",
+          "市場全体も全面安"
+        ],
+        "change_conditions": [
+          "日本半導体相対",
+          "SOX反転"
+        ],
+        "chronology_check": "PASS",
+        "conflict_resolution": "単一銘柄因果を避ける。"
       }
     ],
     "template_degradation_audit": {
@@ -1024,7 +1492,7 @@
       "conflicting_materials_compared": true,
       "transmission_explained": true,
       "observable_change_conditions": true,
-      "comparison_note": "前日の大型偏重からSOX・Russellへ広がり、日本は鉄鋼・銀行から内需・情報通信へ交代。FOMC決定とCPI・日銀の未発表材料を分離。"
+      "comparison_note": "前日のSOX・小型反発から全業種・Breadthを伴う全面安へ反転。日本10日の上昇との時系列差を分離。"
     }
   },
   "counter_evidence_audit": {
@@ -1032,12 +1500,12 @@
     "conclusions": [
       {
         "checks": [
-          "S&P500・ダウはほぼ横ばい",
-          "日本17業種は13下落",
-          "FOMCは追加利上げ経路を示した"
+          "CPI総合は前月比低下",
+          "日本10日は15/17業種上昇",
+          "米必需品・通信は相対耐性"
         ],
-        "weighing": "SOX・Russell反発は市場内部改善だが、全面的なリスクオンとはしない。",
-        "uncertainty": "米引け時点の精密BreadthとFOMC後の同日金利・為替は未確認。"
+        "weighing": "総合CPI低下と日本の直前Breadth改善は反証だが、米全面安・SOX劣後を上回らない。",
+        "uncertainty": "米金利・為替同時値と日本11日の実反応は未確認。"
       }
     ]
   },
@@ -1052,49 +1520,50 @@
     ],
     "relationships": [
       {
-        "combination": "米株12月9日と金利・為替・商品・暗号資産12月8日",
-        "explanation": "株式のFOMC後反応は確認したが、他資産は1市場日古い。米2年4.83%、10年5.01%は同じ12月8日のみで+18bpを計算。",
+        "combination": "米株12月10日と金利・為替・商品・暗号資産12月9日",
+        "explanation": "米株全面安は確認したが、他資産は1市場日古い。米2年4.78%、10年4.92%は同じ12月9日のみで+14bp。",
         "unresolved": true,
-        "uncertainty": "FOMC後の米2年・10年、DXY、USD/JPYの同時値未取得。"
+        "uncertainty": "CPI後の同時金利・DXY・USD/JPY未取得。"
       }
     ]
   },
   "previous_day_change": {
     "status": "PASS",
-    "prior_view": "大型テック反発でもSOX・小型・Breadthは追随せず、日本は鉄鋼・銀行へローテーション。",
+    "prior_view": "FOMC後の下落を吸収しSOX・小型へ物色が広がるが、CPIを反証に置く。",
     "new_events": [
-      "日本9日は日経平均59,354.99円（-1.10%）、TOPIX3,870.89（-0.57%）。17業種ETFでは情報通信・サービス+2.02%、食品+1.49%、運輸・物流+1.10%、小売+0.99%の4業種のみ上昇し、銀行-2.24%、エネルギー資源-1.99%、電機・精密-1.62%が下位。指数安を全面安とはせず、業種ローテーションとして分けて確認する。",
-      "FOMCは9日、政策金利を25bp引き上げ4.00〜4.25%とすることを全会一致で決定。インフレは高止まりと評価し、2027年末の政策金利中央値は4.6%。予定から決定へ更新したが、今後の毎会合の結果を確定したものではない。",
-      "米9日はS&P500+0.01%、NASDAQ総合+0.16%、NASDAQ100+0.60%、ダウ-0.01%。発表直後にS&P500は最大1.4%下げた後ほぼ横ばいまで戻り、SOX+3.29%、Russell2000+0.68%、素材+1.27%、資本財+1.09%が相対優位。前日の大型株だけの反発から、半導体・小型へ広がった。",
-      "米CPIは10日22:30 JSTに公表予定。時刻はBLS公式日程で確認したが、市場予想値は未確認で、上振れ・下振れを先回りしない。FOMC後の金利経路はCPIと同日米2年・10年、USD/JPYの反応で再評価する。",
-      "日銀会合は12月17〜18日。現時点では開催予定であり、利上げを決定済みとは扱わない。FOMC後の円・国内金利と、銀行・輸出株の相対反応が日本株への変更条件。"
+      "日本10日は日経平均59,814.04円（+0.77%）、TOPIX3,894.61（+0.61%）。17業種ETFは15上昇・2下落で、不動産+1.53%、建設・資材+1.50%、機械+1.33%が上位、医薬品-1.49%、食品-0.31%のみ下落した。ただし日本引け後の米国急落は未反映。",
+      "米10日はS&P500-2.91%、NASDAQ100-3.25%、SOX-4.69%、ダウ-3.13%、Russell2000-2.99%。11業種ETFがすべて下落し、AP集計ではS&P500構成銘柄の約95%が下落、NASDAQは新高値18対新安値173で、狭い調整ではなく市場内部も弱い。",
+      "米11月CPIは総合-0.1%前月比・+3.7%前年比、コア+0.2%前月比・+2.9%前年比。エネルギー-4.6%、ガソリン-8.6%が総合を押し下げる一方、住居費は+0.4%。総合鈍化だけで基調インフレ解消とは扱わない。",
+      "NVIDIAは12月9日に遅延していた10-Qを提出。売上・利益の大幅増と同時に、内部統制上の重要な不備、複数の調査・訴訟を開示した。株価下落は確認できるが、米株全体の下落を同社だけで説明しない。",
+      "来週は日銀短観（14日）、ECB理事会（16〜17日）、日銀会合（17〜18日）。いずれも予定であり、政策変更を決定済みとは扱わない。"
     ],
     "changed": [
-      "米SOX・Russellが反発し市場内部が改善。",
-      "日本の鉄鋼・銀行優位は反転。",
-      "FOMCは予定から25bp利上げの決定へ更新。"
+      "米SOX・小型・全11業種が反落。",
+      "Breadthは約95%下落、新安値優勢へ悪化。",
+      "日本10日は15/17業種上昇したが米急落前。"
     ],
     "unchanged": [
-      "異時点を補完しない。",
+      "異時点因果を補完しない。",
       "非網羅材料を変更なしと断定しない。"
     ],
-    "japan_revision": "半導体・機械のSOX追随を基本監視とし、FOMC後金利・円とCPIを反証条件に置く。"
+    "japan_revision": "米全面安の伝達を基本線とし、日本Breadthと半導体・機械の相対反応を反証に置く。"
   },
   "source_quality": {
     "status": "PASS",
     "checks": [
-      "Nikkei IndexesとJPXを実読。",
-      "Federal Reserve声明・経済見通しを実読。",
-      "BLS・日銀・ECB公式日程を確認。",
-      "米株終値は再取得値とAP終値を照合。"
+      "Nikkei Indexesを実読。",
+      "BLS CPIを実読。",
+      "SEC NVIDIA 10-Qを実読。",
+      "日銀・ECB公式日程を確認。",
+      "米終値は再取得値とAP/Reutersを照合。"
     ]
   },
   "data_integrity": {
     "status": "QUALIFIED",
     "checks": [
-      "米株・VIX・米業種は12月9日。",
-      "日本指数・17業種・34銘柄も12月9日。",
-      "米2年・10年・DXY・FX・商品・暗号資産は12月8日。",
+      "米株・VIX・11業種は12月10日。",
+      "日本指数・17業種・34銘柄も12月10日。",
+      "金利・FX・商品・暗号資産は12月9日。",
       "商品限月は未特定。"
     ]
   },
@@ -1111,32 +1580,32 @@
   },
   "publication_decision": {
     "status": "QUALIFIED",
-    "decided_at": "2026-12-10T06:46:00+09:00",
-    "summary": "12月9日日米指数、FOMC決定・経済見通し、日本17業種34銘柄、公式日程を確認。異時点クロスアセット、限月不明・非網羅材料を除外して公開。",
+    "decided_at": "2026-12-11T06:52:00+09:00",
+    "summary": "12月10日日米指数、BLS CPI、SEC提出、日本17業種34銘柄、公式日程を確認。異時点・限月不明・非網羅項目を除外して公開。",
     "components": {
       "ai_report": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-10T06:46:00+09:00",
+        "updated_at": "2026-12-11T06:52:00+09:00",
         "reason": "異時点クロスアセット、限月不明・非網羅材料を除外。"
       },
       "japan_stocks": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-10T06:46:00+09:00",
-        "reason": "公式指数・17業種34銘柄・伝達経路を公開。企業固有ニュースは非網羅。"
+        "updated_at": "2026-12-11T06:52:00+09:00",
+        "reason": "公式指数・17業種34銘柄・伝達経路を公開。日本企業全開示は非網羅。"
       },
       "world_market": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-10T06:46:00+09:00",
-        "reason": "12月9日米株・VIX・業種は確認。金利・為替・商品・暗号資産は12月8日。"
+        "updated_at": "2026-12-11T06:52:00+09:00",
+        "reason": "12月10日米株・VIX・11業種は確認。金利・為替・商品は12月9日。"
       },
       "japan_market": {
         "status": "PASS",
-        "updated_at": "2026-12-10T06:46:00+09:00",
-        "reason": "公式指数、17/17業種、34/34銘柄が12月9日で整合。"
+        "updated_at": "2026-12-11T06:52:00+09:00",
+        "reason": "公式指数、17/17業種、34/34銘柄が12月10日で整合。"
       },
       "verified_news": {
         "status": "PASS",
-        "updated_at": "2026-12-10T06:46:00+09:00",
+        "updated_at": "2026-12-11T06:52:00+09:00",
         "reason": "一次資料・公式指数実読済み6件。"
       }
     },
@@ -1144,9 +1613,9 @@
       {
         "id": "contracts",
         "status": "QUALIFIED",
-        "missing": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+        "missing": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
         "impact": "商品・在庫・先物限月に依存する分析を除外。",
-        "last_checked_at": "2026-12-10T06:46:00+09:00",
+        "last_checked_at": "2026-12-11T06:52:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
@@ -1244,6 +1713,66 @@
             "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
             "source_urls": [],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "affected_components": [
@@ -1261,7 +1790,7 @@
         "status": "QUALIFIED",
         "missing": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
         "impact": "網羅性を前提とする断定を除外。",
-        "last_checked_at": "2026-12-10T06:46:00+09:00",
+        "last_checked_at": "2026-12-11T06:52:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
@@ -1359,6 +1888,66 @@
             "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
             "source_urls": [],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "国内全適時開示、証券会社評価変更、通商・制裁の全件網羅確認は未完了。未調査を「材料なし」「変更なし」と扱わない。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "affected_components": [
@@ -1376,7 +1965,7 @@
         "status": "QUALIFIED",
         "missing": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
         "impact": "添付v2との差分監査ができない。",
-        "last_checked_at": "2026-12-10T06:46:00+09:00",
+        "last_checked_at": "2026-12-11T06:52:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
@@ -1474,6 +2063,66 @@
             "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
             "source_urls": [],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "Project添付の正本4点は今回のGoogle Drive検索でも取得できず、会話内Project Instructionsと現行mainを適用。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "affected_components": [
@@ -1489,9 +2138,9 @@
       {
         "id": "stale_cross_asset",
         "status": "QUALIFIED",
-        "missing": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
+        "missing": "DXY、米2年・10年債、FX、商品、暗号資産は米株12月10日より1市場日古い12月9日値。米株との同時因果から除外。米金利差は同じ12月9日のみで+14bp。",
         "impact": "12月8日株価と12月7日DXY・米金利・商品・暗号資産の同時反応を保留。",
-        "last_checked_at": "2026-12-10T06:46:00+09:00",
+        "last_checked_at": "2026-12-11T06:52:00+09:00",
         "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
         "attempts": [
           {
@@ -1589,6 +2238,66 @@
             "result": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
             "source_urls": [],
             "checked_at": "2026-12-10T06:46:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債、FX、商品、暗号資産は米株12月10日より1市場日古い12月9日値。米株との同時因果から除外。米金利差は同じ12月9日のみで+14bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債、FX、商品、暗号資産は米株12月10日より1市場日古い12月9日値。米株との同時因果から除外。米金利差は同じ12月9日のみで+14bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債、FX、商品、暗号資産は米株12月10日より1市場日古い12月9日値。米株との同時因果から除外。米金利差は同じ12月9日のみで+14bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債、FX、商品、暗号資産は米株12月10日より1市場日古い12月9日値。米株との同時因果から除外。米金利差は同じ12月9日のみで+14bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債利回り、FX、商品、暗号資産は米株12月9日より1市場日古い12月8日値。米株との同時因果から除外。米金利差は同じ12月8日のみで+18bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
+          },
+          {
+            "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
+            "result": "DXY、米2年・10年債、FX、商品、暗号資産は米株12月10日より1市場日古い12月9日値。米株との同時因果から除外。米金利差は同じ12月9日のみで+14bp。",
+            "source_urls": [],
+            "checked_at": "2026-12-11T06:52:00+09:00"
           }
         ],
         "affected_components": [

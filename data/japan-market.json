@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11 21:09:07 JST",
+  "updated_at": "2026-12-12 08:56:52 JST",
   "market_date": "2026-12-11",
-  "data_phase": "大引け後",
+  "data_phase": "休場",
   "data_state": {
-    "kind": "normal",
-    "label": "通常取引日",
-    "message": "取引日データを正常取得"
+    "kind": "holiday",
+    "label": "東証現物は休場",
+    "message": "2026-12-12は土曜日で休場。2026-12-11の前営業日データを表示"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1034,16 +1034,16 @@
     "market_date": "2026-12-11",
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "対象なし",
+    "status": "休場・検証保留",
     "checks": [],
     "previous_condition": "前回レポートに明示された条件なし",
     "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "運輸・物流 -0.52% / 食品 -0.87% / 不動産 -0.92%",
+    "market_reaction": "休場のため新しい現物株の結果はありません",
     "unexpected_gap": "比較対象なし",
     "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "修正対象なし",
+    "revision": "先物・海外材料は監視し、現物株の判断は次の取引日まで保留",
     "today_watch": [],
-    "note": "的中・外れを採点するものではありません。前回の見方と実績の差から、今日の監視点を修正します。"
+    "note": "東証現物は休場です。前営業日の実績は保持し、次の取引日に見方を修正します。"
   },
   "data_quality": {
     "sector_total": 17,

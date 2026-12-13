@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-11T06:52:00+09:00",
-  "report_date": "2026-12-11",
+  "updated_at": "2026-12-14T06:58:00+09:00",
+  "report_date": "2026-12-14",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-10",
+  "period_end": "2026-12-14",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-11",
+    "latest_report_date": "2026-12-14",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -316,6 +316,26 @@
             "dec10-cpi",
             "dec10-us-market"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "CPI総合はエネルギー安、米株は全面安",
+          "fact": "総合CPI-0.1%前月比、コア+0.2%。エネルギー-4.6%、住居費+0.4%。",
+          "market_impact": "S&P500-2.91%、NASDAQ100-3.25%、11業種すべて下落。",
+          "source_ids": [
+            "dec10-cpi",
+            "dec10-us-market"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "米テックは反発、銀行・Breadthは弱さ継続",
+          "fact": "NASDAQ+1.09%、SOX+4.24%に対しダウ-0.31%、Russell-0.26%、XLF-0.66%。",
+          "market_impact": "VIX-11.36%だが、新安値437で内部の弱さが残った。",
+          "source_ids": [
+            "dec11-us-market",
+            "dec11-reuters"
+          ]
         }
       ],
       "initial_view": {
@@ -323,16 +343,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-10",
-        "text": "総合CPIは低下したが、コア・住居費は上昇。"
+        "date": "2026-12-11",
+        "text": "米テックは前日の急落から反発したが、銀行・小型・新安値は弱い。"
       },
       "market_reaction": {
-        "date": "2026-12-10",
-        "text": "米主要指数は約3%安、VIX+26.53%、利上げ観測は上昇。"
+        "date": "2026-12-11",
+        "text": "指数は混在し、全面的なリスクオンではない。"
       },
-      "current_view": "総合鈍化だけで引き締め懸念は解消せず、基調物価と金融条件を分けて確認する。",
-      "japan_impact": "米全面安は日本10日終値に未反映。高PER・銀行・輸出株の金利・円因果は同時値取得まで保留。",
-      "counter_evidence": "総合CPI前月比は低下。日本10日のBreadthも改善しており、日本での伝達が限定的なら見方を弱める。",
+      "current_view": "インフレ・金融政策懸念は残り、短観・ECB・日銀会合後の金利・為替で再評価。",
+      "japan_impact": "日本銀行・高PER・輸出株は短観後の円・国内金利を優先。",
+      "counter_evidence": "SOX反発とVIX低下はリスクオフ継続への反証。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -392,7 +412,9 @@
         "dec9-us-market",
         "dec10-cpi-schedule",
         "dec10-cpi",
-        "dec10-us-market"
+        "dec10-us-market",
+        "dec11-us-market",
+        "dec11-reuters"
       ]
     },
     {
@@ -770,6 +792,26 @@
             "dec9-nvda-10q",
             "dec10-us-market"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "NVIDIA開示と全面安で半導体が劣後",
+          "fact": "NVIDIAは10-Qで業績増と内部統制・調査・訴訟リスクを開示。",
+          "market_impact": "SOX-4.69%、NASDAQ100-3.25%。半導体は市場全体を劣後。",
+          "source_ids": [
+            "dec9-nvda-10q",
+            "dec10-us-market"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "日本半導体安の後、米SOXが反発",
+          "fact": "日本電機・精密-3.80%、米SOX+4.24%。",
+          "market_impact": "日本の下落は米反発前で、月曜の伝達が未確認。",
+          "source_ids": [
+            "dec11-us-market",
+            "dec11-nikkei"
+          ]
         }
       ],
       "initial_view": {
@@ -777,16 +819,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-10",
-        "text": "NVIDIAは遅延10-Qを提出し、業績増と統制・法務リスクを同時に開示。"
+        "date": "2026-12-11",
+        "text": "日本11日は半導体を含む全面安、その後米SOXは反発。"
       },
       "market_reaction": {
-        "date": "2026-12-10",
-        "text": "SOX-4.69%、XLK-4.15%。全業種安のためNVIDIA単独要因とはしない。"
+        "date": "2026-12-11",
+        "text": "米半導体はS&P500を3.96pt上回った。"
       },
-      "current_view": "前日のSOX反発は反転し、AI・半導体は需要成長より資金調達・統制・採算への選別が再び優勢。",
-      "japan_impact": "日本10日の電機・機械上昇には未反映。11日のTOPIX比と寄り後の戻りを確認する。",
-      "counter_evidence": "NVIDIAの売上・利益は大幅増。SOX反発と日本電機・機械の相対優位が戻れば懸念を弱める。",
+      "current_view": "AI投資への警戒は残るが、短期は反発の日本伝達を確認する局面。",
+      "japan_impact": "日本電機・精密と機械のTOPIX比が変更条件。",
+      "counter_evidence": "銀行・小型・新安値の弱さは反発持続への反証。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -852,7 +894,9 @@
         "dec9-nikkei",
         "dec9-topix",
         "dec9-nvda-10q",
-        "dec10-us-market"
+        "dec10-us-market",
+        "dec11-us-market",
+        "dec11-nikkei"
       ]
     },
     {
@@ -1199,6 +1243,35 @@
             "dec10-nikkei",
             "dec10-us-market"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "日本は広く上昇、その後米国が全面安",
+          "fact": "日経+0.77%、TOPIX+0.61%、17業種は15上昇。",
+          "market_impact": "不動産・建設・機械が上位。日本引け後に米主要指数は約3%下落。",
+          "source_ids": [
+            "dec10-nikkei",
+            "dec10-us-market"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "日本は17業種全面安、短観・日銀会合待ち",
+          "fact": "日経-3.76%、TOPIX-2.96%、17業種すべて下落。",
+          "market_impact": "銀行-4.30%、電機-3.80%。",
+          "source_ids": [
+            "dec11-nikkei",
+            "dec11-reuters"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "title": "日銀短観の公表予定を確認",
+          "fact": "日銀公式予定で12月14日08:50公表。執筆時点では結果未公表。",
+          "market_impact": "公表前のため市場反応は未確認。",
+          "source_ids": [
+            "boj-tankan-dec14"
+          ]
         }
       ],
       "initial_view": {
@@ -1206,16 +1279,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-10",
-        "text": "日本10日は日経・TOPIXが上昇し、17業種中15業種が上昇。"
+        "date": "2026-12-11",
+        "text": "日銀短観は12月14日08:50公表予定。"
       },
       "market_reaction": {
-        "date": "2026-12-10",
-        "text": "日本は高値から上げ幅を縮小。引け後の米全面安は未反映。"
+        "date": "2026-12-11",
+        "text": "執筆時点では市場反応なし。"
       },
-      "current_view": "日銀会合前の国内Breadthは改善したが、米リスクオフを受けた円・金利・業種反応が次の確認点。",
-      "japan_impact": "銀行・自動車の方向は同時点の円・国内外金利で更新。内需の相対耐性も確認する。",
-      "counter_evidence": "日本の値上がり業種が過半を維持し、電機・機械がTOPIXを上回れば米下落の伝達は限定的。",
+      "current_view": "結果とドル円・銀行・輸出株の同時反応を公表後に確認する。",
+      "japan_impact": "予定と実績を分離し、結果を推測しない。",
+      "counter_evidence": "公表延期または公式結果が事前予想と大きく異なる場合。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -1280,7 +1353,10 @@
         "dec17-boj-schedule",
         "dec9-fomc",
         "dec10-nikkei",
-        "dec10-us-market"
+        "dec10-us-market",
+        "dec11-nikkei",
+        "dec11-reuters",
+        "boj-tankan-dec14"
       ]
     }
   ],
@@ -1700,6 +1776,20 @@
       "url": "https://apnews.com/article/stock-market-today-12-10-2026"
     },
     {
+      "id": "dec11-us-market",
+      "title": "How major US stock indexes fared Friday 12/11/2026",
+      "publisher": "Associated Press",
+      "published_at": "2026-12-11",
+      "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+    },
+    {
+      "id": "dec11-reuters",
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "publisher": "Reuters",
+      "published_at": "2026-12-11",
+      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -1943,6 +2033,13 @@
       "publisher": "U.S. Securities and Exchange Commission",
       "published_at": "2026-12-09",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000319/nvda-20261025.htm"
+    },
+    {
+      "id": "dec11-nikkei",
+      "title": "日経平均日次サマリー 2026年12月11日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-11",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261211&idx=nk225"
     },
     {
       "id": "boj-apr28",
@@ -2244,6 +2341,13 @@
       "publisher": "Nikkei Indexes",
       "published_at": "2026-12-10",
       "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225"
+    },
+    {
+      "id": "boj-tankan-dec14",
+      "title": "日本銀行 2026年12月公表予定",
+      "publisher": "Bank of Japan",
+      "published_at": "2026-12-14",
+      "url": "https://www.boj.or.jp/about/calendar/index.htm"
     }
   ]
 }

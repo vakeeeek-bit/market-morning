@@ -2,75 +2,76 @@
   "version": 1,
   "description": "確認済みニュースの表示メタデータ。監査証跡はnews.jsonを正本とする。",
   "items": {
-    "dec10-nikkei": {
+    "dec11-nikkei": {
       "primary_page": "japan",
       "priority": 100,
       "attention_points": [
-        "高値からの失速",
-        "米急落未反映"
+        "引けまで弱い",
+        "17業種全面安"
       ]
     },
-    "dec10-cpi": {
+    "dec11-us-market": {
       "primary_page": "world",
-      "priority": 100,
+      "priority": 98,
       "attention_points": [
-        "エネルギー寄与",
-        "住居費"
+        "SOX+4.24%",
+        "ダウ・小型は下落"
       ]
     },
-    "dec9-nvda-10q": {
+    "dec11-oil-banks": {
       "primary_page": "world",
-      "priority": 96,
+      "priority": 95,
       "attention_points": [
-        "内部統制",
-        "調査・訴訟"
+        "原油限月未確認",
+        "銀行株の弱さ"
       ]
     },
     "dec14-tankan": {
       "primary_page": "japan",
-      "priority": 82,
+      "priority": 92,
       "attention_points": [
         "予定と結果を分離"
       ]
     },
-    "dec18-boj": {
+    "dec15-ppi": {
+      "primary_page": "world",
+      "priority": 84,
+      "attention_points": [
+        "時刻は公式",
+        "予想値未確認"
+      ]
+    },
+    "dec17-ecb-boj": {
       "primary_page": "japan",
       "priority": 88,
       "attention_points": [
-        "国内金利と円"
-      ]
-    },
-    "dec17-ecb": {
-      "primary_page": "world",
-      "priority": 80,
-      "attention_points": [
-        "予定と決定を分離"
+        "政策結果を先取りしない"
       ]
     }
   },
-  "report_date": "2026-12-11",
-  "target_market_date": "2026-12-10",
-  "updated_at": "2026-12-11T06:52:00+09:00",
+  "report_date": "2026-12-14",
+  "target_market_date": "2026-12-11",
+  "updated_at": "2026-12-14T06:58:00+09:00",
   "publication_mode": "verified_news",
   "coverage_status": "partial",
-  "coverage_note": "一次資料・公式指数を実読できた6件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
-  "collected_at": "2026-12-11T06:52:00+09:00",
+  "coverage_note": "一次資料・公式指数・信頼できる報道を実読できた6件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
+  "collected_at": "2026-12-14T06:58:00+09:00",
   "edition": "live",
   "articles": [
     {
-      "id": "dec10-nikkei",
-      "title": "日経平均59,814.04円、0.77%高",
-      "published_date": "2026-12-10",
+      "id": "dec11-nikkei",
+      "title": "日経平均57,564.61円、3.76%安",
+      "published_date": "2026-12-11",
       "publisher": "Nikkei Indexes",
-      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225",
-      "fact": "日経平均は459.05円高の59,814.04円。高値60,446.61円から上げ幅を縮小。",
-      "analysis": "TOPIX・17業種と併用し、上昇の広がりと引けの失速を評価。",
-      "limitations": "日本引け後の米国急落は未反映。",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261211&idx=nk225",
+      "fact": "日経平均は2,249.43円安の57,564.61円。終値は安値57,559.83円近辺。",
+      "analysis": "TOPIX・17業種と併用し、米急落の日本への伝達を評価。",
+      "limitations": "指数値だけで材料別寄与は決めない。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-11T06:52:00+09:00",
+      "verified_at": "2026-12-14T06:58:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261210&idx=nk225",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261211&idx=nk225",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -96,19 +97,19 @@
       }
     },
     {
-      "id": "dec10-cpi",
-      "title": "米11月CPI、総合-0.1%、コア+0.2%",
-      "published_date": "2026-12-10",
-      "publisher": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "fact": "総合CPIは前月比-0.1%・前年比+3.7%、コアは+0.2%・+2.9%。エネルギー-4.6%、住居費+0.4%。",
-      "analysis": "総合鈍化と基調インフレの粘着性を分離して評価。",
-      "limitations": "市場予想値は一次資料ではなく、利上げ確率は二次情報。",
+      "id": "dec11-us-market",
+      "title": "米株は半導体主導で部分反発",
+      "published_date": "2026-12-11",
+      "publisher": "Associated Press",
+      "source_url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+      "fact": "S&P500+0.28%、NASDAQ総合+1.09%、ダウ-0.31%。",
+      "analysis": "SOX・NASDAQの反発とダウ・小型・Breadthの弱さを分離。",
+      "limitations": "全面的なリスクオンではない。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-11T06:52:00+09:00",
+      "verified_at": "2026-12-14T06:58:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "verification_url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -134,19 +135,19 @@
       }
     },
     {
-      "id": "dec9-nvda-10q",
-      "title": "NVIDIA、遅延していた10-Qを提出",
-      "published_date": "2026-12-09",
-      "publisher": "U.S. Securities and Exchange Commission",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000319/nvda-20261025.htm",
-      "fact": "NVIDIAは10-Qを提出し、売上・利益増と、内部統制上の重要な不備、調査・訴訟を開示。",
-      "analysis": "AI・半導体のリスク許容度を悪化させる増幅材料候補。",
-      "limitations": "市場全体の下落を同社だけに帰属しない。",
+      "id": "dec11-oil-banks",
+      "title": "原油急落、米銀行株は弱さ継続",
+      "published_date": "2026-12-11",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+      "fact": "WTI-5.75%、Brentは大幅安。S&P500銀行株指数は8月高値から20.6%下。",
+      "analysis": "日本の運輸・エネルギー・銀行への波及を分けて確認。",
+      "limitations": "商品先物限月と材料別寄与は未確認。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-11T06:52:00+09:00",
+      "verified_at": "2026-12-14T06:58:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000319/nvda-20261025.htm",
+      "verification_url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -173,18 +174,18 @@
     },
     {
       "id": "dec14-tankan",
-      "title": "日銀短観は12月14日予定",
-      "published_date": "2026-12-10",
+      "title": "日銀短観は12月14日8:50予定",
+      "published_date": "2026-12-11",
       "publisher": "Bank of Japan",
-      "source_url": "https://www.boj.or.jp/en/about/calendar/index.htm",
-      "fact": "日銀短観は12月14日に公表予定。",
-      "analysis": "景況感と設備投資を通じて機械・銀行・内需を再評価。",
-      "limitations": "結果・市場予想は未確認。",
+      "source_url": "https://www.boj.or.jp/about/calendar/index.htm",
+      "fact": "日銀短観12月概要は12月14日8:50 JST公表予定。",
+      "analysis": "銀行・機械・内需と円・国内金利を再評価。",
+      "limitations": "結果・予想値は未確認。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-11T06:52:00+09:00",
+      "verified_at": "2026-12-14T06:58:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+      "verification_url": "https://www.boj.or.jp/about/calendar/index.htm",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -210,19 +211,19 @@
       }
     },
     {
-      "id": "dec18-boj",
-      "title": "日銀会合は12月17〜18日",
-      "published_date": "2026-12-10",
-      "publisher": "Bank of Japan",
-      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
-      "fact": "次回金融政策決定会合は12月17〜18日、声明は18日予定。",
-      "analysis": "銀行・輸出株の政策織り込みを確認。",
-      "limitations": "開催予定で政策変更は未決定。",
+      "id": "dec15-ppi",
+      "title": "米11月PPIは12月15日予定",
+      "published_date": "2026-12-07",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/schedule/2026/",
+      "fact": "米11月PPIは12月15日08:30 ET（22:30 JST）予定。",
+      "analysis": "米金利・ドル円を通じた日本株への伝達を確認。",
+      "limitations": "予想値・結果は未確認。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-11T06:52:00+09:00",
+      "verified_at": "2026-12-14T06:58:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
+      "verification_url": "https://www.bls.gov/schedule/2026/",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -248,19 +249,19 @@
       }
     },
     {
-      "id": "dec17-ecb",
-      "title": "ECB理事会は12月16〜17日",
-      "published_date": "2026-12-10",
-      "publisher": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "fact": "ECB理事会は12月16〜17日、記者会見は17日予定。",
-      "analysis": "欧州金利・ユーロを介するグローバル金融条件を確認。",
-      "limitations": "政策結果・市場予想は未確認。",
+      "id": "dec17-ecb-boj",
+      "title": "ECBと日銀の政策会合を控える",
+      "published_date": "2026-12-11",
+      "publisher": "ECB / Bank of Japan",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+      "fact": "ECBは17日、日銀は17〜18日。日銀声明は18日予定。",
+      "analysis": "円・ユーロ・国内外金利と日本銀行・輸出株を確認。",
+      "limitations": "政策結果は未確認。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-11T06:52:00+09:00",
+      "verified_at": "2026-12-14T06:58:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "verification_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
       "verification_status": "PASS",
       "verification": {
         "source_read": {

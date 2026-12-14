@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T06:58:00+09:00",
-  "source_report_date": "2026-12-14",
+  "updated_at": "2026-12-15T06:55:00+09:00",
+  "source_report_date": "2026-12-15",
   "items": [
     {
       "id": "contracts",
@@ -989,6 +989,77 @@
       ],
       "excluded_from_publication": true,
       "first_seen_at": "2026-11-24T06:55:00+09:00"
+    },
+    {
+      "id": "stale-cross-asset",
+      "missing": "12月14日の米2年・10年、DXY・FX・商品・暗号資産の同時終値と商品限月",
+      "impact": "クロスアセット因果と商品在庫・限月依存の断定不可",
+      "last_checked_at": "2026-12-15T06:55:00+09:00",
+      "next_action": "次回取得で同一市場日・限月を再確認",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "yfinance/FRED再取得と公式資料照合",
+          "result": "株式は更新、金利・FX・商品は同日安定値を得られず維持",
+          "checked_at": "2026-12-15T06:55:00+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report",
+        "market"
+      ],
+      "excluded_claims": [
+        "同時点の金利・為替・商品因果",
+        "先物限月・在庫断定"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "non-exhaustive-disclosures",
+      "missing": "国内全適時開示・評価変更・通商・制裁の全件確認",
+      "impact": "変更なし・材料なしの断定不可",
+      "last_checked_at": "2026-12-15T06:55:00+09:00",
+      "next_action": "次回も一次資料と公開範囲を再調査",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "公式・公開情報横断確認",
+          "result": "網羅性を保証できず非掲載",
+          "checked_at": "2026-12-15T06:55:00+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report",
+        "japan_stocks",
+        "news"
+      ],
+      "excluded_claims": [
+        "全件で変更なし",
+        "新規材料なし"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "canonical-docs-unavailable",
+      "missing": "Project正本4文書",
+      "impact": "会話内Instructionsと現行mainを代替適用",
+      "last_checked_at": "2026-12-15T06:55:00+09:00",
+      "next_action": "次回Driveを再検索",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "Google Drive完全名検索4件",
+          "result": "該当ファイル0件",
+          "checked_at": "2026-12-15T06:55:00+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report"
+      ],
+      "excluded_claims": [
+        "正本添付を実読済みとの主張"
+      ],
+      "excluded_from_publication": true
     }
   ]
 }

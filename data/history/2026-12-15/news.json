@@ -1,0 +1,202 @@
+{
+  "report_date": "2026-12-15",
+  "target_market_date": "2026-12-14",
+  "updated_at": "2026-12-15T06:55:00+09:00",
+  "publication_mode": "verified_news",
+  "coverage_status": "partial",
+  "coverage_note": "一次資料・公式指数を実読できた5件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
+  "collected_at": "2026-12-15T06:55:00+09:00",
+  "edition": "live",
+  "articles": [
+    {
+      "id": "dec14-nikkei",
+      "title": "日経平均58,683.56円、1.94%高",
+      "published_date": "2026-12-14",
+      "publisher": "Nikkei Indexes",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261214&idx=nk225",
+      "fact": "日経平均は1,118.95円高の58,683.56円。",
+      "analysis": "TOPIX・17業種と併用し反発の広がりを評価。",
+      "limitations": "指数値だけで短観や米株の寄与率を決めない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-15T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261214&idx=nk225",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "本文または公式表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec14-tankan-result",
+      "title": "12月短観、大企業製造業DIは27",
+      "published_date": "2026-12-14",
+      "publisher": "Bank of Japan",
+      "source_url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+      "fact": "大企業製造業DI27、非製造業DI36。2027年3月予測は23、31。",
+      "analysis": "足元改善と先行き低下を分離。銀行・不動産・輸出への伝達を確認。",
+      "limitations": "市場予想との差は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-15T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "本文または公式表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec14-boj-fx",
+      "title": "12月14日17時のドル円は161.64〜66円",
+      "published_date": "2026-12-14",
+      "publisher": "Bank of Japan",
+      "source_url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
+      "fact": "日銀公表の17時ドル円は161.64〜66円、ユーロドル1.0767〜69。",
+      "analysis": "短観の企業想定ドル円155.36円との差を確認。",
+      "limitations": "17時スポットと米国引けの日足終値を混同しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-15T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "本文または公式表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec15-ppi",
+      "title": "米11月PPIは12月15日22:30 JST予定",
+      "published_date": "2026-12-11",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/schedule/2026/",
+      "fact": "米11月PPIは12月15日08:30 ET予定。",
+      "analysis": "米金利・ドル円・日本高PER株への伝達を確認。",
+      "limitations": "予想値・結果は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-15T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.bls.gov/schedule/2026/",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "本文または公式表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec17-ecb",
+      "title": "ECB政策決定は12月17日22:15 JST予定",
+      "published_date": "2026-12-11",
+      "publisher": "European Central Bank",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+      "fact": "ECB政策決定は12月17日14:15 CET（22:15 JST）予定。",
+      "analysis": "ユーロ・内外金利と銀行・輸出株への伝達を確認。",
+      "limitations": "政策結果と市場反応は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-15T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "本文または公式表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-14T06:58:00+09:00",
-  "report_date": "2026-12-14",
+  "updated_at": "2026-12-15T06:55:00+09:00",
+  "report_date": "2026-12-15",
   "period_start": "2026-03-18",
   "period_end": "2026-12-14",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-14",
+    "latest_report_date": "2026-12-15",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -326,6 +326,16 @@
             "dec11-us-market",
             "dec11-reuters"
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "title": "日本反発後、米国は全面安へ再反転",
+          "fact": "日本は15/17業種上昇、米国は主要6指数下落。",
+          "market_impact": "日本の反発は確認したが、米SOX-3.07%は翌日未反映。",
+          "source_ids": [
+            "dec14-nikkei",
+            "dec14-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -333,16 +343,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-11",
-        "text": "米テックは前日の急落から反発したが、銀行・小型・新安値は弱い。"
+        "date": "2026-12-14",
+        "text": "日本は広く反発した後、米国はSOX主導で再下落。"
       },
       "market_reaction": {
-        "date": "2026-12-11",
-        "text": "指数は混在し、全面的なリスクオンではない。"
+        "date": "2026-12-14",
+        "text": "VIX上昇、米業種9下落。"
       },
-      "current_view": "インフレ・金融政策懸念は残り、短観・ECB・日銀会合後の金利・為替で再評価。",
-      "japan_impact": "日本銀行・高PER・輸出株は短観後の円・国内金利を優先。",
-      "counter_evidence": "SOX反発とVIX低下はリスクオフ継続への反証。",
+      "current_view": "リスク選好回復は持続確認が必要。",
+      "japan_impact": "日本電機・精密と17業種Breadthを確認。",
+      "counter_evidence": "米公益上昇と日本の短観改善。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -404,7 +414,9 @@
         "dec10-cpi",
         "dec10-us-market",
         "dec11-us-market",
-        "dec11-reuters"
+        "dec11-reuters",
+        "dec14-nikkei",
+        "dec14-us-close"
       ]
     },
     {
@@ -792,6 +804,16 @@
             "dec11-us-market",
             "dec11-nikkei"
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "title": "米SOX反落、日本電機の反発持続が焦点",
+          "fact": "日本電機+1.86%の後、米SOX-3.07%。",
+          "market_impact": "米下落は日本14日終値に未反映。",
+          "source_ids": [
+            "dec14-nikkei",
+            "dec14-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -799,16 +821,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-11",
-        "text": "日本11日は半導体を含む全面安、その後米SOXは反発。"
+        "date": "2026-12-14",
+        "text": "日本半導体反発後に米SOXが再下落。"
       },
       "market_reaction": {
-        "date": "2026-12-11",
-        "text": "米半導体はS&P500を3.96pt上回った。"
+        "date": "2026-12-14",
+        "text": "米大型テック・SOX・VIXが悪化。"
       },
-      "current_view": "AI投資への警戒は残るが、短期は反発の日本伝達を確認する局面。",
-      "japan_impact": "日本電機・精密と機械のTOPIX比が変更条件。",
-      "counter_evidence": "銀行・小型・新安値の弱さは反発持続への反証。",
+      "current_view": "AI・半導体は反発より持続性確認を優先。",
+      "japan_impact": "電機・精密と機械のTOPIX比が変更条件。",
+      "counter_evidence": "日本14日の広い反発とSOXの直前反発。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -876,7 +898,9 @@
         "dec9-nvda-10q",
         "dec10-us-market",
         "dec11-us-market",
-        "dec11-nikkei"
+        "dec11-nikkei",
+        "dec14-nikkei",
+        "dec14-us-close"
       ]
     },
     {
@@ -1236,11 +1260,13 @@
         },
         {
           "date": "2026-12-14",
-          "title": "日銀短観の公表予定を確認",
-          "fact": "日銀公式予定で12月14日08:50公表。執筆時点では結果未公表。",
-          "market_impact": "公表前のため市場反応は未確認。",
+          "title": "短観DI改善でも金融は劣後",
+          "fact": "大企業製造業DI27、非製造業36。金融2業種は下落。",
+          "market_impact": "日経・TOPIX上昇、不動産上位、金融下位。",
           "source_ids": [
-            "boj-tankan-dec14"
+            "dec14-tankan-result",
+            "dec14-boj-fx",
+            "dec14-nikkei"
           ]
         }
       ],
@@ -1249,16 +1275,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-11",
-        "text": "日銀短観は12月14日08:50公表予定。"
+        "date": "2026-12-14",
+        "text": "短観DIは改善、先行きは低下。"
       },
       "market_reaction": {
-        "date": "2026-12-11",
-        "text": "執筆時点では市場反応なし。"
+        "date": "2026-12-14",
+        "text": "日本は上昇したが銀行・保険は劣後。"
       },
-      "current_view": "結果とドル円・銀行・輸出株の同時反応を公表後に確認する。",
-      "japan_impact": "予定と実績を分離し、結果を推測しない。",
-      "counter_evidence": "公表延期または公式結果が事前予想と大きく異なる場合。",
+      "current_view": "短観を一方向の金融引き締め材料としない。",
+      "japan_impact": "銀行・不動産・円・国内金利を同時確認。",
+      "counter_evidence": "先行きDI低下と金融株劣後。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -1326,7 +1352,10 @@
         "dec10-us-market",
         "dec11-nikkei",
         "dec11-reuters",
-        "boj-tankan-dec14"
+        "boj-tankan-dec14",
+        "dec14-tankan-result",
+        "dec14-boj-fx",
+        "dec14-nikkei"
       ]
     }
   ],
@@ -1758,6 +1787,20 @@
       "publisher": "Reuters",
       "published_at": "2026-12-11",
       "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+    },
+    {
+      "id": "dec14-nikkei",
+      "title": "日経平均日次サマリー 2026年12月14日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-14",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261214&idx=nk225"
+    },
+    {
+      "id": "dec14-us-close",
+      "title": "How major US stock indexes fared Monday 12/14/2026",
+      "publisher": "Associated Press",
+      "published_at": "2026-12-14",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e"
     },
     {
       "id": "ai-apr16",
@@ -2318,6 +2361,20 @@
       "publisher": "Bank of Japan",
       "published_at": "2026-12-14",
       "url": "https://www.boj.or.jp/about/calendar/index.htm"
+    },
+    {
+      "id": "dec14-tankan-result",
+      "title": "Tankan Outline December 2026",
+      "publisher": "Bank of Japan",
+      "published_at": "2026-12-14",
+      "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm"
+    },
+    {
+      "id": "dec14-boj-fx",
+      "title": "Foreign Exchange Rates December 14 2026",
+      "publisher": "Bank of Japan",
+      "published_at": "2026-12-14",
+      "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261214.pdf"
     }
   ]
 }

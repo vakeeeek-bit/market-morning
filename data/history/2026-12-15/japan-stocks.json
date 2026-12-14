@@ -1,0 +1,162 @@
+{
+  "report_date": "2026-12-15",
+  "target_market_date": "2026-12-14",
+  "updated_at": "2026-12-15T06:55:00+09:00",
+  "report_type": "daily",
+  "japan_quick_view": {
+    "headline": "日本反発後の米半導体再下落と、短観後も弱い金融を確認",
+    "summary": "日本14日は前営業日の全面安から反発し、17業種中15業種が上昇した。短観の業況DIは改善した一方、金融は劣後。日本引け後の米国はSOXを中心に全面安へ反転したため、15日は半導体・電機の戻り失敗と、短観後も弱い金融の相対反応を優先確認する。",
+    "top_materials": [
+      "日本14日は日経平均58,683.56円（+1.94%）、TOPIX3,815.36（+0.96%）。17業種ETFは15上昇・2下落で、不動産+2.75%、医薬品+2.55%、建設・資材+2.11%が上位。銀行-0.09%、金融（銀行除く）-2.09%は劣後し、前営業日の全面安から反発しても金融には戻りが広がらなかった。",
+      "日銀12月短観は大企業製造業DIが27（9月24）、非製造業DIが36（同35）。2027年3月予測は23、31へ低下。企業の2026年度想定ドル円は155.36円で、14日17時の日銀公表161.64〜66円より円高想定だった。",
+      "米14日はS&P500-1.15%、NASDAQ総合-1.18%、NASDAQ100-1.37%、SOX-3.07%、ダウ-1.01%、Russell2000-0.97%、VIX+5.85%。朝方高から反落し、金曜の半導体主導反発を維持できなかった。",
+      "米11業種ETFは一般消費財+0.14%、公益+0.81%の2業種のみ上昇。コミュニケーション-1.92%、情報技術-1.85%、素材-1.52%、金融-1.20%で、テックだけでなく景気敏感・金融にも弱さが広がった。",
+      "15日22:30 JSTに米PPI、17日22:15 JSTにECB政策決定、17〜18日に日銀会合。短観は結果確認済みだが、PPI・ECB・日銀決定は未発表であり、予想や政策結果を先取りしない。"
+    ],
+    "individual_news_review": {
+      "status": "partial",
+      "story_count": 0,
+      "scope": "確認済み企業固有材料は0件。未調査や取得不能を「材料なし」とは扱わない"
+    },
+    "total_story_count": 0,
+    "top_stories": []
+  },
+  "top_stories": [],
+  "important_stories": [],
+  "other_stories": [],
+  "data_quality": {
+    "overall": "QUALIFIED",
+    "missing": [
+      "米2年・10年債利回りは12月11日で株式12月14日より1営業日古い。同時因果から除外し、4.74%と4.88%の同一日差+14bpのみ使用。",
+      "DXY・USD/JPY・EUR/USD・商品は自動日足12月11日、暗号資産は12月13日。USD/JPYは日銀14日17時161.64〜66円を補足するが値種別を混同しない。",
+      "Gold・Silver・Copper・WTI・Brentは限月不明で、在庫・限月依存の断定から除外。",
+      "日本データ再取得はレート制限で13/17業種・23/34銘柄となったため棄却し、mainに保存済みの完全な12月14日17/17業種・34/34銘柄を維持。",
+      "国内全適時開示、評価変更、通商・制裁の全件確認は未完了。未調査を「材料なし」「変更なし」としない。",
+      "Project正本4文書はGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainを適用。"
+    ],
+    "differences": [
+      "前回は日本全面安後の米半導体反発を確認。本日は日本が広く反発した後、米半導体・主要指数が再び全面安へ反転。"
+    ],
+    "excluded": [
+      "12月14日株式と12月11日米金利・FX・商品の同時因果",
+      "限月不明の商品・在庫断定",
+      "未確認の全開示・評価変更・通商・制裁"
+    ],
+    "cautions": [
+      "17業種ETFは全銘柄Breadthではない。",
+      "TOPIX欄のmarket.json自動値は1306 ETF参考値で、本文は公開TOPIX終値を使用。",
+      "短観改善と株高の同時発生を単一因果としない。"
+    ]
+  },
+  "analyst_rating_changes": {
+    "headline": "公開可能な評価変更は掲載せず",
+    "coverage_status": "十分調査したが取得不能",
+    "items": [],
+    "source_review": [
+      {
+        "name": "株探 公開ニュース",
+        "url": "https://kabutan.jp/news/",
+        "result": "公開範囲を確認したが証券会社原文・全件の網羅性を担保できず不掲載。",
+        "coverage": "無料公開範囲のみ。証券会社原文・全件は未確認。",
+        "freshness": "当日確認状況をJSONに記録",
+        "automation": "契約API未導入",
+        "rights": "確認できた事実だけを掲載"
+      }
+    ],
+    "summary": "証券会社原文と全件網羅性を確認できず、未確認を変更なしとせず除外。"
+  },
+  "sector_implications": [
+    {
+      "sector": "電機・精密",
+      "view": "米SOX-3.07%の反映が逆風。14日+1.86%の反発持続が焦点。",
+      "change_condition": "TOPIXを上回れば逆風評価を弱める。"
+    },
+    {
+      "sector": "不動産・建設",
+      "view": "短観改善日の相対上位。日銀会合前の国内金利上昇は反証。",
+      "change_condition": "国内金利上昇とTOPIX劣後が同時なら慎重化。"
+    },
+    {
+      "sector": "銀行・金融",
+      "view": "短観DI改善でも相対劣後。国内金利・政策結果待ち。",
+      "change_condition": "銀行がTOPIXを上回れば見方を修正。"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "ベース",
+      "conditions": "米全面安を受け日本は半導体が劣後するが、短観改善と前日の広い反発が内需・不動産を支える。",
+      "impact_on_japan": "電機・精密は下押し、医薬・不動産・建設は相対耐性候補。金融は国内金利待ち。",
+      "strong_sectors": [
+        "医薬品",
+        "不動産",
+        "建設・資材"
+      ],
+      "weak_sectors": [
+        "電機・精密",
+        "金融（銀行除く）"
+      ],
+      "invalidation": "電機・精密がTOPIXを上回り、値上がり業種が過半を維持。"
+    },
+    {
+      "name": "上振れ",
+      "conditions": "米PPI後に金利が安定しSOXが反発、日本の17業種Breadthも維持。",
+      "impact_on_japan": "半導体・電機、自動車、機械へ買いが再拡大。",
+      "strong_sectors": [
+        "電機・精密",
+        "自動車・輸送機",
+        "機械"
+      ],
+      "weak_sectors": [],
+      "invalidation": "米金利上昇、SOX続落、日本Breadth悪化。"
+    },
+    {
+      "name": "下振れ",
+      "conditions": "米PPIで金利上昇、SOX・VIX悪化が続き、日銀会合前に円高・国内金利上昇が重なる。",
+      "impact_on_japan": "高PER・輸出・金融を含む広い下落。",
+      "strong_sectors": [
+        "医薬品",
+        "食品"
+      ],
+      "weak_sectors": [
+        "電機・精密",
+        "自動車・輸送機",
+        "銀行"
+      ],
+      "invalidation": "金利・円が安定し、17業種の過半が上昇。"
+    }
+  ],
+  "monitoring_points": [
+    {
+      "point": "米半導体下落の日本伝達",
+      "watch": "SOX、電機・精密、機械、日経対TOPIX",
+      "change_condition": "電機・精密がTOPIXを下回り日経も劣後なら伝達確認。逆なら弱く見る。"
+    },
+    {
+      "point": "短観後の金融分岐",
+      "watch": "銀行、金融（銀行除く）、不動産、国内金利",
+      "change_condition": "銀行がTOPIXを上回り不動産が劣後へ転じれば金利上昇織り込みを再評価。"
+    },
+    {
+      "point": "日本の市場幅",
+      "watch": "17業種の上昇数",
+      "change_condition": "値上がり業種が過半なら反発持続、半数未満なら広がり失速。"
+    },
+    {
+      "point": "米PPIと日銀会合前の円・金利",
+      "watch": "米2年・10年、USD/JPY、VIX",
+      "change_condition": "PPI後に金利上昇・円高・VIX上昇が同時なら下振れ評価を強める。"
+    }
+  ],
+  "source_notes": [
+    "Nikkei Indexes: https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261211&idx=nk225",
+    "AP: https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+    "Reuters: https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+    "Bank of Japan: https://www.boj.or.jp/about/calendar/index.htm"
+  ],
+  "publication_policy": {
+    "status": "QUALIFIED",
+    "updated_at": "2026-12-15T06:55:00+09:00",
+    "note": "異時点金利・FX・商品、限月不明商品、レート制限再取得、非網羅材料に依存する主張を除外し、確認済み単位を注記付きで公開。品質基準は緩和しない。"
+  }
+}

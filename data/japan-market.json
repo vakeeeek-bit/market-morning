@@ -1,11 +1,11 @@
 {
   "updated_at": "2026-12-14 19:52:50 JST",
   "market_date": "2026-12-14",
-  "data_phase": "大引け後",
+  "data_phase": "寄り前",
   "data_state": {
     "kind": "normal",
-    "label": "通常取引日",
-    "message": "取引日データを正常取得"
+    "label": "寄り前",
+    "message": "2026-12-15朝は東証寄り前。2026-12-14の前営業日実績を表示"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1035,7 +1035,10 @@
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
     "status": "対象なし",
-    "checks": [],
+    "checks": [
+      "前回レポートに定量的な発生条件がなかったため、判定対象なしとして記録",
+      "12月14日のTOPIX-17業種ETF実績は確認済みだが、個別材料との因果は未確定"
+    ],
     "previous_condition": "前回レポートに明示された条件なし",
     "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
     "market_reaction": "不動産 +2.75% / 医薬品 +2.55% / 建設・資材 +2.11%",
@@ -1052,7 +1055,7 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-14",
-      "report_target_market_date": "2026-12-11",
+      "report_target_market_date": "2026-12-14",
       "sector_market_date": "2026-12-14",
       "stock_market_date": "2026-12-14",
       "benchmark_market_date": "2026-12-14",

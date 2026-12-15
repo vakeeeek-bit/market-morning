@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T06:55:00+09:00",
-  "report_date": "2026-12-15",
+  "updated_at": "2026-12-16T06:45:00+09:00",
+  "report_date": "2026-12-16",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-14",
+  "period_end": "2026-12-15",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-15",
+    "latest_report_date": "2026-12-16",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -336,6 +336,16 @@
             "dec14-nikkei",
             "dec14-us-close"
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "PPI鈍化でも米全面安",
+          "fact": "PPI前月比-0.1%、米主要6指数・11業種ETFは下落。",
+          "market_impact": "金利低下報道でもVIX上昇、業種全面安。",
+          "source_ids": [
+            "dec15-ppi-result",
+            "dec15-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -343,16 +353,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-14",
-        "text": "日本は広く反発した後、米国はSOX主導で再下落。"
+        "date": "2026-12-15",
+        "text": "PPIヘッドライン低下と株式全面安が併存。"
       },
       "market_reaction": {
-        "date": "2026-12-14",
-        "text": "VIX上昇、米業種9下落。"
+        "date": "2026-12-15",
+        "text": "主要6指数下落、VIX上昇、全11業種ETF下落。"
       },
-      "current_view": "リスク選好回復は持続確認が必要。",
-      "japan_impact": "日本電機・精密と17業種Breadthを確認。",
-      "counter_evidence": "米公益上昇と日本の短観改善。",
+      "current_view": "リスク選好回復は確認できず、サービス・コア基調も注視。",
+      "japan_impact": "日本の半導体だけでなく金融・素材・機械の市場幅を確認。",
+      "counter_evidence": "米金利低下とOracle上昇。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -416,7 +426,10 @@
         "dec11-us-market",
         "dec11-reuters",
         "dec14-nikkei",
-        "dec14-us-close"
+        "dec14-us-close",
+        "dec15-ppi-result",
+        "dec15-us-close",
+        "dec14-oracle-q2"
       ]
     },
     {
@@ -814,6 +827,16 @@
             "dec14-nikkei",
             "dec14-us-close"
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Oracle高でもSOX・NASDAQは下落",
+          "fact": "Oracle売上+38%、クラウド+80%、RPO6380億ドル。",
+          "market_impact": "Oracleは上昇したがSOX-0.52%、NASDAQ100-0.86%。",
+          "source_ids": [
+            "dec14-oracle-q2",
+            "dec15-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -821,16 +844,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-14",
-        "text": "日本半導体反発後に米SOXが再下落。"
+        "date": "2026-12-15",
+        "text": "AI・クラウド需要の個別強さと市場全体の弱さが併存。"
       },
       "market_reaction": {
-        "date": "2026-12-14",
-        "text": "米大型テック・SOX・VIXが悪化。"
+        "date": "2026-12-15",
+        "text": "Oracle上昇、SOX・NASDAQ100下落。"
       },
-      "current_view": "AI・半導体は反発より持続性確認を優先。",
-      "japan_impact": "電機・精密と機械のTOPIX比が変更条件。",
-      "counter_evidence": "日本14日の広い反発とSOXの直前反発。",
+      "current_view": "AIテーマは全面買いではなく企業固有の実績選別。",
+      "japan_impact": "日本電機・機械の銘柄間格差とTOPIX比を確認。",
+      "counter_evidence": "SOXの相対耐性とOracle高。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -900,7 +923,9 @@
         "dec11-us-market",
         "dec11-nikkei",
         "dec14-nikkei",
-        "dec14-us-close"
+        "dec14-us-close",
+        "dec14-oracle-q2",
+        "dec15-us-close"
       ]
     },
     {
@@ -1268,6 +1293,15 @@
             "dec14-boj-fx",
             "dec14-nikkei"
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "title": "日本反落、政策イベント待ち",
+          "fact": "日経-0.83%、TOPIX-0.77%、17〜18日日銀会合。",
+          "market_impact": "前日の短観改善日の反発を維持できず。",
+          "source_ids": [
+            "dec15-nikkei"
+          ]
         }
       ],
       "initial_view": {
@@ -1275,16 +1309,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-14",
-        "text": "短観DIは改善、先行きは低下。"
+        "date": "2026-12-15",
+        "text": "日本は日経・TOPIXとも反落。"
       },
       "market_reaction": {
-        "date": "2026-12-14",
-        "text": "日本は上昇したが銀行・保険は劣後。"
+        "date": "2026-12-15",
+        "text": "日経225は76上昇・146下落、テクノロジー寄与悪化。"
       },
-      "current_view": "短観を一方向の金融引き締め材料としない。",
-      "japan_impact": "銀行・不動産・円・国内金利を同時確認。",
-      "counter_evidence": "先行きDI低下と金融株劣後。",
+      "current_view": "短観改善だけで反発持続とは見ず、日銀前の金利・円反応を待つ。",
+      "japan_impact": "銀行・不動産・輸出・高PERの分岐を確認。",
+      "counter_evidence": "TOPIXの下落率は日経に近く、全面的なテクノロジー単独下落ではない。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -1355,7 +1389,8 @@
         "boj-tankan-dec14",
         "dec14-tankan-result",
         "dec14-boj-fx",
-        "dec14-nikkei"
+        "dec14-nikkei",
+        "dec15-nikkei"
       ]
     }
   ],
@@ -1801,6 +1836,27 @@
       "publisher": "Associated Press",
       "published_at": "2026-12-14",
       "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e"
+    },
+    {
+      "id": "dec15-ppi-result",
+      "title": "Producer Price Indexes November 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "published_at": "2026-12-15",
+      "url": "https://www.bls.gov/news.release/ppi.htm"
+    },
+    {
+      "id": "dec15-us-close",
+      "title": "How major US stock indexes fared Tuesday 12/15/2026",
+      "publisher": "Associated Press",
+      "published_at": "2026-12-15",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc"
+    },
+    {
+      "id": "dec14-oracle-q2",
+      "title": "Oracle announces Strong Q2 Results",
+      "publisher": "Oracle Investor Relations",
+      "published_at": "2026-12-14",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/"
     },
     {
       "id": "ai-apr16",
@@ -2375,6 +2431,13 @@
       "publisher": "Bank of Japan",
       "published_at": "2026-12-14",
       "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261214.pdf"
+    },
+    {
+      "id": "dec15-nikkei",
+      "title": "日経平均日次サマリー 2026年12月15日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-15",
+      "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12152026&idx=nk225"
     }
   ]
 }

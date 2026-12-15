@@ -1,31 +1,31 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-15",
-  "target_market_date": "2026-12-14",
-  "updated_at": "2026-12-15T06:55:00+09:00",
-  "scope_note": "12月14日日米市場、日本17/17業種・34/34銘柄、米11業種、日銀短観・為替、BLS・ECB・日銀公式日程を確認。異時点金利・商品・非網羅材料を除外。",
+  "report_date": "2026-12-16",
+  "target_market_date": "2026-12-15",
+  "updated_at": "2026-12-16T06:45:00+09:00",
+  "scope_note": "12月15日日米指数、米11業種ETF、日経225構成銘柄幅、BLS PPI、Oracle決算、ECB・日銀・BEA公式日程を確認。異時点クロスアセットと未取得日本業種詳細を除外。",
   "research_coverage": {
     "status": "QUALIFIED",
     "directions": [
       {
         "id": "fixed_universe",
-        "status": "PASS",
-        "evidence": "米主要6指数・VIX・11業種、日本公式2指数・17/17業種・34/34銘柄を12月14日で確認。"
+        "status": "QUALIFIED",
+        "evidence": "米主要6指数・VIX・11業種ETF、日本公式2指数・日経225銘柄幅を12月15日で確認。日本17業種・34銘柄は未取得。"
       },
       {
         "id": "cross_news",
         "status": "QUALIFIED",
-        "evidence": "日銀短観・為替、BLS・ECB・日銀公式日程、APを確認。全開示・通商・制裁は非網羅。"
+        "evidence": "BLS、Oracle、Nikkei、JPX、ECB、日銀、BEAを実読。全開示・通商・制裁は非網羅。"
       },
       {
         "id": "reverse_from_anomalies",
         "status": "PASS",
-        "evidence": "日本15業種反発と金融劣後、米SOX再下落・VIX上昇・9業種下落から逆引き。"
+        "evidence": "PPI低下・金利低下・Oracle高でも米全面安、日経テクノロジー寄与悪化から逆引き。"
       },
       {
         "id": "previous_day_change",
         "status": "PASS",
-        "evidence": "米半導体反発の日本伝達確認後、米国が再び全面安へ反転した差分を確認。"
+        "evidence": "日本の広い反発が反落し、米国は半導体中心から全11業種下落へ弱さが拡大した差分を確認。"
       }
     ],
     "items": [
@@ -1871,172 +1871,170 @@
     "status": "QUALIFIED",
     "materials": [
       {
-        "headline": "日本は広く反発、金融は劣後",
+        "headline": "日本は前日の反発を維持できず",
         "fact": {
-          "text": "日本14日は日経平均58,683.56円（+1.94%）、TOPIX3,815.36（+0.96%）。17業種ETFは15上昇・2下落で、不動産+2.75%、医薬品+2.55%、建設・資材+2.11%が上位。銀行-0.09%、金融（銀行除く）-2.09%は劣後し、前営業日の全面安から反発しても金融には戻りが広がらなかった。",
+          "text": "日本15日は日経平均58,198.21円（-0.83%）、TOPIX3,785.84（-0.77%）。日経225構成銘柄は76上昇・146下落・3変わらずで、テクノロジーの指数寄与は-250.87円。前日の広い反発を維持できなかった。",
           "source_urls": [
-            "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261214&idx=nk225"
+            "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12152026&idx=nk225",
+            "https://www.jpx.co.jp/english/markets/indices/realvalues/"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "日経+1.94%、TOPIX+0.96%、17業種15上昇・2下落。",
+          "text": "日経-0.83%、TOPIX-0.77%。",
           "assets_checked": [
             "日経平均",
-            "TOPIX",
-            "17業種ETF"
+            "TOPIX"
           ]
         },
         "market_internals": {
-          "text": "不動産・医薬・建設上位、金融2業種下位。"
+          "text": "日経225は76上昇・146下落、テクノロジー寄与-250.87円。"
         },
         "market_pricing": {
           "status": "priced"
         },
         "interpretation": {
-          "text": "前日の全面安から反発は広がったが金融には届かなかった。",
-          "evidence": "公式指数と17業種終値。",
-          "uncertainty": "個別材料の寄与率は未確認。",
+          "text": "反発は一日で失速し、半導体を含むテクノロジーが重荷。",
+          "evidence": "公式指数と構成銘柄幅。",
+          "uncertainty": "17業種・全上場Breadthは未取得。",
           "confidence": "supported"
         },
         "japan_transmission": {
-          "economic_channel": "米テック反発と短観→日本指数・業種反発",
+          "economic_channel": "米株安・半導体→日本テクノロジー→指数",
           "intermediate_reactions": [
-            "米11日SOX反発",
-            "短観公表",
-            "日本15業種上昇"
+            "米14日SOX下落",
+            "日本15日テクノロジー寄与悪化"
           ],
           "affected_sectors": [
-            "不動産",
-            "医薬品",
-            "建設",
-            "金融"
+            "電機・精密",
+            "情報通信"
           ],
-          "pricing_in_japan": "12月14日終値で確認し、米14日引け後材料は未反映。",
-          "assessment": "反発は確認、金融は例外。"
+          "pricing_in_japan": "日本15日終値は確認。米15日引け後の追加反応は日本16日未反映。",
+          "assessment": "反落確認、業種全体幅は未確認。"
         },
         "counter_evidence": [
-          "金融2業種下落",
-          "米14日SOX反落"
+          "TOPIXの下落率は日経に近い",
+          "76銘柄は上昇"
         ],
         "change_conditions": [
-          "17業種過半上昇の持続",
-          "金融のTOPIX比改善"
+          "17業種Breadth",
+          "電機・精密のTOPIX比"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "短観と株高の同時発生を単一因果としない。"
+        "conflict_resolution": "日経225の銘柄幅を日本全体に外挿しない。"
       },
       {
-        "headline": "短観DI改善、先行き低下",
+        "headline": "PPI鈍化でも米全面安",
         "fact": {
-          "text": "日銀12月短観は大企業製造業DIが27（9月24）、非製造業DIが36（同35）。2027年3月予測は23、31へ低下。企業の2026年度想定ドル円は155.36円で、14日17時の日銀公表161.64〜66円より円高想定だった。",
+          "text": "米11月PPIは前月比-0.1%、前年比+5.7%。財-1.4%に対しサービス+0.5%、食品・エネルギー・商業サービス除く最終需要は前月比+0.4%、前年比+4.9%。米国債利回りは低下したと報じられたが、株式の続落を止めなかった。",
           "source_urls": [
-            "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
-            "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261214.pdf"
+            "https://www.bls.gov/news.release/ppi.htm"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "日経・TOPIX上昇、銀行-0.09%、金融除銀行-2.09%。",
+          "text": "米主要6指数下落、VIX上昇。APは米国債利回り低下を確認。",
           "assets_checked": [
-            "日経平均",
-            "TOPIX",
-            "銀行ETF"
+            "S&P500",
+            "Dow",
+            "NASDAQ",
+            "Russell2000",
+            "VIX"
           ]
         },
         "market_internals": {
-          "text": "金融は指数に劣後、不動産は+2.75%。"
+          "text": "11業種ETFは全て下落。"
         },
         "market_pricing": {
           "status": "partially_priced"
         },
         "interpretation": {
-          "text": "足元DI改善でも先行き低下と実勢円安が併存。",
-          "evidence": "日銀一次資料と同日業種終値。",
-          "uncertainty": "国内金利同時値・市場予想差は未確認。",
+          "text": "財安によるヘッドライン低下だけでは株式の弱さを反転できず、サービス・コア基調も粘着。",
+          "evidence": "BLS、指数終値、業種ETF。",
+          "uncertainty": "市場予想差・寄与率・同時点公式金利値は未確認。",
           "confidence": "supported"
         },
         "japan_transmission": {
-          "economic_channel": "企業景況・想定為替→利益期待・政策観測→銀行・不動産・輸出",
+          "economic_channel": "PPI→米金利・ドル→日本高PER・銀行・不動産",
           "intermediate_reactions": [
-            "DI改善",
-            "想定為替と実勢差",
-            "業種分岐"
+            "PPI公表",
+            "米金利低下報道",
+            "株式続落"
           ],
           "affected_sectors": [
+            "電機・精密",
             "銀行",
             "不動産",
-            "自動車",
-            "機械"
+            "輸出"
           ],
-          "pricing_in_japan": "12月14日終値で確認し、米14日引け後材料は未反映。",
-          "assessment": "短観は一方向材料ではない。"
+          "pricing_in_japan": "日本15日終値は確認。米15日引け後の追加反応は日本16日未反映。",
+          "assessment": "インフレ緩和の一方向材料ではない。"
         },
         "counter_evidence": [
-          "先行きDI低下",
-          "金融株劣後"
+          "金利低下",
+          "SOXの相対耐性"
         ],
         "change_conditions": [
-          "銀行のTOPIX比",
-          "国内金利と円の同時反応"
+          "16日の米金利・USD/JPY",
+          "銀行・不動産分岐"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "足元改善と先行き悪化を併記。"
+        "conflict_resolution": "財安とサービス高、金利低下と株安を併記。"
       },
       {
-        "headline": "米国は半導体主導で全面安",
+        "headline": "Oracle好決算は個別反証",
         "fact": {
-          "text": "米14日はS&P500-1.15%、NASDAQ総合-1.18%、NASDAQ100-1.37%、SOX-3.07%、ダウ-1.01%、Russell2000-0.97%、VIX+5.85%。朝方高から反落し、金曜の半導体主導反発を維持できなかった。",
+          "text": "OracleはQ2 FY27売上高221億ドル（前年比+38%）、クラウド売上143億ドル（+80%）、RPO6380億ドルを公表し株価は上昇したが、米指数と11業種の弱さを反転させなかった。17日ECB、17〜18日日銀、23日米GDP確報を次の観測点とする。",
           "source_urls": [
-            "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e"
+            "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "主要6指数下落、SOX-3.07%、VIX+5.85%。",
+          "text": "Oracle株は上昇したが米主要指数・11業種は下落。",
           "assets_checked": [
-            "S&P500",
-            "SOX",
-            "VIX"
+            "Oracle",
+            "NASDAQ100",
+            "SOX"
           ]
         },
         "market_internals": {
-          "text": "米業種ETFは2上昇・9下落、XLK・XLC・XLFが下落。"
+          "text": "SOXはS&P500より相対優位だが絶対値は下落。"
         },
         "market_pricing": {
-          "status": "unpriced"
+          "status": "partially_priced"
         },
         "interpretation": {
-          "text": "金曜の半導体反発は一日で反転し、広いリスク選好回復は確認できない。",
-          "evidence": "米終値・VIX・11業種ETF。",
-          "uncertainty": "金利は12月11日で同時値なし。",
+          "text": "AI・クラウド需要の強さは企業固有に確認できるが、リスク選好全体へは広がらない。",
+          "evidence": "会社一次資料と市場終値。",
+          "uncertainty": "日本企業の受注波及は未確認。",
           "confidence": "supported"
         },
         "japan_transmission": {
-          "economic_channel": "米半導体・リスク選好→日本電機・機械→日経対TOPIX",
+          "economic_channel": "Oracleクラウド需要→データセンター投資→日本半導体・電力設備",
           "intermediate_reactions": [
-            "SOX下落",
-            "VIX上昇",
-            "日本15日寄り"
+            "Oracle決算",
+            "Oracle株上昇",
+            "SOXは下落"
           ],
           "affected_sectors": [
             "電機・精密",
             "機械",
             "情報通信"
           ],
-          "pricing_in_japan": "12月14日終値で確認し、米14日引け後材料は未反映。",
-          "assessment": "日本14日終値には未反映。"
+          "pricing_in_japan": "日本15日終値は確認。米15日引け後の追加反応は日本16日未反映。",
+          "assessment": "個別選別の追い風、市場全体の反転材料ではない。"
         },
         "counter_evidence": [
-          "米公益上昇",
-          "Russellの相対下落幅はS&Pより小さい"
+          "全11業種ETF下落",
+          "VIX上昇"
         ],
         "change_conditions": [
           "電機・精密のTOPIX比",
-          "VIX反落"
+          "SOX反発"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "高金利懸念は有力だが単一原因としない。"
+        "conflict_resolution": "企業発表の将来見通しと実績、市場全体を分離。"
       }
     ],
     "template_degradation_audit": {
@@ -2047,31 +2045,33 @@
       "conflicting_materials_compared": true,
       "transmission_explained": true,
       "observable_change_conditions": true,
-      "comparison_note": "前回の米半導体部分反発が日本へ伝達した後、米国はSOX主導の全面安へ再反転。短観改善と金融劣後を同時に保持。"
+      "comparison_note": "日本の広い反発は反落し、米国はPPI鈍化・金利低下・Oracle高という反証があっても全11業種下落へ弱さが拡大。"
     }
   },
   "counter_evidence_audit": {
     "status": "PASS",
     "conclusions": [
       {
-        "conclusion": "米下落は日本半導体に逆風",
+        "conclusion": "米全面安は日本に逆風",
         "checks": [
-          "日本14日は電機+1.86%",
-          "米公益は上昇",
-          "SOX-3.07%"
+          "Oracle上昇",
+          "SOXは相対耐性",
+          "全11業種ETF下落",
+          "VIX上昇"
         ],
-        "weighing": "米引けは日本引け後で未反映。15日の相対反応で確認。",
-        "uncertainty": "寄り前のため日本反応未確認。"
+        "weighing": "個別反証はあるが市場幅は弱い。日本16日の業種反応で確認。",
+        "uncertainty": "日本17業種詳細未取得。"
       },
       {
-        "conclusion": "短観改善は日本株全体に追い風",
+        "conclusion": "PPI低下は株式に追い風",
         "checks": [
-          "日経・TOPIX上昇",
-          "金融2業種下落",
-          "先行きDI低下"
+          "財-1.4%",
+          "サービス+0.5%",
+          "コア+0.4%",
+          "株式続落"
         ],
-        "weighing": "広い反発は確認したが、金融・先行きは反証。",
-        "uncertainty": "材料別寄与は分離不能。"
+        "weighing": "ヘッドライン低下だけで全面的緩和とは扱わない。",
+        "uncertainty": "市場予想差と材料別寄与は未確認。"
       }
     ]
   },
@@ -2086,60 +2086,63 @@
     ],
     "relationships": [
       {
-        "combination": "日本株上昇・短観改善・金融劣後",
-        "explanation": "景況改善と金融株上昇は一致せず、政策・金利要因を単純化できない。",
+        "combination": "PPI前月比低下・米金利低下報道・米株下落",
+        "explanation": "ヘッドライン鈍化は財安、サービスとコア基調は上昇。株式は全面安。",
         "unresolved": true,
-        "uncertainty": "国内金利同時値未取得。"
+        "uncertainty": "同時点の公式米2年・10年値と市場予想差は未確認。"
       },
       {
-        "combination": "米株下落・SOX劣後・VIX上昇",
-        "explanation": "リスク選好後退の方向は整合。",
+        "combination": "Oracle高・SOX下落・11業種全面安",
+        "explanation": "企業固有の強さと市場全体の弱さが併存。",
         "unresolved": false
       },
       {
-        "combination": "株式12月14日対金利・商品12月11日",
+        "combination": "株式12月15日対金利・FX・商品12月14日",
         "explanation": "基準日が違うため同時因果から除外。",
         "unresolved": true,
-        "uncertainty": "12月14日公式金利終値・商品限月未確認。"
+        "uncertainty": "12月15日同一基準値未取得。"
       }
     ]
   },
   "previous_day_change": {
     "status": "PASS",
-    "prior_view": "日本全面安後、米半導体反発の日本伝達と短観後の金融条件を確認。",
+    "prior_view": "日本の広い反発後、米SOX主導下落の伝達を確認。",
     "new_events": [
-      "日本14日は17業種中15上昇",
-      "短観DI改善・先行き低下",
-      "米14日はSOX主導で全面安"
+      "日本15日は日経・TOPIX反落",
+      "米11月PPIは前月比-0.1%",
+      "米15日は主要6指数・11業種ETF下落",
+      "Oracleは強いQ2決算で個別上昇"
     ],
     "changed": [
-      "米半導体追い風を、翌日の米再下落を受け逆風候補へ変更",
-      "日本のBreadthは全面安から広範反発へ改善"
+      "日本Breadth改善は持続せず",
+      "米弱さは半導体中心から全11業種へ拡大",
+      "Oracleを個別反証として追加"
     ],
     "unchanged": [
-      "異時点金利・商品因果は除外",
-      "金融の相対弱さを監視",
-      "PPI・ECB・日銀結果を先取りしない"
+      "異時点クロスアセット因果は除外",
+      "ECB・日銀結果を先取りしない",
+      "金融・半導体の相対反応を監視"
     ],
-    "japan_revision": "電機・精密の反発持続より、米SOX下落の15日伝達を優先確認。銀行は短観改善だけで強気にしない。"
+    "japan_revision": "半導体一本の逆風評価から、金融・素材・機械を含む広い市場幅とOracleの個別反証を同時確認する。"
   },
   "source_quality": {
     "status": "PASS",
     "checks": [
-      "日銀短観本文・為替公表を実読",
-      "Nikkei Indexes終値を確認",
-      "AP米終値を実読",
-      "BLS・ECB・日銀公式日程を確認"
+      "Nikkei Indexes・JPXを実読",
+      "BLS PPI本文を実読",
+      "Oracle IR決算本文を実読",
+      "ECB・日銀・BEA公式日程を確認",
+      "APで米主要指数と金利反応を照合"
     ]
   },
   "data_integrity": {
     "status": "QUALIFIED",
     "checks": [
-      "日米株は12月14日",
-      "米2年・10年は同じ12月11日のみで+14bp",
+      "日米株は12月15日",
+      "米2年・10年は12月14日同日のみで+14bp",
       "FX・商品・暗号資産は基準日を分離",
       "商品限月不明値を結論除外",
-      "日本レート制限再取得を棄却し完全スナップショット維持"
+      "日本17業種・34銘柄の未取得を除外"
     ]
   },
   "quality_gates": {
@@ -2155,43 +2158,43 @@
   },
   "publication_decision": {
     "status": "QUALIFIED",
-    "decided_at": "2026-12-15T06:55:00+09:00",
-    "summary": "問題項目と依存主張を除外し、確認済みAIレポート・市場・日本株・ニュースを注釈付き公開。",
+    "decided_at": "2026-12-16T06:45:00+09:00",
+    "summary": "問題項目と依存主張を除外し、確認済みAIレポート・市場・日本株・ニュースを注記付き公開。",
     "components": {
       "ai_report": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-15T06:55:00+09:00",
-        "reason": "異時点クロスアセット・限月不明・非網羅材料を除外。"
+        "updated_at": "2026-12-16T06:45:00+09:00",
+        "reason": "異時点クロスアセット・日本業種詳細・非網羅材料を除外。"
       },
       "japan_stocks": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-15T06:55:00+09:00",
-        "reason": "17業種34銘柄実績は確認、企業固有ニュースと評価変更は非網羅として除外。"
+        "updated_at": "2026-12-16T06:45:00+09:00",
+        "reason": "公式指数・日経225幅は確認、日本17業種34銘柄は未取得として除外。"
       },
       "market": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-15T06:55:00+09:00",
+        "updated_at": "2026-12-16T06:45:00+09:00",
         "reason": "米株更新、異時点系列は基準日付き維持。"
       },
       "news": {
-        "status": "QUALIFIED",
-        "updated_at": "2026-12-15T06:55:00+09:00",
-        "reason": "実読確認6件のみ掲載。"
+        "status": "PASS",
+        "updated_at": "2026-12-16T06:45:00+09:00",
+        "reason": "一次資料実読5件のみ掲載。"
       }
     },
     "unresolved_items": [
       {
         "id": "stale-cross-asset",
-        "missing": "12月14日の米2年・10年、DXY・FX・商品・暗号資産の同時終値と商品限月",
+        "missing": "12月15日の米2年・10年、DXY・FX・商品・暗号資産の同時終値と商品限月",
         "impact": "クロスアセット因果と商品在庫・限月依存の断定不可",
-        "last_checked_at": "2026-12-15T06:55:00+09:00",
+        "last_checked_at": "2026-12-16T06:45:00+09:00",
         "next_action": "次回取得で同一市場日・限月を再確認",
         "status": "QUALIFIED",
         "attempts": [
           {
             "method": "yfinance/FRED再取得と公式資料照合",
-            "result": "株式は更新、金利・FX・商品は同日安定値を得られず維持",
-            "checked_at": "2026-12-15T06:55:00+09:00"
+            "result": "株式は12月15日、金利・FX・商品・暗号資産は12月14日",
+            "checked_at": "2026-12-16T06:45:00+09:00"
           }
         ],
         "affected_components": [
@@ -2205,17 +2208,41 @@
         "excluded_from_publication": true
       },
       {
+        "id": "japan-detail-20261215",
+        "missing": "日本17業種・34銘柄の12月15日完全データ",
+        "impact": "日本の業種Breadth・個別ランキングを公開不能",
+        "last_checked_at": "2026-12-16T06:45:00+09:00",
+        "next_action": "引け後または次回に17/17・34/34を再取得",
+        "status": "QUALIFIED",
+        "attempts": [
+          {
+            "method": "yfinance一括再取得",
+            "result": "sector 6/17、stock 13/34で品質ゲート未達。旧値維持、15日分析から除外。",
+            "checked_at": "2026-12-16T06:45:00+09:00"
+          }
+        ],
+        "affected_components": [
+          "japan_stocks",
+          "market"
+        ],
+        "excluded_claims": [
+          "12月15日の17業種Breadth",
+          "12月15日の34銘柄ランキング"
+        ],
+        "excluded_from_publication": true
+      },
+      {
         "id": "non-exhaustive-disclosures",
         "missing": "国内全適時開示・評価変更・通商・制裁の全件確認",
         "impact": "変更なし・材料なしの断定不可",
-        "last_checked_at": "2026-12-15T06:55:00+09:00",
+        "last_checked_at": "2026-12-16T06:45:00+09:00",
         "next_action": "次回も一次資料と公開範囲を再調査",
         "status": "QUALIFIED",
         "attempts": [
           {
             "method": "公式・公開情報横断確認",
             "result": "網羅性を保証できず非掲載",
-            "checked_at": "2026-12-15T06:55:00+09:00"
+            "checked_at": "2026-12-16T06:45:00+09:00"
           }
         ],
         "affected_components": [
@@ -2233,14 +2260,14 @@
         "id": "canonical-docs-unavailable",
         "missing": "Project正本4文書",
         "impact": "会話内Instructionsと現行mainを代替適用",
-        "last_checked_at": "2026-12-15T06:55:00+09:00",
+        "last_checked_at": "2026-12-16T06:45:00+09:00",
         "next_action": "次回Driveを再検索",
         "status": "QUALIFIED",
         "attempts": [
           {
             "method": "Google Drive完全名検索4件",
             "result": "該当ファイル0件",
-            "checked_at": "2026-12-15T06:55:00+09:00"
+            "checked_at": "2026-12-16T06:45:00+09:00"
           }
         ],
         "affected_components": [

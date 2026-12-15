@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16 01:53:19 JST",
+  "updated_at": "2026-12-16T06:45:00+09:00",
   "market_date": "2026-12-14",
-  "data_phase": "データ異常・検証保留",
+  "data_phase": "データ異常・詳細取得不能（公式指数のみ確認）",
   "data_state": {
     "kind": "data_error",
-    "label": "データ異常",
-    "message": "日付が一致しないため判定しません。朝レポート=2026-12-15、セクター=2026-12-14、銘柄=2026-12-14"
+    "label": "12月15日詳細未確認",
+    "message": "公式の日経平均・TOPIXは確認済み。17業種・34銘柄は再取得が6/17・13/34で品質ゲート未達のため、12月14日値を15日実績に使用しません。"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1035,7 +1035,9 @@
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
     "status": "判定保留",
-    "checks": [],
+    "checks": [
+      "12月15日詳細データは品質ゲート未達のため判定保留。公式指数だけを確認。"
+    ],
     "previous_condition": "前回レポートに明示された条件なし",
     "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
     "market_reaction": "日付不一致のため比較しません",
@@ -1052,13 +1054,18 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-15",
-      "report_target_market_date": "2026-12-14",
+      "report_target_market_date": "2026-12-15",
       "sector_market_date": "2026-12-14",
       "stock_market_date": "2026-12-14",
       "benchmark_market_date": "2026-12-14",
       "aligned": false,
       "benchmark_aligned": true
-    }
+    },
+    "publication_status": "QUALIFIED",
+    "limitations": [
+      "market_dateは12月14日の旧スナップショット。12月15日分析から除外。",
+      "公式日経平均・TOPIXと日経225構成銘柄幅はreport.jsonで確認済み。"
+    ]
   },
   "market_regime": {
     "headline": "主要指数がそろって上昇",

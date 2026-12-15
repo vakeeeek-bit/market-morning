@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 06:55:00",
+  "updated_at": "2026-12-16 00:29:25",
   "timezone": "Asia/Tokyo",
   "source": "Yahoo Finance via yfinance for market closes; FRED DGS2/DGS10 for US Treasury yields",
   "notes": {
@@ -49,9 +49,9 @@
     "sox": {
       "name": "PHLX半導体株指数（SOX）",
       "ticker": "^SOX",
-      "price": 8886.083,
+      "price": 8886.0801,
       "previous": 9167.8398,
-      "change": -281.7568,
+      "change": -281.7598,
       "change_pct": -3.07,
       "status": "取得成功",
       "market_date": "2026-12-14",
@@ -71,9 +71,9 @@
     "russell2000": {
       "name": "Russell2000",
       "ticker": "^RUT",
-      "price": 2620.5781,
+      "price": 2620.5801,
       "previous": 2646.1599,
-      "change": -25.5818,
+      "change": -25.5798,
       "change_pct": -0.97,
       "status": "取得成功",
       "market_date": "2026-12-14",
@@ -104,38 +104,35 @@
     "dxy": {
       "name": "DXY",
       "ticker": "DX-Y.NYB",
-      "price": 105.51,
-      "previous": 105.67,
-      "change": -0.16,
-      "change_pct": -0.15,
+      "price": 105.92,
+      "previous": 105.51,
+      "change": 0.41,
+      "change_pct": 0.39,
       "status": "取得成功",
-      "market_date": "2026-12-11",
-      "previous_market_date": "2026-12-10",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-11"
     },
     "usdjpy": {
       "name": "USD/JPY",
       "ticker": "JPY=X",
-      "price": 161.56,
-      "previous": 161.094,
-      "change": 0.466,
-      "change_pct": 0.29,
+      "price": 161.41,
+      "previous": 161.56,
+      "change": -0.15,
+      "change_pct": -0.09,
       "status": "取得成功",
-      "market_date": "2026-12-11",
-      "previous_market_date": "2026-12-10",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-11"
     },
     "eurusd": {
       "name": "EUR/USD",
       "ticker": "EURUSD=X",
-      "price": 1.0762,
-      "previous": 1.0892,
-      "change": -0.013,
-      "change_pct": -1.19,
+      "price": 1.0785,
+      "previous": 1.0762,
+      "change": 0.0023,
+      "change_pct": 0.21,
       "status": "取得成功",
-      "market_date": "2026-12-11",
-      "previous_market_date": "2026-12-10",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-11"
     },
     "us10y": {
       "name": "米10年債利回り",
@@ -284,91 +281,79 @@
     "gold": {
       "name": "Gold",
       "ticker": "GC=F",
-      "price": 3743.7,
-      "previous": 3745.8,
-      "change": -2.1001,
-      "change_pct": -0.06,
+      "price": 3689.6001,
+      "previous": 3743.7,
+      "change": -54.0999,
+      "change_pct": -1.45,
       "status": "取得成功",
-      "market_date": "2026-12-11",
-      "previous_market_date": "2026-12-10",
-      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-11"
     },
     "silver": {
       "name": "Silver",
       "ticker": "SI=F",
-      "price": 43.682,
-      "previous": 43.903,
-      "change": -0.221,
-      "change_pct": -0.5,
+      "price": 41.73,
+      "previous": 43.292,
+      "change": -1.562,
+      "change_pct": -3.61,
       "status": "取得成功",
-      "market_date": "2026-12-11",
-      "previous_market_date": "2026-12-10",
-      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-11"
     },
     "copper": {
       "name": "Copper",
       "ticker": "HG=F",
-      "price": 5.464,
-      "previous": 5.475,
-      "change": -0.011,
-      "change_pct": -0.2,
+      "price": 5.235,
+      "previous": 5.389,
+      "change": -0.154,
+      "change_pct": -2.86,
       "status": "取得成功",
-      "market_date": "2026-12-11",
-      "previous_market_date": "2026-12-10",
-      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-11"
     },
     "wti": {
       "name": "WTI",
       "ticker": "CL=F",
-      "price": 77.2,
-      "previous": 81.91,
-      "change": -4.71,
-      "change_pct": -5.75,
+      "price": 77.52,
+      "previous": 77.2,
+      "change": 0.32,
+      "change_pct": 0.41,
       "status": "取得成功",
-      "market_date": "2026-12-11",
-      "previous_market_date": "2026-12-10",
-      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-11"
     },
     "brent": {
       "name": "Brent",
       "ticker": "BZ=F",
-      "price": 83.04,
-      "previous": 90.18,
-      "change": -7.14,
-      "change_pct": -7.92,
+      "price": 84.78,
+      "previous": 84.77,
+      "change": 0.01,
+      "change_pct": 0.01,
       "status": "取得成功",
-      "market_date": "2026-12-11",
-      "previous_market_date": "2026-12-10",
-      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-11"
     },
     "btc": {
       "name": "BTC",
       "ticker": "BTC-USD",
-      "price": 47585.7734,
-      "previous": 47602.0625,
-      "change": -16.2891,
-      "change_pct": -0.03,
+      "price": 45696.6406,
+      "previous": 47585.7734,
+      "change": -1889.1328,
+      "change_pct": -3.97,
       "status": "取得成功",
-      "market_date": "2026-12-13",
-      "previous_market_date": "2026-12-12",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-13"
     },
     "eth": {
       "name": "ETH",
       "ticker": "ETH-USD",
-      "price": 1469.5276,
-      "previous": 1457.7064,
-      "change": 11.8212,
-      "change_pct": 0.81,
+      "price": 1383.4368,
+      "previous": 1469.5276,
+      "change": -86.0908,
+      "change_pct": -5.86,
       "status": "取得成功",
-      "market_date": "2026-12-13",
-      "previous_market_date": "2026-12-12",
-      "stale_reason": "最新の同一基準日終値を安定取得できず、基準日付きの前回確認値を維持。12月14日との同時因果から除外"
+      "market_date": "2026-12-14",
+      "previous_market_date": "2026-12-13"
     },
     "us2y": {
       "name": "米2年債利回り",
@@ -404,22 +389,8 @@
     "failed_count": 0,
     "success_rate_pct": 100.0,
     "failed_keys": [],
-    "publication_status": "QUALIFIED",
-    "retrieval_attempts": [
-      {
-        "checked_at": "2026-12-15T06:55:00+09:00",
-        "method": "yfinance一括再取得",
-        "result": "米主要指数・VIX・米業種は12月14日取得。日本の一部銘柄はレート制限。"
-      },
-      {
-        "checked_at": "2026-12-15T06:55:00+09:00",
-        "method": "公式・代替照合",
-        "result": "日経平均はNikkei Indexes、為替は日銀公表、米指数はAPで照合。"
-      }
-    ],
-    "limitations": [
-      "米株・VIX・米業種は12月14日。米金利は12月11日、FX・商品は12月11日、暗号資産は12月13日の確認値。異時点因果を除外。",
-      "日経平均の自動再取得は旧日付を返したため棄却し、公式日経平均アーカイブで確認した12月14日終値を採用。"
-    ]
+    "publication_status": "PASS",
+    "retrieval_attempts": [],
+    "limitations": []
   }
 }

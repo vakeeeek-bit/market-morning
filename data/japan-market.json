@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 11:46:38 JST",
+  "updated_at": "2026-12-16 00:29:48 JST",
   "market_date": "2026-12-14",
-  "data_phase": "前営業日終値（本日取引中）",
+  "data_phase": "データ異常・検証保留",
   "data_state": {
-    "kind": "normal",
-    "label": "通常取引日",
-    "message": "取引日データを正常取得"
+    "kind": "data_error",
+    "label": "データ異常",
+    "message": "日付が一致しないため判定しません。朝レポート=2026-12-15、セクター=2026-12-14、銘柄=2026-12-14"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -17,9 +17,9 @@
       "price": 51990.0,
       "change_pct": 2.75,
       "return_5d_pct": 3.15,
-      "volume": 371,
-      "volume_ratio_20d": 1.33,
-      "trading_value_proxy_yen": 19288290,
+      "volume": 158,
+      "volume_ratio_20d": 0.6,
+      "trading_value_proxy_yen": 8214420,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -30,9 +30,9 @@
       "price": 34930.0,
       "change_pct": 2.55,
       "return_5d_pct": -2.78,
-      "volume": 1058,
-      "volume_ratio_20d": 0.48,
-      "trading_value_proxy_yen": 36955940,
+      "volume": 956,
+      "volume_ratio_20d": 0.46,
+      "trading_value_proxy_yen": 33393080,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -43,9 +43,9 @@
       "price": 43170.0,
       "change_pct": 2.11,
       "return_5d_pct": 0.79,
-      "volume": 251,
-      "volume_ratio_20d": 0.46,
-      "trading_value_proxy_yen": 10835670,
+      "volume": 269,
+      "volume_ratio_20d": 0.5,
+      "trading_value_proxy_yen": 11612730,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -56,9 +56,9 @@
       "price": 37510.0,
       "change_pct": 2.1,
       "return_5d_pct": -0.58,
-      "volume": 2114,
-      "volume_ratio_20d": 1.7,
-      "trading_value_proxy_yen": 79296140,
+      "volume": 66,
+      "volume_ratio_20d": 0.05,
+      "trading_value_proxy_yen": 2475660,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -69,9 +69,9 @@
       "price": 55970.0,
       "change_pct": 1.86,
       "return_5d_pct": -3.15,
-      "volume": 772,
-      "volume_ratio_20d": 0.68,
-      "trading_value_proxy_yen": 43208840,
+      "volume": 817,
+      "volume_ratio_20d": 0.7,
+      "trading_value_proxy_yen": 45727490,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -82,9 +82,9 @@
       "price": 12270.0,
       "change_pct": 1.78,
       "return_5d_pct": -0.57,
-      "volume": 866,
+      "volume": 695,
       "volume_ratio_20d": 0.44,
-      "trading_value_proxy_yen": 10625820,
+      "trading_value_proxy_yen": 8527650,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -95,9 +95,9 @@
       "price": 37070.0,
       "change_pct": 1.62,
       "return_5d_pct": -0.99,
-      "volume": 250,
-      "volume_ratio_20d": 0.29,
-      "trading_value_proxy_yen": 9267500,
+      "volume": 57,
+      "volume_ratio_20d": 0.09,
+      "trading_value_proxy_yen": 2112990,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -108,9 +108,9 @@
       "price": 23345.0,
       "change_pct": 1.52,
       "return_5d_pct": 1.35,
-      "volume": 675,
-      "volume_ratio_20d": 1.52,
-      "trading_value_proxy_yen": 15757875,
+      "volume": 650,
+      "volume_ratio_20d": 1.76,
+      "trading_value_proxy_yen": 15174250,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -121,9 +121,9 @@
       "price": 39640.0,
       "change_pct": 1.43,
       "return_5d_pct": -0.53,
-      "volume": 282,
-      "volume_ratio_20d": 0.74,
-      "trading_value_proxy_yen": 11178480,
+      "volume": 666,
+      "volume_ratio_20d": 1.75,
+      "trading_value_proxy_yen": 26400240,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -134,9 +134,9 @@
       "price": 72190.0,
       "change_pct": 0.75,
       "return_5d_pct": -1.54,
-      "volume": 80,
-      "volume_ratio_20d": 0.31,
-      "trading_value_proxy_yen": 5775200,
+      "volume": 314,
+      "volume_ratio_20d": 1.47,
+      "trading_value_proxy_yen": 22667660,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -147,9 +147,9 @@
       "price": 47620.0,
       "change_pct": 0.68,
       "return_5d_pct": 0.38,
-      "volume": 2587,
-      "volume_ratio_20d": 4.26,
-      "trading_value_proxy_yen": 123192940,
+      "volume": 112,
+      "volume_ratio_20d": 0.15,
+      "trading_value_proxy_yen": 5333440,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -160,9 +160,9 @@
       "price": 47890.0,
       "change_pct": 0.52,
       "return_5d_pct": -0.23,
-      "volume": 444,
-      "volume_ratio_20d": 0.54,
-      "trading_value_proxy_yen": 21263160,
+      "volume": 120,
+      "volume_ratio_20d": 0.15,
+      "trading_value_proxy_yen": 5746800,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -173,9 +173,9 @@
       "price": 268.4,
       "change_pct": 0.34,
       "return_5d_pct": -2.47,
-      "volume": 629610,
-      "volume_ratio_20d": 1.69,
-      "trading_value_proxy_yen": 168987320,
+      "volume": 558440,
+      "volume_ratio_20d": 1.46,
+      "trading_value_proxy_yen": 149885293,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -186,9 +186,9 @@
       "price": 42210.0,
       "change_pct": 0.24,
       "return_5d_pct": -2.83,
-      "volume": 768,
-      "volume_ratio_20d": 0.47,
-      "trading_value_proxy_yen": 32417280,
+      "volume": 965,
+      "volume_ratio_20d": 0.59,
+      "trading_value_proxy_yen": 40732650,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -199,9 +199,9 @@
       "price": 30180.0,
       "change_pct": 0.2,
       "return_5d_pct": -6.04,
-      "volume": 1277,
-      "volume_ratio_20d": 1.6,
-      "trading_value_proxy_yen": 38539860,
+      "volume": 1659,
+      "volume_ratio_20d": 2.09,
+      "trading_value_proxy_yen": 50068620,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -212,9 +212,9 @@
       "price": 34660.0,
       "change_pct": -0.09,
       "return_5d_pct": -5.53,
-      "volume": 2944,
-      "volume_ratio_20d": 1.22,
-      "trading_value_proxy_yen": 102039040,
+      "volume": 3044,
+      "volume_ratio_20d": 1.24,
+      "trading_value_proxy_yen": 105505040,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -225,9 +225,9 @@
       "price": 41630.0,
       "change_pct": -2.09,
       "return_5d_pct": -5.02,
-      "volume": 1357,
-      "volume_ratio_20d": 1.38,
-      "trading_value_proxy_yen": 56491910,
+      "volume": 536,
+      "volume_ratio_20d": 0.53,
+      "trading_value_proxy_yen": 22313680,
       "market_date": "2026-12-14",
       "status": "取得成功"
     }
@@ -243,9 +243,9 @@
           "price": 4212.0,
           "change_pct": 1.4,
           "return_5d_pct": -1.29,
-          "volume": 2881700,
-          "volume_ratio_20d": 0.72,
-          "trading_value_proxy_yen": 12137720400,
+          "volume": 2762500,
+          "volume_ratio_20d": 0.71,
+          "trading_value_proxy_yen": 11635650000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -256,9 +256,9 @@
           "price": 1824.0,
           "change_pct": 0.03,
           "return_5d_pct": 0.33,
-          "volume": 3484600,
-          "volume_ratio_20d": 0.51,
-          "trading_value_proxy_yen": 6355910400,
+          "volume": 4982100,
+          "volume_ratio_20d": 0.77,
+          "trading_value_proxy_yen": 9087350400,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -274,9 +274,9 @@
           "price": 1163.0,
           "change_pct": 0.0,
           "return_5d_pct": -7.55,
-          "volume": 7204200,
-          "volume_ratio_20d": 0.76,
-          "trading_value_proxy_yen": 8378484600,
+          "volume": 8495000,
+          "volume_ratio_20d": 0.92,
+          "trading_value_proxy_yen": 9879685000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -287,9 +287,9 @@
           "price": 3265.0,
           "change_pct": -2.94,
           "return_5d_pct": -5.28,
-          "volume": 5563300,
-          "volume_ratio_20d": 1.14,
-          "trading_value_proxy_yen": 18164174500,
+          "volume": 4395800,
+          "volume_ratio_20d": 0.89,
+          "trading_value_proxy_yen": 14352287000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -305,9 +305,9 @@
           "price": 11765.0,
           "change_pct": 2.89,
           "return_5d_pct": 3.61,
-          "volume": 645900,
-          "volume_ratio_20d": 0.63,
-          "trading_value_proxy_yen": 7599013500,
+          "volume": 905400,
+          "volume_ratio_20d": 0.91,
+          "trading_value_proxy_yen": 10652031000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -318,9 +318,9 @@
           "price": 2340.5,
           "change_pct": 0.99,
           "return_5d_pct": 1.04,
-          "volume": 2562200,
-          "volume_ratio_20d": 0.69,
-          "trading_value_proxy_yen": 5996829100,
+          "volume": 3017400,
+          "volume_ratio_20d": 0.82,
+          "trading_value_proxy_yen": 7062224700,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -336,9 +336,9 @@
           "price": 1043.0,
           "change_pct": 2.05,
           "return_5d_pct": -5.44,
-          "volume": 3500500,
-          "volume_ratio_20d": 0.65,
-          "trading_value_proxy_yen": 3651021500,
+          "volume": 4478300,
+          "volume_ratio_20d": 0.85,
+          "trading_value_proxy_yen": 4670866900,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -349,9 +349,9 @@
           "price": 5456.0,
           "change_pct": -0.18,
           "return_5d_pct": -4.4,
-          "volume": 4744000,
-          "volume_ratio_20d": 0.77,
-          "trading_value_proxy_yen": 25883264000,
+          "volume": 5117400,
+          "volume_ratio_20d": 0.83,
+          "trading_value_proxy_yen": 27920534400,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -367,9 +367,9 @@
           "price": 2983.5,
           "change_pct": 2.17,
           "return_5d_pct": -0.78,
-          "volume": 5021900,
-          "volume_ratio_20d": 0.81,
-          "trading_value_proxy_yen": 14982838650,
+          "volume": 5151600,
+          "volume_ratio_20d": 0.82,
+          "trading_value_proxy_yen": 15369798600,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -380,9 +380,9 @@
           "price": 7255.0,
           "change_pct": 2.15,
           "return_5d_pct": -1.75,
-          "volume": 3547900,
-          "volume_ratio_20d": 0.66,
-          "trading_value_proxy_yen": 25740014500,
+          "volume": 4418200,
+          "volume_ratio_20d": 0.83,
+          "trading_value_proxy_yen": 32054041000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -398,9 +398,9 @@
           "price": 1854.5,
           "change_pct": 3.03,
           "return_5d_pct": -1.12,
-          "volume": 8105000,
-          "volume_ratio_20d": 0.61,
-          "trading_value_proxy_yen": 15030722500,
+          "volume": 10877400,
+          "volume_ratio_20d": 0.83,
+          "trading_value_proxy_yen": 20172138300,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -411,9 +411,9 @@
           "price": 3450.0,
           "change_pct": 2.53,
           "return_5d_pct": -0.98,
-          "volume": 15701900,
-          "volume_ratio_20d": 0.81,
-          "trading_value_proxy_yen": 54171555000,
+          "volume": 16173300,
+          "volume_ratio_20d": 0.84,
+          "trading_value_proxy_yen": 55797885000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -429,9 +429,9 @@
           "price": 680.4,
           "change_pct": 1.55,
           "return_5d_pct": -2.48,
-          "volume": 19642900,
-          "volume_ratio_20d": 0.72,
-          "trading_value_proxy_yen": 13365029640,
+          "volume": 23437300,
+          "volume_ratio_20d": 0.88,
+          "trading_value_proxy_yen": 15946739492,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -442,9 +442,9 @@
           "price": 6059.0,
           "change_pct": 0.33,
           "return_5d_pct": -4.18,
-          "volume": 1625000,
-          "volume_ratio_20d": 0.49,
-          "trading_value_proxy_yen": 9845875000,
+          "volume": 2575500,
+          "volume_ratio_20d": 0.8,
+          "trading_value_proxy_yen": 15604954500,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -460,9 +460,9 @@
           "price": 5918.0,
           "change_pct": 1.2,
           "return_5d_pct": -2.58,
-          "volume": 2011600,
-          "volume_ratio_20d": 0.74,
-          "trading_value_proxy_yen": 11904648800,
+          "volume": 2254000,
+          "volume_ratio_20d": 0.83,
+          "trading_value_proxy_yen": 13339172000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -473,9 +473,9 @@
           "price": 3005.0,
           "change_pct": -0.4,
           "return_5d_pct": -0.5,
-          "volume": 24565000,
-          "volume_ratio_20d": 0.99,
-          "trading_value_proxy_yen": 73817825000,
+          "volume": 17705800,
+          "volume_ratio_20d": 0.76,
+          "trading_value_proxy_yen": 53205929000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -491,9 +491,9 @@
           "price": 4178.0,
           "change_pct": 2.13,
           "return_5d_pct": -1.39,
-          "volume": 12702900,
-          "volume_ratio_20d": 0.7,
-          "trading_value_proxy_yen": 53072716200,
+          "volume": 14932700,
+          "volume_ratio_20d": 0.83,
+          "trading_value_proxy_yen": 62388820600,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -504,9 +504,9 @@
           "price": 5415.0,
           "change_pct": 2.05,
           "return_5d_pct": -4.24,
-          "volume": 8730800,
-          "volume_ratio_20d": 0.73,
-          "trading_value_proxy_yen": 47277282000,
+          "volume": 7239500,
+          "volume_ratio_20d": 0.61,
+          "trading_value_proxy_yen": 39201892500,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -522,9 +522,9 @@
           "price": 3512.0,
           "change_pct": 5.85,
           "return_5d_pct": 12.31,
-          "volume": 81960400,
-          "volume_ratio_20d": 0.94,
-          "trading_value_proxy_yen": 287844924800,
+          "volume": 83466900,
+          "volume_ratio_20d": 0.95,
+          "trading_value_proxy_yen": 293135752800,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -535,9 +535,9 @@
           "price": 176.6,
           "change_pct": 0.51,
           "return_5d_pct": 1.96,
-          "volume": 152412700,
-          "volume_ratio_20d": 0.83,
-          "trading_value_proxy_yen": 26916083750,
+          "volume": 160449500,
+          "volume_ratio_20d": 0.88,
+          "trading_value_proxy_yen": 28335382679,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -553,9 +553,9 @@
           "price": 441.1,
           "change_pct": 7.93,
           "return_5d_pct": 6.24,
-          "volume": 72552700,
-          "volume_ratio_20d": 2.82,
-          "trading_value_proxy_yen": 32002996413,
+          "volume": 59413000,
+          "volume_ratio_20d": 2.09,
+          "trading_value_proxy_yen": 26207074663,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -566,9 +566,9 @@
           "price": 2712.0,
           "change_pct": 2.9,
           "return_5d_pct": 0.52,
-          "volume": 2766000,
-          "volume_ratio_20d": 0.89,
-          "trading_value_proxy_yen": 7501392000,
+          "volume": 2974000,
+          "volume_ratio_20d": 0.96,
+          "trading_value_proxy_yen": 8065488000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -584,9 +584,9 @@
           "price": 6730.0,
           "change_pct": 1.52,
           "return_5d_pct": -2.87,
-          "volume": 1484400,
-          "volume_ratio_20d": 0.7,
-          "trading_value_proxy_yen": 9990012000,
+          "volume": 2001000,
+          "volume_ratio_20d": 0.95,
+          "trading_value_proxy_yen": 13466730000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -597,9 +597,9 @@
           "price": 4069.0,
           "change_pct": 1.07,
           "return_5d_pct": 3.14,
-          "volume": 2825300,
-          "volume_ratio_20d": 0.78,
-          "trading_value_proxy_yen": 11496145700,
+          "volume": 2488500,
+          "volume_ratio_20d": 0.69,
+          "trading_value_proxy_yen": 10125706500,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -615,9 +615,9 @@
           "price": 2256.0,
           "change_pct": 0.51,
           "return_5d_pct": -3.09,
-          "volume": 7706800,
-          "volume_ratio_20d": 0.55,
-          "trading_value_proxy_yen": 17386540800,
+          "volume": 9213100,
+          "volume_ratio_20d": 0.67,
+          "trading_value_proxy_yen": 20784753600,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -628,9 +628,9 @@
           "price": 5146.0,
           "change_pct": -0.06,
           "return_5d_pct": -3.63,
-          "volume": 7224900,
-          "volume_ratio_20d": 0.84,
-          "trading_value_proxy_yen": 37179335400,
+          "volume": 6997600,
+          "volume_ratio_20d": 0.81,
+          "trading_value_proxy_yen": 36009649600,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -646,9 +646,9 @@
           "price": 1187.0,
           "change_pct": 3.67,
           "return_5d_pct": 4.03,
-          "volume": 11171000,
-          "volume_ratio_20d": 1.11,
-          "trading_value_proxy_yen": 13259977000,
+          "volume": 9565400,
+          "volume_ratio_20d": 0.93,
+          "trading_value_proxy_yen": 11354129800,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -659,9 +659,9 @@
           "price": 77550.0,
           "change_pct": 3.03,
           "return_5d_pct": -2.45,
-          "volume": 902900,
-          "volume_ratio_20d": 0.69,
-          "trading_value_proxy_yen": 70019895000,
+          "volume": 997400,
+          "volume_ratio_20d": 0.77,
+          "trading_value_proxy_yen": 77348370000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -677,9 +677,9 @@
           "price": 2905.0,
           "change_pct": -0.53,
           "return_5d_pct": -5.5,
-          "volume": 21267900,
-          "volume_ratio_20d": 0.97,
-          "trading_value_proxy_yen": 61783249500,
+          "volume": 24376600,
+          "volume_ratio_20d": 1.12,
+          "trading_value_proxy_yen": 70814023000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -690,9 +690,9 @@
           "price": 3031.0,
           "change_pct": -0.92,
           "return_5d_pct": -6.1,
-          "volume": 33132400,
-          "volume_ratio_20d": 0.94,
-          "trading_value_proxy_yen": 100424304400,
+          "volume": 50469500,
+          "volume_ratio_20d": 1.43,
+          "trading_value_proxy_yen": 152973054500,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -708,9 +708,9 @@
           "price": 5208.0,
           "change_pct": 0.37,
           "return_5d_pct": -3.52,
-          "volume": 2324800,
-          "volume_ratio_20d": 0.66,
-          "trading_value_proxy_yen": 12107558400,
+          "volume": 3290200,
+          "volume_ratio_20d": 0.95,
+          "trading_value_proxy_yen": 17135361600,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -721,9 +721,9 @@
           "price": 555.4,
           "change_pct": -4.83,
           "return_5d_pct": -6.73,
-          "volume": 111269500,
-          "volume_ratio_20d": 1.43,
-          "trading_value_proxy_yen": 61799083017,
+          "volume": 116463200,
+          "volume_ratio_20d": 1.44,
+          "trading_value_proxy_yen": 64683664123,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -739,9 +739,9 @@
           "price": 4150.0,
           "change_pct": 3.31,
           "return_5d_pct": 3.67,
-          "volume": 5008400,
-          "volume_ratio_20d": 1.08,
-          "trading_value_proxy_yen": 20784860000,
+          "volume": 4260200,
+          "volume_ratio_20d": 0.91,
+          "trading_value_proxy_yen": 17679830000,
           "market_date": "2026-12-14",
           "status": "取得成功"
         },
@@ -752,9 +752,9 @@
           "price": 1575.0,
           "change_pct": 1.61,
           "return_5d_pct": 3.96,
-          "volume": 7897800,
-          "volume_ratio_20d": 0.9,
-          "trading_value_proxy_yen": 12439035000,
+          "volume": 6997900,
+          "volume_ratio_20d": 0.81,
+          "trading_value_proxy_yen": 11021692500,
           "market_date": "2026-12-14",
           "status": "取得成功"
         }
@@ -769,9 +769,9 @@
       "price": 3512.0,
       "change_pct": 5.85,
       "return_5d_pct": 12.31,
-      "volume": 81960400,
-      "volume_ratio_20d": 0.94,
-      "trading_value_proxy_yen": 287844924800,
+      "volume": 83466900,
+      "volume_ratio_20d": 0.95,
+      "trading_value_proxy_yen": 293135752800,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -782,22 +782,9 @@
       "price": 3031.0,
       "change_pct": -0.92,
       "return_5d_pct": -6.1,
-      "volume": 33132400,
-      "volume_ratio_20d": 0.94,
-      "trading_value_proxy_yen": 100424304400,
-      "market_date": "2026-12-14",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "7011.T",
-      "name": "三菱重工業",
-      "sector": "機械",
-      "price": 3005.0,
-      "change_pct": -0.4,
-      "return_5d_pct": -0.5,
-      "volume": 24565000,
-      "volume_ratio_20d": 0.99,
-      "trading_value_proxy_yen": 73817825000,
+      "volume": 50469500,
+      "volume_ratio_20d": 1.43,
+      "trading_value_proxy_yen": 152973054500,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -808,22 +795,9 @@
       "price": 77550.0,
       "change_pct": 3.03,
       "return_5d_pct": -2.45,
-      "volume": 902900,
-      "volume_ratio_20d": 0.69,
-      "trading_value_proxy_yen": 70019895000,
-      "market_date": "2026-12-14",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8766.T",
-      "name": "東京海上HD",
-      "sector": "金融（銀行除く）",
-      "price": 555.4,
-      "change_pct": -4.83,
-      "return_5d_pct": -6.73,
-      "volume": 111269500,
-      "volume_ratio_20d": 1.43,
-      "trading_value_proxy_yen": 61799083017,
+      "volume": 997400,
+      "volume_ratio_20d": 0.77,
+      "trading_value_proxy_yen": 77348370000,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -834,22 +808,22 @@
       "price": 2905.0,
       "change_pct": -0.53,
       "return_5d_pct": -5.5,
-      "volume": 21267900,
-      "volume_ratio_20d": 0.97,
-      "trading_value_proxy_yen": 61783249500,
+      "volume": 24376600,
+      "volume_ratio_20d": 1.12,
+      "trading_value_proxy_yen": 70814023000,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
     {
-      "ticker": "7203.T",
-      "name": "トヨタ自動車",
-      "sector": "自動車・輸送機",
-      "price": 3450.0,
-      "change_pct": 2.53,
-      "return_5d_pct": -0.98,
-      "volume": 15701900,
-      "volume_ratio_20d": 0.81,
-      "trading_value_proxy_yen": 54171555000,
+      "ticker": "8766.T",
+      "name": "東京海上HD",
+      "sector": "金融（銀行除く）",
+      "price": 555.4,
+      "change_pct": -4.83,
+      "return_5d_pct": -6.73,
+      "volume": 116463200,
+      "volume_ratio_20d": 1.44,
+      "trading_value_proxy_yen": 64683664123,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -860,9 +834,35 @@
       "price": 4178.0,
       "change_pct": 2.13,
       "return_5d_pct": -1.39,
-      "volume": 12702900,
-      "volume_ratio_20d": 0.7,
-      "trading_value_proxy_yen": 53072716200,
+      "volume": 14932700,
+      "volume_ratio_20d": 0.83,
+      "trading_value_proxy_yen": 62388820600,
+      "market_date": "2026-12-14",
+      "status": "取得成功"
+    },
+    {
+      "ticker": "7203.T",
+      "name": "トヨタ自動車",
+      "sector": "自動車・輸送機",
+      "price": 3450.0,
+      "change_pct": 2.53,
+      "return_5d_pct": -0.98,
+      "volume": 16173300,
+      "volume_ratio_20d": 0.84,
+      "trading_value_proxy_yen": 55797885000,
+      "market_date": "2026-12-14",
+      "status": "取得成功"
+    },
+    {
+      "ticker": "7011.T",
+      "name": "三菱重工業",
+      "sector": "機械",
+      "price": 3005.0,
+      "change_pct": -0.4,
+      "return_5d_pct": -0.5,
+      "volume": 17705800,
+      "volume_ratio_20d": 0.76,
+      "trading_value_proxy_yen": 53205929000,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -873,9 +873,9 @@
       "price": 5415.0,
       "change_pct": 2.05,
       "return_5d_pct": -4.24,
-      "volume": 8730800,
-      "volume_ratio_20d": 0.73,
-      "trading_value_proxy_yen": 47277282000,
+      "volume": 7239500,
+      "volume_ratio_20d": 0.61,
+      "trading_value_proxy_yen": 39201892500,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -886,9 +886,9 @@
       "price": 5146.0,
       "change_pct": -0.06,
       "return_5d_pct": -3.63,
-      "volume": 7224900,
-      "volume_ratio_20d": 0.84,
-      "trading_value_proxy_yen": 37179335400,
+      "volume": 6997600,
+      "volume_ratio_20d": 0.81,
+      "trading_value_proxy_yen": 36009649600,
       "market_date": "2026-12-14",
       "status": "取得成功"
     }
@@ -901,9 +901,9 @@
       "price": 441.1,
       "change_pct": 7.93,
       "return_5d_pct": 6.24,
-      "volume": 72552700,
-      "volume_ratio_20d": 2.82,
-      "trading_value_proxy_yen": 32002996413,
+      "volume": 59413000,
+      "volume_ratio_20d": 2.09,
+      "trading_value_proxy_yen": 26207074663,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -914,87 +914,9 @@
       "price": 555.4,
       "change_pct": -4.83,
       "return_5d_pct": -6.73,
-      "volume": 111269500,
-      "volume_ratio_20d": 1.43,
-      "trading_value_proxy_yen": 61799083017,
-      "market_date": "2026-12-14",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "1605.T",
-      "name": "INPEX",
-      "sector": "エネルギー資源",
-      "price": 3265.0,
-      "change_pct": -2.94,
-      "return_5d_pct": -5.28,
-      "volume": 5563300,
-      "volume_ratio_20d": 1.14,
-      "trading_value_proxy_yen": 18164174500,
-      "market_date": "2026-12-14",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8267.T",
-      "name": "イオン",
-      "sector": "小売",
-      "price": 1187.0,
-      "change_pct": 3.67,
-      "return_5d_pct": 4.03,
-      "volume": 11171000,
-      "volume_ratio_20d": 1.11,
-      "trading_value_proxy_yen": 13259977000,
-      "market_date": "2026-12-14",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8802.T",
-      "name": "三菱地所",
-      "sector": "不動産",
-      "price": 4150.0,
-      "change_pct": 3.31,
-      "return_5d_pct": 3.67,
-      "volume": 5008400,
-      "volume_ratio_20d": 1.08,
-      "trading_value_proxy_yen": 20784860000,
-      "market_date": "2026-12-14",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "7011.T",
-      "name": "三菱重工業",
-      "sector": "機械",
-      "price": 3005.0,
-      "change_pct": -0.4,
-      "return_5d_pct": -0.5,
-      "volume": 24565000,
-      "volume_ratio_20d": 0.99,
-      "trading_value_proxy_yen": 73817825000,
-      "market_date": "2026-12-14",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "8316.T",
-      "name": "三井住友FG",
-      "sector": "銀行",
-      "price": 2905.0,
-      "change_pct": -0.53,
-      "return_5d_pct": -5.5,
-      "volume": 21267900,
-      "volume_ratio_20d": 0.97,
-      "trading_value_proxy_yen": 61783249500,
-      "market_date": "2026-12-14",
-      "status": "取得成功"
-    },
-    {
-      "ticker": "9984.T",
-      "name": "ソフトバンクグループ",
-      "sector": "情報通信・サービス",
-      "price": 3512.0,
-      "change_pct": 5.85,
-      "return_5d_pct": 12.31,
-      "volume": 81960400,
-      "volume_ratio_20d": 0.94,
-      "trading_value_proxy_yen": 287844924800,
+      "volume": 116463200,
+      "volume_ratio_20d": 1.44,
+      "trading_value_proxy_yen": 64683664123,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
@@ -1005,22 +927,100 @@
       "price": 3031.0,
       "change_pct": -0.92,
       "return_5d_pct": -6.1,
-      "volume": 33132400,
-      "volume_ratio_20d": 0.94,
-      "trading_value_proxy_yen": 100424304400,
+      "volume": 50469500,
+      "volume_ratio_20d": 1.43,
+      "trading_value_proxy_yen": 152973054500,
       "market_date": "2026-12-14",
       "status": "取得成功"
     },
     {
-      "ticker": "8801.T",
-      "name": "三井不動産",
-      "sector": "不動産",
-      "price": 1575.0,
-      "change_pct": 1.61,
-      "return_5d_pct": 3.96,
-      "volume": 7897800,
-      "volume_ratio_20d": 0.9,
-      "trading_value_proxy_yen": 12439035000,
+      "ticker": "8316.T",
+      "name": "三井住友FG",
+      "sector": "銀行",
+      "price": 2905.0,
+      "change_pct": -0.53,
+      "return_5d_pct": -5.5,
+      "volume": 24376600,
+      "volume_ratio_20d": 1.12,
+      "trading_value_proxy_yen": 70814023000,
+      "market_date": "2026-12-14",
+      "status": "取得成功"
+    },
+    {
+      "ticker": "9503.T",
+      "name": "関西電力",
+      "sector": "電力・ガス",
+      "price": 2712.0,
+      "change_pct": 2.9,
+      "return_5d_pct": 0.52,
+      "volume": 2974000,
+      "volume_ratio_20d": 0.96,
+      "trading_value_proxy_yen": 8065488000,
+      "market_date": "2026-12-14",
+      "status": "取得成功"
+    },
+    {
+      "ticker": "9984.T",
+      "name": "ソフトバンクグループ",
+      "sector": "情報通信・サービス",
+      "price": 3512.0,
+      "change_pct": 5.85,
+      "return_5d_pct": 12.31,
+      "volume": 83466900,
+      "volume_ratio_20d": 0.95,
+      "trading_value_proxy_yen": 293135752800,
+      "market_date": "2026-12-14",
+      "status": "取得成功"
+    },
+    {
+      "ticker": "9101.T",
+      "name": "日本郵船",
+      "sector": "運輸・物流",
+      "price": 6730.0,
+      "change_pct": 1.52,
+      "return_5d_pct": -2.87,
+      "volume": 2001000,
+      "volume_ratio_20d": 0.95,
+      "trading_value_proxy_yen": 13466730000,
+      "market_date": "2026-12-14",
+      "status": "取得成功"
+    },
+    {
+      "ticker": "8591.T",
+      "name": "オリックス",
+      "sector": "金融（銀行除く）",
+      "price": 5208.0,
+      "change_pct": 0.37,
+      "return_5d_pct": -3.52,
+      "volume": 3290200,
+      "volume_ratio_20d": 0.95,
+      "trading_value_proxy_yen": 17135361600,
+      "market_date": "2026-12-14",
+      "status": "取得成功"
+    },
+    {
+      "ticker": "8267.T",
+      "name": "イオン",
+      "sector": "小売",
+      "price": 1187.0,
+      "change_pct": 3.67,
+      "return_5d_pct": 4.03,
+      "volume": 9565400,
+      "volume_ratio_20d": 0.93,
+      "trading_value_proxy_yen": 11354129800,
+      "market_date": "2026-12-14",
+      "status": "取得成功"
+    },
+    {
+      "ticker": "5020.T",
+      "name": "ENEOS HD",
+      "sector": "エネルギー資源",
+      "price": 1163.0,
+      "change_pct": 0.0,
+      "return_5d_pct": -7.55,
+      "volume": 8495000,
+      "volume_ratio_20d": 0.92,
+      "trading_value_proxy_yen": 9879685000,
       "market_date": "2026-12-14",
       "status": "取得成功"
     }
@@ -1034,16 +1034,16 @@
     "market_date": "2026-12-14",
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "大引け待ち",
+    "status": "判定保留",
     "checks": [],
     "previous_condition": "前回レポートに明示された条件なし",
-    "condition_result": "表示中の業種実績は前営業日の終値です",
-    "market_reaction": "本日の終値はまだ取得していません",
-    "unexpected_gap": "当日終値が揃ってから比較します",
+    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
+    "market_reaction": "日付不一致のため比較しません",
+    "unexpected_gap": "比較対象なし",
     "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "大引け後に注目業種と市場全体の相対順位を確認",
+    "revision": "データ整合後に再検証",
     "today_watch": [],
-    "note": "前営業日の実績を本日シナリオの結果として採点しません。"
+    "note": "日付が一致しないため判定しません。朝レポート=2026-12-15、セクター=2026-12-14、銘柄=2026-12-14"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1051,12 +1051,12 @@
     "stock_total": 34,
     "stock_available": 34,
     "date_alignment": {
-      "expected_market_date": "2026-12-14",
+      "expected_market_date": "2026-12-15",
       "report_target_market_date": "2026-12-14",
       "sector_market_date": "2026-12-14",
       "stock_market_date": "2026-12-14",
       "benchmark_market_date": "2026-12-14",
-      "aligned": true,
+      "aligned": false,
       "benchmark_aligned": true
     }
   },
@@ -1163,10 +1163,10 @@
       "category": "海外株",
       "assessment": "向かい風",
       "status": "observed",
-      "market_value": 8886.083,
+      "market_value": 8886.0801,
       "change_pct": -3.07,
       "transmission_path": "国内半導体関連の投資家心理に波及",
-      "reason": "PHLX半導体株指数（SOX） 8886.083、前日比 -3.07%（2026-12-14）→ 国内半導体関連の投資家心理に波及",
+      "reason": "PHLX半導体株指数（SOX） 8886.0801、前日比 -3.07%（2026-12-14）→ 国内半導体関連の投資家心理に波及",
       "affected_sectors": [
         "電機・精密",
         "機械"
@@ -1212,16 +1212,16 @@
       "category": "為替",
       "assessment": "中立",
       "status": "observed",
-      "market_value": 161.56,
-      "change_pct": 0.29,
+      "market_value": 161.41,
+      "change_pct": -0.09,
       "transmission_path": "輸出採算と輸入コストが変化",
-      "reason": "USD/JPY 161.56、前日比 +0.29%（2026-12-11）→ 輸出採算と輸入コストが変化",
+      "reason": "USD/JPY 161.41、前日比 -0.09%（2026-12-14）→ 輸出採算と輸入コストが変化",
       "affected_sectors": [
         "自動車・輸送機",
         "機械",
         "小売"
       ],
-      "market_date": "2026-12-11",
+      "market_date": "2026-12-14",
       "selection_factors": {
         "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 3,
@@ -1284,8 +1284,8 @@
       "relative_today_pct": 1.62,
       "quality": "強い",
       "attention": true,
-      "volume_confirmation": "出来高：普段の1.33倍",
-      "volume_ratio_20d": 1.33,
+      "volume_confirmation": "出来高：普段の0.60倍",
+      "volume_ratio_20d": 0.6,
       "persistence": "直近5日：TOPIXより強い",
       "return_5d_pct": 3.15,
       "relative_5d_pct": 5.06,
@@ -1296,8 +1296,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の1.33倍",
-          "value": 1.33,
+          "label": "出来高：普段の0.60倍",
+          "value": 0.6,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1306,7 +1306,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+2.75%（TOPIX比+1.62pt）。出来高：普段の1.33倍。直近5日：TOPIXより強い。",
+      "comment": "当日+2.75%（TOPIX比+1.62pt）。出来高：普段の0.60倍。直近5日：TOPIXより強い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1315,8 +1315,8 @@
       "relative_today_pct": 1.42,
       "quality": "強い",
       "attention": false,
-      "volume_confirmation": "出来高：普段の0.48倍",
-      "volume_ratio_20d": 0.48,
+      "volume_confirmation": "出来高：普段の0.46倍",
+      "volume_ratio_20d": 0.46,
       "persistence": "直近5日：TOPIXより弱い",
       "return_5d_pct": -2.78,
       "relative_5d_pct": -0.87,
@@ -1327,8 +1327,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の0.48倍",
-          "value": 0.48,
+          "label": "出来高：普段の0.46倍",
+          "value": 0.46,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1337,7 +1337,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+2.55%（TOPIX比+1.42pt）。出来高：普段の0.48倍。直近5日：TOPIXより弱い。",
+      "comment": "当日+2.55%（TOPIX比+1.42pt）。出来高：普段の0.46倍。直近5日：TOPIXより弱い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1346,8 +1346,8 @@
       "relative_today_pct": 0.98,
       "quality": "強い",
       "attention": false,
-      "volume_confirmation": "出来高：普段の0.46倍",
-      "volume_ratio_20d": 0.46,
+      "volume_confirmation": "出来高：普段の0.50倍",
+      "volume_ratio_20d": 0.5,
       "persistence": "直近5日：TOPIXより強い",
       "return_5d_pct": 0.79,
       "relative_5d_pct": 2.7,
@@ -1358,8 +1358,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の0.46倍",
-          "value": 0.46,
+          "label": "出来高：普段の0.50倍",
+          "value": 0.5,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1368,7 +1368,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+2.11%（TOPIX比+0.98pt）。出来高：普段の0.46倍。直近5日：TOPIXより強い。",
+      "comment": "当日+2.11%（TOPIX比+0.98pt）。出来高：普段の0.50倍。直近5日：TOPIXより強い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1377,8 +1377,8 @@
       "relative_today_pct": 0.97,
       "quality": "強い",
       "attention": false,
-      "volume_confirmation": "出来高：普段の1.70倍",
-      "volume_ratio_20d": 1.7,
+      "volume_confirmation": "出来高：普段の0.05倍",
+      "volume_ratio_20d": 0.05,
       "persistence": "直近5日：TOPIXより強い",
       "return_5d_pct": -0.58,
       "relative_5d_pct": 1.33,
@@ -1389,8 +1389,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の1.70倍",
-          "value": 1.7,
+          "label": "出来高：普段の0.05倍",
+          "value": 0.05,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1399,7 +1399,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+2.10%（TOPIX比+0.97pt）。出来高：普段の1.70倍。直近5日：TOPIXより強い。",
+      "comment": "当日+2.10%（TOPIX比+0.97pt）。出来高：普段の0.05倍。直近5日：TOPIXより強い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1408,8 +1408,8 @@
       "relative_today_pct": 0.73,
       "quality": "強い",
       "attention": false,
-      "volume_confirmation": "出来高：普段の0.68倍",
-      "volume_ratio_20d": 0.68,
+      "volume_confirmation": "出来高：普段の0.70倍",
+      "volume_ratio_20d": 0.7,
       "persistence": "直近5日：TOPIXより弱い",
       "return_5d_pct": -3.15,
       "relative_5d_pct": -1.24,
@@ -1420,8 +1420,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の0.68倍",
-          "value": 0.68,
+          "label": "出来高：普段の0.70倍",
+          "value": 0.7,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1430,7 +1430,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+1.86%（TOPIX比+0.73pt）。出来高：普段の0.68倍。直近5日：TOPIXより弱い。",
+      "comment": "当日+1.86%（TOPIX比+0.73pt）。出来高：普段の0.70倍。直近5日：TOPIXより弱い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1470,8 +1470,8 @@
       "relative_today_pct": 0.49,
       "quality": "市場並み",
       "attention": false,
-      "volume_confirmation": "出来高：普段の0.29倍",
-      "volume_ratio_20d": 0.29,
+      "volume_confirmation": "出来高：普段の0.09倍",
+      "volume_ratio_20d": 0.09,
       "persistence": "直近5日：TOPIXより強い",
       "return_5d_pct": -0.99,
       "relative_5d_pct": 0.92,
@@ -1482,8 +1482,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の0.29倍",
-          "value": 0.29,
+          "label": "出来高：普段の0.09倍",
+          "value": 0.09,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1492,7 +1492,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+1.62%（TOPIX比+0.49pt）。出来高：普段の0.29倍。直近5日：TOPIXより強い。",
+      "comment": "当日+1.62%（TOPIX比+0.49pt）。出来高：普段の0.09倍。直近5日：TOPIXより強い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1501,8 +1501,8 @@
       "relative_today_pct": 0.39,
       "quality": "市場並み",
       "attention": false,
-      "volume_confirmation": "出来高：普段の1.52倍",
-      "volume_ratio_20d": 1.52,
+      "volume_confirmation": "出来高：普段の1.76倍",
+      "volume_ratio_20d": 1.76,
       "persistence": "直近5日：TOPIXより強い",
       "return_5d_pct": 1.35,
       "relative_5d_pct": 3.26,
@@ -1513,8 +1513,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の1.52倍",
-          "value": 1.52,
+          "label": "出来高：普段の1.76倍",
+          "value": 1.76,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1523,7 +1523,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+1.52%（TOPIX比+0.39pt）。出来高：普段の1.52倍。直近5日：TOPIXより強い。",
+      "comment": "当日+1.52%（TOPIX比+0.39pt）。出来高：普段の1.76倍。直近5日：TOPIXより強い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1532,8 +1532,8 @@
       "relative_today_pct": 0.3,
       "quality": "市場並み",
       "attention": false,
-      "volume_confirmation": "出来高：普段の0.74倍",
-      "volume_ratio_20d": 0.74,
+      "volume_confirmation": "出来高：普段の1.75倍",
+      "volume_ratio_20d": 1.75,
       "persistence": "直近5日：TOPIXより強い",
       "return_5d_pct": -0.53,
       "relative_5d_pct": 1.38,
@@ -1544,8 +1544,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の0.74倍",
-          "value": 0.74,
+          "label": "出来高：普段の1.75倍",
+          "value": 1.75,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1554,7 +1554,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+1.43%（TOPIX比+0.30pt）。出来高：普段の0.74倍。直近5日：TOPIXより強い。",
+      "comment": "当日+1.43%（TOPIX比+0.30pt）。出来高：普段の1.75倍。直近5日：TOPIXより強い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1563,8 +1563,8 @@
       "relative_today_pct": -0.38,
       "quality": "市場並み",
       "attention": false,
-      "volume_confirmation": "出来高：普段の0.31倍",
-      "volume_ratio_20d": 0.31,
+      "volume_confirmation": "出来高：普段の1.47倍",
+      "volume_ratio_20d": 1.47,
       "persistence": "直近5日：TOPIXと同程度",
       "return_5d_pct": -1.54,
       "relative_5d_pct": 0.37,
@@ -1575,8 +1575,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の0.31倍",
-          "value": 0.31,
+          "label": "出来高：普段の1.47倍",
+          "value": 1.47,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1585,7 +1585,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+0.75%（TOPIX比-0.38pt）。出来高：普段の0.31倍。直近5日：TOPIXと同程度。",
+      "comment": "当日+0.75%（TOPIX比-0.38pt）。出来高：普段の1.47倍。直近5日：TOPIXと同程度。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1593,9 +1593,9 @@
       "change_pct": 0.68,
       "relative_today_pct": -0.45,
       "quality": "市場並み",
-      "attention": true,
-      "volume_confirmation": "出来高：普段の4.26倍",
-      "volume_ratio_20d": 4.26,
+      "attention": false,
+      "volume_confirmation": "出来高：普段の0.15倍",
+      "volume_ratio_20d": 0.15,
       "persistence": "直近5日：TOPIXより強い",
       "return_5d_pct": 0.38,
       "relative_5d_pct": 2.29,
@@ -1606,8 +1606,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の4.26倍",
-          "value": 4.26,
+          "label": "出来高：普段の0.15倍",
+          "value": 0.15,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1616,7 +1616,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+0.68%（TOPIX比-0.45pt）。出来高：普段の4.26倍。直近5日：TOPIXより強い。",
+      "comment": "当日+0.68%（TOPIX比-0.45pt）。出来高：普段の0.15倍。直近5日：TOPIXより強い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1625,8 +1625,8 @@
       "relative_today_pct": -0.61,
       "quality": "弱い",
       "attention": false,
-      "volume_confirmation": "出来高：普段の0.54倍",
-      "volume_ratio_20d": 0.54,
+      "volume_confirmation": "出来高：普段の0.15倍",
+      "volume_ratio_20d": 0.15,
       "persistence": "直近5日：TOPIXより強い",
       "return_5d_pct": -0.23,
       "relative_5d_pct": 1.68,
@@ -1637,8 +1637,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の0.54倍",
-          "value": 0.54,
+          "label": "出来高：普段の0.15倍",
+          "value": 0.15,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1647,7 +1647,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+0.52%（TOPIX比-0.61pt）。出来高：普段の0.54倍。直近5日：TOPIXより強い。",
+      "comment": "当日+0.52%（TOPIX比-0.61pt）。出来高：普段の0.15倍。直近5日：TOPIXより強い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1656,8 +1656,8 @@
       "relative_today_pct": -0.79,
       "quality": "弱い",
       "attention": false,
-      "volume_confirmation": "出来高：普段の1.69倍",
-      "volume_ratio_20d": 1.69,
+      "volume_confirmation": "出来高：普段の1.46倍",
+      "volume_ratio_20d": 1.46,
       "persistence": "直近5日：TOPIXより弱い",
       "return_5d_pct": -2.47,
       "relative_5d_pct": -0.56,
@@ -1668,8 +1668,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の1.69倍",
-          "value": 1.69,
+          "label": "出来高：普段の1.46倍",
+          "value": 1.46,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1678,7 +1678,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+0.34%（TOPIX比-0.79pt）。出来高：普段の1.69倍。直近5日：TOPIXより弱い。",
+      "comment": "当日+0.34%（TOPIX比-0.79pt）。出来高：普段の1.46倍。直近5日：TOPIXより弱い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1687,8 +1687,8 @@
       "relative_today_pct": -0.89,
       "quality": "弱い",
       "attention": false,
-      "volume_confirmation": "出来高：普段の0.47倍",
-      "volume_ratio_20d": 0.47,
+      "volume_confirmation": "出来高：普段の0.59倍",
+      "volume_ratio_20d": 0.59,
       "persistence": "直近5日：TOPIXより弱い",
       "return_5d_pct": -2.83,
       "relative_5d_pct": -0.92,
@@ -1699,8 +1699,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の0.47倍",
-          "value": 0.47,
+          "label": "出来高：普段の0.59倍",
+          "value": 0.59,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1709,7 +1709,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+0.24%（TOPIX比-0.89pt）。出来高：普段の0.47倍。直近5日：TOPIXより弱い。",
+      "comment": "当日+0.24%（TOPIX比-0.89pt）。出来高：普段の0.59倍。直近5日：TOPIXより弱い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1717,9 +1717,9 @@
       "change_pct": 0.2,
       "relative_today_pct": -0.93,
       "quality": "弱い",
-      "attention": false,
-      "volume_confirmation": "出来高：普段の1.60倍",
-      "volume_ratio_20d": 1.6,
+      "attention": true,
+      "volume_confirmation": "出来高：普段の2.09倍",
+      "volume_ratio_20d": 2.09,
       "persistence": "直近5日：TOPIXより弱い",
       "return_5d_pct": -6.04,
       "relative_5d_pct": -4.13,
@@ -1730,8 +1730,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の1.60倍",
-          "value": 1.6,
+          "label": "出来高：普段の2.09倍",
+          "value": 2.09,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1740,7 +1740,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日+0.20%（TOPIX比-0.93pt）。出来高：普段の1.60倍。直近5日：TOPIXより弱い。",
+      "comment": "当日+0.20%（TOPIX比-0.93pt）。出来高：普段の2.09倍。直近5日：TOPIXより弱い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1749,8 +1749,8 @@
       "relative_today_pct": -1.22,
       "quality": "弱い",
       "attention": false,
-      "volume_confirmation": "出来高：普段の1.22倍",
-      "volume_ratio_20d": 1.22,
+      "volume_confirmation": "出来高：普段の1.24倍",
+      "volume_ratio_20d": 1.24,
       "persistence": "直近5日：TOPIXより弱い",
       "return_5d_pct": -5.53,
       "relative_5d_pct": -3.62,
@@ -1761,8 +1761,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の1.22倍",
-          "value": 1.22,
+          "label": "出来高：普段の1.24倍",
+          "value": 1.24,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1771,7 +1771,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日-0.09%（TOPIX比-1.22pt）。出来高：普段の1.22倍。直近5日：TOPIXより弱い。",
+      "comment": "当日-0.09%（TOPIX比-1.22pt）。出来高：普段の1.24倍。直近5日：TOPIXより弱い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     },
     {
@@ -1780,8 +1780,8 @@
       "relative_today_pct": -3.22,
       "quality": "弱い",
       "attention": true,
-      "volume_confirmation": "出来高：普段の1.38倍",
-      "volume_ratio_20d": 1.38,
+      "volume_confirmation": "出来高：普段の0.53倍",
+      "volume_ratio_20d": 0.53,
       "persistence": "直近5日：TOPIXより弱い",
       "return_5d_pct": -5.02,
       "relative_5d_pct": -3.11,
@@ -1792,8 +1792,8 @@
           "rule": "業種ETFの当日騰落をTOPIXと比較し、差±0.5ptで強弱を判定"
         },
         "activity": {
-          "label": "出来高：普段の1.38倍",
-          "value": 1.38,
+          "label": "出来高：普段の0.53倍",
+          "value": 0.53,
           "rule": "業種ETFの出来高を直近20日平均と比較"
         },
         "persistence": {
@@ -1802,7 +1802,7 @@
           "rule": "業種ETFの5日騰落をTOPIXと比較し、差±0.5ptで判定"
         }
       },
-      "comment": "当日-2.09%（TOPIX比-3.22pt）。出来高：普段の1.38倍。直近5日：TOPIXより弱い。",
+      "comment": "当日-2.09%（TOPIX比-3.22pt）。出来高：普段の0.53倍。直近5日：TOPIXより弱い。",
       "coverage_note": "業種ETF自身の値動き・出来高・5日推移による評価。個別監視銘柄は評価に使用せず、総合点も算出しません。"
     }
   ],

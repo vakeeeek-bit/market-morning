@@ -644,6 +644,32 @@ function renderJapanMarket(data) {
     ? `市場日：${text(data.market_date)}`
     : `日付：セクター ${text(dates.sector_market_date)}／銘柄 ${text(dates.stock_market_date)}／朝レポート ${text(dates.expected_market_date)}`;
   document.getElementById('japan-market-scope').textContent = `${text(data.scope)}｜${dateSummary}｜区分：${text(data.data_phase)}｜更新：${text(data.updated_at)}`;
+  if (dates.aligned === false) {
+    renderScoreboard({}, {
+      kind: 'data_error',
+      label: '対象日詳細未確認',
+      message: `${text(dates.expected_market_date)}の業種・銘柄詳細は品質ゲート未達です。${text(data.market_date)}の保存値は当日実績として表示しません。`
+    });
+    [
+      ['regime-alert', '対象日の市場レジーム詳細は確認できません'],
+      ['morning-summary', '対象日の追い風・向かい風・注目業種は確認できません'],
+      ['regime-dimensions', '対象日の詳細軸は確認できません'],
+      ['key-drivers', '対象日の伝達経路は確認できません'],
+      ['sector-quality', '対象日のセクター品質は確認できません'],
+      ['sector-winners', '対象日の業種ランキングは確認できません'],
+      ['sector-losers', '対象日の業種ランキングは確認できません'],
+      ['trading-value-ranking', '対象日の売買代金ランキングは確認できません'],
+      ['volume-surge-ranking', '対象日の出来高急増ランキングは確認できません'],
+      ['scenario-review', '対象日のシナリオ検証は確認できません']
+    ].forEach(([id, message]) => {
+      const holder = document.getElementById(id);
+      holder.replaceChildren();
+      appendText(holder, 'empty', message);
+    });
+    document.getElementById('regime-method').textContent = '対象市場日と保存データ日が一致するまで詳細評価を表示しません。';
+    renderQuality(data.data_quality);
+    return;
+  }
   const sectors = Array.isArray(data.sector_ranking) ? data.sector_ranking : [];
   renderScoreboard(data.market_regime || {}, data.data_state || {});
   renderRegime(data.market_regime || {}, data.morning_summary || {});

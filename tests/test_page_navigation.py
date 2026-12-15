@@ -136,6 +136,8 @@ class PageNavigationTests(unittest.TestCase):
         japan = self.read("japan-stocks.html")
         self.assertNotIn("数字で強弱を確認", japan)
         self.assertIn('id="market-scoreboard"', japan)
+        self.assertIn("if (dates.aligned === false)", japan)
+        self.assertIn("保存値は当日実績として表示しません", japan)
         self.assertIn("材料 → 伝達経路 → 影響業種", japan)
         self.assertIn("業種ETF自身の勢い・商い・継続力", japan)
         self.assertNotIn('id="internals-section"', japan)

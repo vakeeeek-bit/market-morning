@@ -1888,22 +1888,22 @@
           ]
         },
         "market_internals": {
-          "text": "日経225は52上昇・171下落。テクノロジー・情報通信はプラス寄与。"
+          "text": "日経225は52上昇・171下落、17業種ETFは1上昇・16下落。テクノロジー・情報通信はプラス寄与。"
         },
         "market_pricing": {
           "status": "priced"
         },
         "interpretation": {
           "text": "指数寄与の高い成長株と市場全体が分岐。",
-          "evidence": "公式指数と構成銘柄幅。",
-          "uncertainty": "17業種・全上場Breadthは未取得。",
+          "evidence": "公式指数・構成銘柄幅・17業種ETF。",
+          "uncertainty": "全上場銘柄のBreadthは未取得。17業種ETFと限定34銘柄を市場全体と偽らない。",
           "confidence": "supported"
         },
         "japan_transmission": {
           "economic_channel": "指数寄与→日経対TOPIX→市場幅",
           "intermediate_reactions": [
             "テクノロジー寄与プラス",
-            "TOPIX・銘柄幅は弱い"
+            "TOPIX・17業種幅は弱い"
           ],
           "affected_sectors": [
             "電機・精密",
@@ -1919,11 +1919,11 @@
           "テクノロジー寄与はプラス"
         ],
         "change_conditions": [
-          "17業種Breadth",
+          "17業種ETFの値上がり数",
           "電機・精密のTOPIX比"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "日経225の銘柄幅を日本全体に外挿しない。"
+        "conflict_resolution": "日経225の銘柄幅や17業種ETFを全上場Breadthに外挿しない。"
       },
       {
         "headline": "米半導体主導で反発",

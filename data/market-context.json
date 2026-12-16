@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T06:45:00+09:00",
-  "report_date": "2026-12-16",
+  "updated_at": "2026-12-17T06:45:00+09:00",
+  "report_date": "2026-12-17",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-15",
+  "period_end": "2026-12-16",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-16",
+    "latest_report_date": "2026-12-17",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -346,6 +346,17 @@
             "dec15-ppi-result",
             "dec15-us-close"
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "title": "実体指標は鈍いが米株は技術主導で反発",
+          "fact": "小売横ばい、生産-0.1%、S&P500+1.17%。",
+          "market_impact": "金利上昇報道下でもSOX・NASDAQ100が上昇。",
+          "source_ids": [
+            "dec16-retail",
+            "dec16-industrial-production",
+            "dec16-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -353,16 +364,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-15",
-        "text": "PPIヘッドライン低下と株式全面安が併存。"
+        "date": "2026-12-16",
+        "text": "小売横ばい・生産低下と株高が併存。"
       },
       "market_reaction": {
-        "date": "2026-12-15",
-        "text": "主要6指数下落、VIX上昇、全11業種ETF下落。"
+        "date": "2026-12-16",
+        "text": "S&P500+1.17%、SOX+5.99%、VIX低下。"
       },
-      "current_view": "リスク選好回復は確認できず、サービス・コア基調も注視。",
-      "japan_impact": "日本の半導体だけでなく金融・素材・機械の市場幅を確認。",
-      "counter_evidence": "米金利低下とOracle上昇。",
+      "current_view": "景気全体の改善ではなく技術株主導。政策金利観測はECB・日銀後も確認。",
+      "japan_impact": "高PER追い風候補と、機械・素材の需要鈍化を分ける。",
+      "counter_evidence": "米3業種下落、Breadth限定。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -429,7 +440,10 @@
         "dec14-us-close",
         "dec15-ppi-result",
         "dec15-us-close",
-        "dec14-oracle-q2"
+        "dec14-oracle-q2",
+        "dec16-retail",
+        "dec16-industrial-production",
+        "dec16-us-close"
       ]
     },
     {
@@ -837,6 +851,16 @@
             "dec14-oracle-q2",
             "dec15-us-close"
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Micron・Apple契約で半導体が急反発",
+          "fact": "約85億ドル契約、生産開始2028年予定。",
+          "market_impact": "Micron+7.9%、SOX+5.99%。",
+          "source_ids": [
+            "dec16-micron-apple",
+            "dec16-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -844,16 +868,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-15",
-        "text": "AI・クラウド需要の個別強さと市場全体の弱さが併存。"
+        "date": "2026-12-16",
+        "text": "米国製メモリー契約で半導体需要期待が再評価。"
       },
       "market_reaction": {
-        "date": "2026-12-15",
-        "text": "Oracle上昇、SOX・NASDAQ100下落。"
+        "date": "2026-12-16",
+        "text": "Micron・SOX上昇、情報技術が11業種首位。"
       },
-      "current_view": "AIテーマは全面買いではなく企業固有の実績選別。",
-      "japan_impact": "日本電機・機械の銘柄間格差とTOPIX比を確認。",
-      "counter_evidence": "SOXの相対耐性とOracle高。",
+      "current_view": "AI・半導体は全面買いではなく、契約・実績が確認できる企業へ選別。",
+      "japan_impact": "日本装置・材料の追随とメモリー競争を同時確認。",
+      "counter_evidence": "生産開始は2028年、米市場Breadthは限定。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -925,7 +949,9 @@
         "dec14-nikkei",
         "dec14-us-close",
         "dec14-oracle-q2",
-        "dec15-us-close"
+        "dec15-us-close",
+        "dec16-micron-apple",
+        "dec16-us-close"
       ]
     },
     {
@@ -1302,6 +1328,15 @@
           "source_ids": [
             "dec15-nikkei"
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "title": "日本はテクノロジー寄与と市場幅が分岐",
+          "fact": "日経-0.28%、TOPIX-0.99%、52上昇・171下落。",
+          "market_impact": "テクノロジー・情報通信は日経にプラス寄与。",
+          "source_ids": [
+            "dec16-nikkei"
+          ]
         }
       ],
       "initial_view": {
@@ -1309,16 +1344,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-15",
-        "text": "日本は日経・TOPIXとも反落。"
+        "date": "2026-12-16",
+        "text": "日経よりTOPIX・構成銘柄幅が弱い。"
       },
       "market_reaction": {
-        "date": "2026-12-15",
-        "text": "日経225は76上昇・146下落、テクノロジー寄与悪化。"
+        "date": "2026-12-16",
+        "text": "日経の下げは小さいが下落銘柄が多数。"
       },
-      "current_view": "短観改善だけで反発持続とは見ず、日銀前の金利・円反応を待つ。",
-      "japan_impact": "銀行・不動産・輸出・高PERの分岐を確認。",
-      "counter_evidence": "TOPIXの下落率は日経に近く、全面的なテクノロジー単独下落ではない。",
+      "current_view": "日銀会合前に大型成長と市場全体が分岐。",
+      "japan_impact": "半導体追随だけでなく銀行・素材・消費の広がりを確認。",
+      "counter_evidence": "テクノロジー・情報通信はプラス寄与。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -1390,7 +1425,8 @@
         "dec14-tankan-result",
         "dec14-boj-fx",
         "dec14-nikkei",
-        "dec15-nikkei"
+        "dec15-nikkei",
+        "dec16-nikkei"
       ]
     }
   ],
@@ -1859,6 +1895,27 @@
       "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/"
     },
     {
+      "id": "dec16-retail",
+      "title": "Advance Monthly Sales for Retail and Food Services",
+      "publisher": "U.S. Census Bureau",
+      "published_at": "2026-12-16",
+      "url": "https://www.census.gov/retail/sales.html?release=CB26-203"
+    },
+    {
+      "id": "dec16-industrial-production",
+      "title": "Industrial Production and Capacity Utilization",
+      "publisher": "Federal Reserve Board",
+      "published_at": "2026-12-16",
+      "url": "https://www.federalreserve.gov/releases/g17/20261216/default.htm"
+    },
+    {
+      "id": "dec16-us-close",
+      "title": "US stocks rally, powered by tech shares",
+      "publisher": "Reuters",
+      "published_at": "2026-12-16",
+      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -2109,6 +2166,13 @@
       "publisher": "Nikkei Indexes",
       "published_at": "2026-12-11",
       "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261211&idx=nk225"
+    },
+    {
+      "id": "dec16-micron-apple",
+      "title": "Micron and Apple Expand Partnership with American-made Memory",
+      "publisher": "Micron Technology",
+      "published_at": "2026-12-16",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
     },
     {
       "id": "boj-apr28",
@@ -2438,6 +2502,13 @@
       "publisher": "Nikkei Indexes",
       "published_at": "2026-12-15",
       "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12152026&idx=nk225"
+    },
+    {
+      "id": "dec16-nikkei",
+      "title": "日経平均日次サマリー 2026年12月16日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-16",
+      "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12162026&idx=nk225"
     }
   ]
 }

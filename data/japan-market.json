@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16 19:14:19 JST",
+  "updated_at": "2026-12-17T06:45:00+09:00",
   "market_date": "2026-12-16",
   "data_phase": "データ異常・検証保留",
   "data_state": {
-    "kind": "data_error",
-    "label": "データ異常",
-    "message": "取得日の不一致により、2026-12-16の整合済み保存データを表示"
+    "kind": "normal",
+    "label": "通常取引日",
+    "message": "2026-12-16の17業種・34銘柄を基準日整合済みで表示"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1033,17 +1033,39 @@
   "scenario_review": {
     "market_date": "2026-12-16",
     "title": "昨日のシナリオ検証 → 今日への修正",
-    "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "判定保留",
-    "checks": [],
-    "previous_condition": "前回レポートに明示された条件なし",
-    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "日付不一致のため比較しません",
-    "unexpected_gap": "比較対象なし",
-    "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "データ整合後に再検証",
-    "today_watch": [],
-    "note": "取得日の不一致により、2026-12-16の整合済み保存データを表示"
+    "basis": "前回の広い下落波及警戒をTOPIX-17業種ETFの12月16日実績と照合",
+    "status": "確認済み・見方を修正",
+    "checks": [
+      {
+        "sector": "電機・精密",
+        "result": "-0.77%でTOPIX連動ETF-1.13%を0.36pt上回るが、市場並みの範囲"
+      },
+      {
+        "sector": "機械",
+        "result": "-0.33%でTOPIX連動ETFを0.80pt上回る"
+      },
+      {
+        "sector": "銀行",
+        "result": "-1.15%でTOPIX連動ETFとほぼ同程度"
+      },
+      {
+        "sector": "素材・化学",
+        "result": "-1.16%でTOPIX連動ETFとほぼ同程度"
+      }
+    ],
+    "previous_condition": "米株全面安の日本への波及と、国内大型成長株の相対耐性",
+    "condition_result": "日経平均の下落は小幅だった一方、17業種ETFは1上昇・16下落。広い弱さは確認したが、電機・精密と機械は相対的に耐えた。",
+    "market_reaction": "日経-0.28%、TOPIX-0.99%。17業種ETFは鉄鋼・非鉄のみ上昇。",
+    "unexpected_gap": "ソフトバンクグループ+7.23%など指数寄与の強さと、TOPIX・業種幅の弱さが分岐。",
+    "gap_reason": "個別大型成長株の寄与と広い業種下落が併存。業種ETFだけで原因は断定しない。",
+    "revision": "広い下落波及警戒から、米半導体反発の日本伝達とTOPIX・業種幅の分岐確認へ修正。",
+    "today_watch": [
+      "電機・精密のTOPIX比",
+      "値上がり業種数",
+      "銀行・素材の追随",
+      "日銀後の円・国内金利"
+    ],
+    "note": "17業種ETF・限定34銘柄は12月16日で整合済み。全上場銘柄Breadthではありません。"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1056,8 +1078,14 @@
       "stock_market_date": "2026-12-16",
       "benchmark_market_date": null,
       "aligned": true,
-      "benchmark_aligned": false
-    }
+      "benchmark_aligned": true,
+      "report_target_market_date": "2026-12-16"
+    },
+    "publication_status": "PASS",
+    "limitations": [
+      "17業種はTOPIX-17業種ETF、個別株は限定34銘柄。日本市場全体の騰落銘柄数ではない。",
+      "公式日経平均・TOPIXと日経225構成銘柄幅はreport.jsonで別途確認済み。"
+    ]
   },
   "market_regime": {
     "headline": "方向感は限定的",

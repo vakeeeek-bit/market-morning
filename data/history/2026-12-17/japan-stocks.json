@@ -1,0 +1,164 @@
+{
+  "report_date": "2026-12-17",
+  "target_market_date": "2026-12-16",
+  "updated_at": "2026-12-17T06:45:00+09:00",
+  "report_type": "daily",
+  "japan_quick_view": {
+    "headline": "米半導体急反発を受け、日本の電機・精密と市場幅の分岐を確認",
+    "summary": "日本16日は日経平均の下落が小さかった一方、TOPIXは約1%安、日経225も171銘柄下落で内部は弱かった。その後の米国はSOX+5.99%・NASDAQ100+2.04%と半導体主導で反発したが、米11業種は8上昇・3下落で、NYSE騰落は拮抗した。17日の日本株は半導体の追随だけでなく、TOPIX・値上がり業種数・銀行・素材への広がりを確認する。",
+    "top_materials": [
+      "日本16日は日経平均58,033.11円（-0.28%）、TOPIX3,748.34（-0.99%）。日経225は52上昇・171下落・2変わらず。テクノロジーと情報通信の指数寄与はプラスだった一方、消費財・素材・資本財が押し下げ、TOPIXの下落が大きかった。",
+      "米16日はS&P500 6,974.08（+1.17%）、NASDAQ総合23,448.50（+1.48%）、NASDAQ100 26,252.68（+2.04%）、SOX9,369.93（+5.99%）、ダウ47,916.42（+0.43%）、Russell2000 2,606.77（+0.82%）、VIX23.77（-6.42%）。前日の全面安から半導体主導で反発した。",
+      "米11業種ETFは8上昇・3下落。情報技術+2.99%が突出し、コミュニケーション+0.73%、金融+0.68%。一般消費財-0.29%、生活必需品-0.20%、素材-0.13%は下落し、NYSE騰落は1対1、NASDAQは1.19対1にとどまった。指数高ほど市場全体は強くない。",
+      "MicronとAppleは米国製メモリーで約85億ドルの契約を公表し、Micronは7.9%上昇。生産開始は2028年予定で、日本の半導体製造装置・材料には需要期待、メモリー競合には米国内供給網強化という両面を持つ。",
+      "米11月小売売上高は前月比ほぼ横ばい、鉱工業生産は-0.1%、製造業-0.2%、設備稼働率76.7%。半導体高と実体指標の鈍さが併存。17日ECB、17〜18日日銀、23日米GDP・PCEを次の確認点とする。"
+    ],
+    "individual_news_review": {
+      "status": "partial",
+      "story_count": 0,
+      "scope": "確認済み日本企業固有材料は0件。未調査や取得不能を「材料なし」とは扱わない"
+    },
+    "total_story_count": 0,
+    "top_stories": []
+  },
+  "top_stories": [],
+  "important_stories": [],
+  "other_stories": [],
+  "data_quality": {
+    "overall": "QUALIFIED",
+    "missing": [
+      "米2年・10年、DXY・FX・商品・暗号資産は12月15日で株式12月16日より1営業日古い。同時因果から除外。",
+      "Gold・Silver・Copper・WTI・Brentは限月不明で、在庫・限月依存の断定から除外。",
+      "日本17業種・34銘柄は12月16日17/17・34/34を取得済み。ただしETF・限定34銘柄であり、日本市場全体Breadthとは扱わない。",
+      "国内全適時開示、評価変更、通商・制裁の全件確認は未完了。未調査を「材料なし」「変更なし」としない。",
+      "Project正本4文書はGoogle Drive検索で取得できず、会話内Project Instructionsと現行mainを適用。"
+    ],
+    "differences": [
+      "前回はPPI鈍化・Oracle高でも米全面安。本日はMicron・Apple契約を直接材料にSOX・NASDAQ100が急反発したが、日本の内部弱さと米Breadthの限定性は残る。"
+    ],
+    "excluded": [
+      "12月16日株式と12月15日米金利・FX・商品の同時因果",
+      "限月不明の商品・在庫断定",
+      "未確認の半導体輸出政策・全開示・評価変更・通商・制裁"
+    ],
+    "cautions": [
+      "日経225の52対171は構成銘柄幅で、日本市場全体Breadthではない。",
+      "日本17業種はTOPIX-17業種ETF、個別は限定34銘柄であり、全上場銘柄Breadthではない。",
+      "TOPIX欄のmarket.json自動値は1306 ETF参考値で、本文は公式TOPIX終値を使用。",
+      "半導体契約・小売・生産と株価の同時発生を単一因果としない。"
+    ]
+  },
+  "analyst_rating_changes": {
+    "headline": "公開可能な評価変更は掲載せず",
+    "coverage_status": "十分調査したが取得不能",
+    "items": [],
+    "source_review": [
+      {
+        "name": "株探 公開ニュース",
+        "url": "https://kabutan.jp/news/",
+        "result": "公開範囲を確認したが証券会社原文・全件の網羅性を担保できず不掲載。",
+        "coverage": "無料公開範囲のみ。証券会社原文・全件は未確認。",
+        "freshness": "当日確認状況をJSONに記録",
+        "automation": "契約API未導入",
+        "rights": "確認できた事実だけを掲載"
+      }
+    ],
+    "summary": "証券会社原文と全件網羅性を確認できず、未確認を変更なしとせず除外。"
+  },
+  "sector_implications": [
+    {
+      "sector": "電機・精密",
+      "view": "米SOX+5.99%、Micron+7.9%が追い風候補。日本16日はテクノロジー寄与がプラスでも市場幅は弱い。",
+      "change_condition": "電機・精密がTOPIXを上回り、寄り後も維持すれば追い風確認。"
+    },
+    {
+      "sector": "銀行・金融",
+      "view": "米XLF+0.68%は上昇したが技術株に劣後。日銀会合前の国内金利・円と同時確認。",
+      "change_condition": "銀行がTOPIXを上回れば市場幅改善と評価。"
+    },
+    {
+      "sector": "素材・商社・機械",
+      "view": "米素材ETFは下落、米生産も弱い一方、半導体設備需要は個別追い風。",
+      "change_condition": "該当業種がTOPIXを上回れば需要鈍化懸念を弱める。"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "ベース",
+      "conditions": "米半導体高を受け電機・精密は反発するが、日銀前でTOPIX全体への広がりは限定。",
+      "impact_on_japan": "日経優位、半導体・装置が相対優位。銀行・素材・消費関連の追随を確認。",
+      "strong_sectors": [
+        "電機・精密",
+        "機械",
+        "情報通信"
+      ],
+      "weak_sectors": [
+        "素材・化学",
+        "小売・消費"
+      ],
+      "invalidation": "値上がり業種が過半となり、銀行・素材もTOPIXを上回る。"
+    },
+    {
+      "name": "上振れ",
+      "conditions": "SOX高が日本半導体へ広がり、円・国内金利が安定、TOPIXとBreadthも改善。",
+      "impact_on_japan": "電機・精密、機械、情報通信に加え金融・景気敏感へ上昇が広がる。",
+      "strong_sectors": [
+        "電機・精密",
+        "機械",
+        "銀行",
+        "情報通信"
+      ],
+      "weak_sectors": [],
+      "invalidation": "電機・精密の失速、TOPIX劣後、値下がり業種が過半。"
+    },
+    {
+      "name": "下振れ",
+      "conditions": "半導体高が寄り付き後に失速し、日銀前の円高または国内金利上昇、弱い実体指標が意識される。",
+      "impact_on_japan": "高PERと景気敏感が同時に下落し、日本16日の内部弱さが継続。",
+      "strong_sectors": [
+        "医薬品",
+        "食品"
+      ],
+      "weak_sectors": [
+        "電機・精密",
+        "素材・化学",
+        "機械",
+        "不動産"
+      ],
+      "invalidation": "SOX高を引き継ぎ、TOPIXと値上がり業種数が改善。"
+    }
+  ],
+  "monitoring_points": [
+    {
+      "point": "米半導体高の日本伝達",
+      "watch": "電機・精密、機械、日経対TOPIX",
+      "change_condition": "電機・精密がTOPIXを上回れば追い風確認。寄り後失速なら弱く見る。"
+    },
+    {
+      "point": "市場全体への広がり",
+      "watch": "17業種Breadth、銀行、素材、一般消費",
+      "change_condition": "値上がり業種が過半、銀行・素材もTOPIXを上回れば半導体限定評価を修正。"
+    },
+    {
+      "point": "実体指標の鈍さ",
+      "watch": "機械・素材・輸出、米金利・USD/JPY",
+      "change_condition": "景気敏感が劣後し続ければ需要鈍化懸念を強める。"
+    },
+    {
+      "point": "政策イベント",
+      "watch": "ECB 17日、日銀17〜18日、米GDP・PCE 23日",
+      "change_condition": "結果公表前は決定を先取りせず、公表後の金利・円・業種反応で更新。"
+    }
+  ],
+  "source_notes": [
+    "Nikkei Indexes: https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261211&idx=nk225",
+    "AP: https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+    "Reuters: https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+    "Bank of Japan: https://www.boj.or.jp/about/calendar/index.htm"
+  ],
+  "publication_policy": {
+    "status": "QUALIFIED",
+    "updated_at": "2026-12-17T06:45:00+09:00",
+    "note": "異時点金利・FX・商品、限月不明商品、非網羅材料に依存する主張を除外し、確認済み単位を注記付きで公開。日本17業種・34銘柄は12月16日取得済み。品質基準は緩和しない。"
+  }
+}

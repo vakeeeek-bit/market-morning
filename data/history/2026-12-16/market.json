@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:31:49",
+  "updated_at": "2026-12-16 18:52:47",
   "timezone": "Asia/Tokyo",
   "source": "Yahoo Finance via yfinance for market closes; FRED DGS2/DGS10 for US Treasury yields",
   "notes": {
@@ -83,12 +83,12 @@
       "name": "日経225",
       "ticker": "^N225",
       "price": 58033.1094,
-      "previous": 58198.21,
-      "change": -165.1006,
-      "change_pct": -0.28,
+      "previous": 58683.5586,
+      "change": -650.4492,
+      "change_pct": -1.11,
       "status": "取得成功",
       "market_date": "2026-12-16",
-      "previous_market_date": "2026-12-15"
+      "previous_market_date": "2026-12-14"
     },
     "topix": {
       "name": "TOPIX参考（1306 ETF）",
@@ -286,7 +286,8 @@
       "change_pct": 1.31,
       "status": "取得成功",
       "market_date": "2026-12-15",
-      "previous_market_date": "2026-12-14"
+      "previous_market_date": "2026-12-14",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "silver": {
       "name": "Silver",
@@ -297,7 +298,8 @@
       "change_pct": 2.89,
       "status": "取得成功",
       "market_date": "2026-12-15",
-      "previous_market_date": "2026-12-14"
+      "previous_market_date": "2026-12-14",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "copper": {
       "name": "Copper",
@@ -308,7 +310,8 @@
       "change_pct": 0.16,
       "status": "取得成功",
       "market_date": "2026-12-15",
-      "previous_market_date": "2026-12-14"
+      "previous_market_date": "2026-12-14",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "wti": {
       "name": "WTI",
@@ -319,7 +322,8 @@
       "change_pct": -1.86,
       "status": "取得成功",
       "market_date": "2026-12-15",
-      "previous_market_date": "2026-12-14"
+      "previous_market_date": "2026-12-14",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "brent": {
       "name": "Brent",
@@ -330,7 +334,8 @@
       "change_pct": -1.9,
       "status": "取得成功",
       "market_date": "2026-12-15",
-      "previous_market_date": "2026-12-14"
+      "previous_market_date": "2026-12-14",
+      "stability_note": "同一市場日の再取得値が変化したため、検証済みスナップショットを維持"
     },
     "btc": {
       "name": "BTC",

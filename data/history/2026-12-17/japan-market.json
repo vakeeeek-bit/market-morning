@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16 19:14:19 JST",
+  "updated_at": "2026-12-17 10:50:00 JST",
   "market_date": "2026-12-16",
-  "data_phase": "データ異常・検証保留",
+  "data_phase": "前営業日終値（本日取引中）",
   "data_state": {
-    "kind": "data_error",
-    "label": "データ異常",
-    "message": "取得日の不一致により、2026-12-16の整合済み保存データを表示"
+    "kind": "normal",
+    "label": "通常取引日",
+    "message": "取引日データを正常取得"
   },
   "source": "Yahoo Finance via yfinance（1回の一括取得）",
   "scope": "市場・セクター評価は指数連動ETFとTOPIX-17業種ETFを使用。主要監視34銘柄は銘柄ランキングだけに使用",
@@ -1034,16 +1034,16 @@
     "market_date": "2026-12-16",
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "判定保留",
+    "status": "大引け待ち",
     "checks": [],
     "previous_condition": "前回レポートに明示された条件なし",
-    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "日付不一致のため比較しません",
-    "unexpected_gap": "比較対象なし",
+    "condition_result": "表示中の業種実績は前営業日の終値です",
+    "market_reaction": "本日の終値はまだ取得していません",
+    "unexpected_gap": "当日終値が揃ってから比較します",
     "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "データ整合後に再検証",
+    "revision": "大引け後に注目業種と市場全体の相対順位を確認",
     "today_watch": [],
-    "note": "取得日の不一致により、2026-12-16の整合済み保存データを表示"
+    "note": "前営業日の実績を本日シナリオの結果として採点しません。"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1052,11 +1052,12 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-16",
+      "report_target_market_date": "2026-12-16",
       "sector_market_date": "2026-12-16",
       "stock_market_date": "2026-12-16",
-      "benchmark_market_date": null,
+      "benchmark_market_date": "2026-12-16",
       "aligned": true,
-      "benchmark_aligned": false
+      "benchmark_aligned": true
     }
   },
   "market_regime": {
@@ -1080,33 +1081,33 @@
     "dimensions": [
       {
         "axis": "大型株/小型株",
-        "label": "拮抗",
-        "result": "拮抗",
+        "label": "大型株優位",
+        "result": "大型株優位",
         "status": "estimated",
         "left_label": "大型株",
         "right_label": "小型株",
-        "left_value": -1.15,
-        "right_value": -0.97,
-        "spread_pt": -0.18,
-        "detail": "大型株 -1.15% ／ 小型株 -0.97%",
-        "reason": "相対騰落：大型株 -1.15%／小型株 -0.97%（差 -0.18pt）",
+        "left_value": 1.17,
+        "right_value": 0.82,
+        "spread_pt": 0.35,
+        "detail": "大型株 +1.17% ／ 小型株 +0.82%",
+        "reason": "相対騰落：大型株 +1.17%／小型株 +0.82%（差 +0.35pt）",
         "basis": "S&P500とRussell2000の同日騰落率比較",
-        "market_date": "2026-12-14"
+        "market_date": "2026-12-16"
       },
       {
         "axis": "グロース/バリュー（代理）",
-        "label": "ダウ型優位",
-        "result": "ダウ型優位",
+        "label": "大型ハイテク優位",
+        "result": "大型ハイテク優位",
         "status": "estimated",
         "left_label": "大型ハイテク",
         "right_label": "ダウ型",
-        "left_value": -1.37,
-        "right_value": -1.01,
-        "spread_pt": -0.36,
-        "detail": "大型ハイテク -1.37% ／ ダウ型 -1.01%",
-        "reason": "相対騰落：大型ハイテク -1.37%／ダウ型 -1.01%（差 -0.36pt）",
+        "left_value": 2.04,
+        "right_value": 0.43,
+        "spread_pt": 1.61,
+        "detail": "大型ハイテク +2.04% ／ ダウ型 +0.43%",
+        "reason": "相対騰落：大型ハイテク +2.04%／ダウ型 +0.43%（差 +1.61pt）",
         "basis": "NASDAQ100とNYダウの同日騰落率による代理比較",
-        "market_date": "2026-12-14"
+        "market_date": "2026-12-16"
       },
       {
         "axis": "景気敏感/ディフェンシブ",
@@ -1115,43 +1116,35 @@
         "status": "estimated",
         "left_label": "景気敏感",
         "right_label": "ディフェンシブ",
-        "left_value": -0.85,
-        "right_value": -0.01,
-        "spread_pt": -0.84,
-        "detail": "景気敏感 -0.85% ／ ディフェンシブ -0.01%",
-        "reason": "相対騰落：景気敏感 -0.85%／ディフェンシブ -0.01%（差 -0.84pt）",
+        "left_value": -1.8,
+        "right_value": -1.11,
+        "spread_pt": -0.69,
+        "detail": "景気敏感 -1.80% ／ ディフェンシブ -1.11%",
+        "reason": "相対騰落：景気敏感 -1.80%／ディフェンシブ -1.11%（差 -0.69pt）",
         "basis": "米Sector SPDR ETFの同日平均騰落率比較",
-        "market_date": "2026-12-14"
+        "market_date": "2026-12-15"
       },
       {
         "axis": "半導体/市場全体",
-        "label": "市場全体優位",
-        "result": "市場全体優位",
+        "label": "半導体優位",
+        "result": "半導体優位",
         "status": "estimated",
         "left_label": "半導体",
         "right_label": "市場全体",
-        "left_value": -3.07,
-        "right_value": -1.15,
-        "spread_pt": -1.92,
-        "detail": "半導体 -3.07% ／ 市場全体 -1.15%",
-        "reason": "相対騰落：半導体 -3.07%／市場全体 -1.15%（差 -1.92pt）",
+        "left_value": 5.99,
+        "right_value": 1.17,
+        "spread_pt": 4.82,
+        "detail": "半導体 +5.99% ／ 市場全体 +1.17%",
+        "reason": "相対騰落：半導体 +5.99%／市場全体 +1.17%（差 +4.82pt）",
         "basis": "SOXとS&P500の同日騰落率比較",
-        "market_date": "2026-12-14"
+        "market_date": "2026-12-16"
       },
       {
         "axis": "金融/市場全体",
-        "label": "拮抗",
-        "result": "拮抗",
-        "status": "estimated",
-        "left_label": "金融",
-        "right_label": "市場全体",
-        "left_value": -1.2,
-        "right_value": -1.15,
-        "spread_pt": -0.05,
-        "detail": "金融 -1.20% ／ 市場全体 -1.15%",
-        "reason": "相対騰落：金融 -1.20%／市場全体 -1.15%（差 -0.05pt）",
-        "basis": "XLFとS&P500の同日騰落率比較",
-        "market_date": "2026-12-14"
+        "label": "判定対象外",
+        "status": "unavailable",
+        "reason": "基準日不一致（2026-12-15 / 2026-12-16）のため比較しない",
+        "basis": "XLFとS&P500の同日騰落率比較"
       }
     ],
     "method_note": "冒頭の市場方向は日経平均・TOPIX連動ETFの同日騰落だけで判定します。詳細軸は確認済みの同日米指数・業種ETFによる相対比較で、投資主体別フローではありません。34銘柄を市場全体の広がりには使用しません。"
@@ -1160,17 +1153,17 @@
     {
       "driver": "米国半導体株",
       "category": "海外株",
-      "assessment": "向かい風",
+      "assessment": "追い風",
       "status": "observed",
-      "market_value": 8886.0801,
-      "change_pct": -3.07,
+      "market_value": 9369.9297,
+      "change_pct": 5.99,
       "transmission_path": "国内半導体関連の投資家心理に波及",
-      "reason": "PHLX半導体株指数（SOX） 8886.0801、前日比 -3.07%（2026-12-14）→ 国内半導体関連の投資家心理に波及",
+      "reason": "PHLX半導体株指数（SOX） 9369.9297、前日比 +5.99%（2026-12-16）→ 国内半導体関連の投資家心理に波及",
       "affected_sectors": [
         "電機・精密",
         "機械"
       ],
-      "market_date": "2026-12-14",
+      "market_date": "2026-12-16",
       "selection_factors": {
         "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 3,
@@ -1186,16 +1179,16 @@
       "category": "為替",
       "assessment": "中立",
       "status": "observed",
-      "market_value": 161.762,
-      "change_pct": 0.22,
+      "market_value": 161.793,
+      "change_pct": 0.02,
       "transmission_path": "輸出採算と輸入コストが変化",
-      "reason": "USD/JPY 161.762、前日比 +0.22%（2026-12-15）→ 輸出採算と輸入コストが変化",
+      "reason": "USD/JPY 161.793、前日比 +0.02%（2026-12-16）→ 輸出採算と輸入コストが変化",
       "affected_sectors": [
         "自動車・輸送機",
         "機械",
         "小売"
       ],
-      "market_date": "2026-12-15",
+      "market_date": "2026-12-16",
       "selection_factors": {
         "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 3,
@@ -1211,16 +1204,16 @@
       "category": "金利",
       "assessment": "中立",
       "status": "observed",
-      "market_value": 4.86,
+      "market_value": 4.84,
       "change_pct": -0.41,
       "transmission_path": "高PER株の割引率と銀行収益期待が変化",
-      "reason": "米10年債利回り 4.86、前日比 -0.41%（2026-12-14）→ 高PER株の割引率と銀行収益期待が変化",
+      "reason": "米10年債利回り 4.84、前日比 -0.41%（2026-12-15）→ 高PER株の割引率と銀行収益期待が変化",
       "affected_sectors": [
         "電機・精密",
         "情報通信・サービス",
         "銀行"
       ],
-      "market_date": "2026-12-14",
+      "market_date": "2026-12-15",
       "selection_factors": {
         "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 3,
@@ -1234,23 +1227,23 @@
     {
       "driver": "米国大型ハイテク株",
       "category": "海外株",
-      "assessment": "向かい風",
+      "assessment": "追い風",
       "status": "observed",
-      "market_value": 25951.6309,
-      "change_pct": -1.37,
+      "market_value": 26252.6816,
+      "change_pct": 2.04,
       "transmission_path": "国内グロース株の投資家心理に波及",
-      "reason": "NASDAQ100 25951.6309、前日比 -1.37%（2026-12-14）→ 国内グロース株の投資家心理に波及",
+      "reason": "NASDAQ100 26252.6816、前日比 +2.04%（2026-12-16）→ 国内グロース株の投資家心理に波及",
       "affected_sectors": [
         "電機・精密",
         "情報通信・サービス"
       ],
-      "market_date": "2026-12-14",
+      "market_date": "2026-12-16",
       "selection_factors": {
         "日本株現物への織り込み": "同日または既反映の参考値",
         "日本株への波及範囲": 2,
         "影響業種数": 2,
         "ニュース重要度": 2,
-        "値動き": 2
+        "値動き": 3
       },
       "pricing_status": "同日または既反映の参考値",
       "change_condition": "米国ハイテク株が反転し、日本のグロース株が追随しなければ影響を弱く見る"
@@ -1809,11 +1802,11 @@
     "stance": "方向感は限定的",
     "reason": "日経平均型ETF -0.25%、TOPIX連動ETF -1.13%で値動きが小幅です",
     "tailwinds": [
-      "明確な追い風は確認できず"
+      "米国半導体株：追い風",
+      "米国大型ハイテク株：追い風"
     ],
     "headwinds": [
-      "米国半導体株：向かい風",
-      "米国大型ハイテク株：向かい風"
+      "明確な向かい風は確認できず"
     ],
     "focus_sectors": [
       "鉄鋼・非鉄",

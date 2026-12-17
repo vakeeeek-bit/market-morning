@@ -1,32 +1,32 @@
 {
-  "report_date": "2026-12-17",
-  "target_market_date": "2026-12-16",
-  "updated_at": "2026-12-17T06:45:00+09:00",
+  "report_date": "2026-12-18",
+  "target_market_date": "2026-12-17",
+  "updated_at": "2026-12-18T06:49:00+09:00",
   "publication_mode": "verified_news",
   "coverage_status": "partial",
-  "coverage_note": "一次資料・公式指数を実読できた5件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
-  "collected_at": "2026-12-17T06:45:00+09:00",
+  "coverage_note": "一次資料を実読できた5件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
+  "collected_at": "2026-12-18T06:49:00+09:00",
   "edition": "live",
   "articles": [
     {
-      "id": "dec16-nikkei",
-      "title": "日経平均58,033.11円、0.28%安",
-      "published_date": "2026-12-16",
+      "id": "dec17-nikkei",
+      "title": "日経平均59,765.96円、2.99%高",
+      "published_date": "2026-12-17",
       "publisher": "Nikkei Indexes",
-      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12162026&idx=nk225",
-      "fact": "日経平均は165.10円安。52銘柄上昇・171下落・2変わらず。",
-      "analysis": "TOPIXと併用し、指数寄与と市場幅の分岐を評価。",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261217&idx=nk225",
+      "fact": "日経平均は1,732.85円高。165銘柄上昇・58下落・2変わらず。",
+      "analysis": "TOPIX・17業種ETFと併用し、市場幅を評価。",
       "limitations": "日経225の銘柄幅を日本市場全体Breadthとしない。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-17T06:45:00+09:00",
+      "verified_at": "2026-12-18T06:49:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12162026&idx=nk225",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261217&idx=nk225",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "本文または公式表を実読。"
+          "evidence": "公式本文または表を実読。"
         },
         "facts_verified": {
           "status": "PASS",
@@ -47,138 +47,138 @@
       }
     },
     {
-      "id": "dec16-micron-apple",
-      "title": "MicronとAppleが米国製メモリーで約85億ドル契約",
-      "published_date": "2026-12-16",
-      "publisher": "Micron Technology / Apple",
-      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
-      "fact": "Apple向け5Gモデム用メモリーをMicron米Virginia工場で生産。直接的コミットメント約85億ドル、生産開始は2028年予定。",
-      "analysis": "日本の半導体装置・材料需要とメモリー競争への波及を監視。",
-      "limitations": "長期契約であり、短期売上・日本企業受注・市場全体への波及は未確認。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-17T06:45:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "本文または公式表を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "dec16-us-retail",
-      "title": "米11月小売売上高は前月比ほぼ横ばい",
-      "published_date": "2026-12-16",
-      "publisher": "U.S. Census Bureau",
-      "source_url": "https://www.census.gov/retail/sales.html?release=CB26-203",
-      "fact": "小売・飲食売上高は7487億ドル、前月比ほぼ横ばい、前年比+6.2%。",
-      "analysis": "名目需要は急減していないが、前月比の勢いは弱い。",
-      "limitations": "価格調整前であり、実質消費と同一ではない。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-17T06:45:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.census.gov/retail/sales.html?release=CB26-203",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "本文または公式表を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "dec16-us-ip",
-      "title": "米11月鉱工業生産は0.1%低下",
-      "published_date": "2026-12-16",
-      "publisher": "Federal Reserve Board",
-      "source_url": "https://www.federalreserve.gov/releases/g17/20261216/default.htm",
-      "fact": "鉱工業生産-0.1%、製造業-0.2%、設備稼働率76.7%。",
-      "analysis": "半導体株高と実体生産の鈍さを分離して評価。",
-      "limitations": "月次改定、業種差、株価への寄与率は未確認。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-17T06:45:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.federalreserve.gov/releases/g17/20261216/default.htm",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "本文または公式表を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "dec17-boj-schedule",
-      "title": "日銀会合は12月17〜18日",
+      "id": "dec17-micron-q1",
+      "title": "Micronが2027年度第1四半期の過去最高業績を発表",
       "published_date": "2026-12-17",
-      "publisher": "Bank of Japan",
-      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
-      "fact": "日銀金融政策決定会合は12月17〜18日予定。",
-      "analysis": "円・国内金利と銀行、不動産、輸出、高PER株の分岐を確認。",
-      "limitations": "決定内容・公表時刻・市場反応は未確認。",
+      "publisher": "Micron Technology",
+      "source_url": "https://micron.gcs-web.com/node/51311/pdf",
+      "fact": "売上高636.13億ドル、希薄化後EPS39.93ドル。次四半期売上高680億ドル±15億ドル、EPS43.50ドル±1.00ドル。",
+      "analysis": "AIメモリー需要は強いが、期待水準の高さを株価反応と分けて評価。",
+      "limitations": "日本企業の受注・利益波及は未確認。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-17T06:45:00+09:00",
+      "verified_at": "2026-12-18T06:49:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
+      "verification_url": "https://micron.gcs-web.com/node/51311/pdf",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "本文または公式表を実読。"
+          "evidence": "公式本文または表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec17-ecb",
+      "title": "ECBが3政策金利を25bp引き上げ",
+      "published_date": "2026-12-17",
+      "publisher": "European Central Bank",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "fact": "預金金利2.75%、主要リファイナンス2.90%、限界貸出3.15%。12月23日適用。",
+      "analysis": "エネルギー起点の物価上振れ抑制を優先する一方、成長下振れを認める。",
+      "limitations": "今後の利上げ経路は事前確約されていない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-18T06:49:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "公式本文または表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec17-us-import-prices",
+      "title": "米11月輸入物価は0.8%上昇",
+      "published_date": "2026-12-17",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/news.release/ximpim.htm",
+      "fact": "輸入物価は前月比+0.8%、前年比+9.7%。輸出物価は前月比-0.7%。",
+      "analysis": "非燃料輸入価格の上昇はインフレ警戒を残す。",
+      "limitations": "消費者物価への転嫁率と時期は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-18T06:49:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.bls.gov/news.release/ximpim.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "公式本文または表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "dec18-boj-schedule",
+      "title": "日銀は12月18日に金融政策声明を予定",
+      "published_date": "2026-12-18",
+      "publisher": "Bank of Japan",
+      "source_url": "https://www.boj.or.jp/en/about/calendar/",
+      "fact": "12月17〜18日の会合後、18日にStatement on Monetary Policyを公表予定。時刻未定。",
+      "analysis": "円・国内金利と銀行、不動産、輸出、高PER株の分岐を確認。",
+      "limitations": "6:49 JST時点で決定内容・公表時刻・市場反応は未確認。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-18T06:49:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.boj.or.jp/en/about/calendar/",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "公式本文または表を実読。"
         },
         "facts_verified": {
           "status": "PASS",

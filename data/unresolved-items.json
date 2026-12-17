@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T06:45:00+09:00",
-  "source_report_date": "2026-12-17",
+  "updated_at": "2026-12-18T06:49:00+09:00",
+  "source_report_date": "2026-12-18",
   "items": [
     {
       "id": "contracts",
@@ -992,16 +992,16 @@
     },
     {
       "id": "stale-cross-asset",
-      "missing": "12月16日の米2年・10年、DXY・FX・商品・暗号資産の同時終値と商品限月",
-      "impact": "クロスアセット因果と商品在庫・限月依存の断定不可",
-      "last_checked_at": "2026-12-17T06:45:00+09:00",
-      "next_action": "次回取得で同一市場日・限月を再確認",
+      "missing": "12月17日の公式米2年・10年終値とSilver、同時点のECB後USD/JPY",
+      "impact": "株式との同時因果と政策後のクロスアセット断定不可",
+      "last_checked_at": "2026-12-18T06:49:00+09:00",
+      "next_action": "次回取得で同一市場日・値種別を再確認",
       "status": "QUALIFIED",
       "attempts": [
         {
-          "method": "yfinance/FRED再取得と公式資料照合",
-          "result": "株式は12月16日、金利・FX・商品・暗号資産は12月15日",
-          "checked_at": "2026-12-17T06:45:00+09:00"
+          "method": "yfinance/FRED再取得、BOJ・Reuters・市場資料照合",
+          "result": "株式は12月17日、公式米金利・Silverは12月16日。円は17時値。",
+          "checked_at": "2026-12-18T06:49:00+09:00"
         }
       ],
       "affected_components": [
@@ -1009,8 +1009,8 @@
         "market"
       ],
       "excluded_claims": [
-        "同時点の金利・為替・商品因果",
-        "先物限月・在庫断定"
+        "同時点の金利・為替因果",
+        "Silverの12月17日反応"
       ],
       "excluded_from_publication": true
     },
@@ -1018,14 +1018,14 @@
       "id": "non-exhaustive-disclosures",
       "missing": "国内全適時開示・評価変更・通商・制裁の全件確認",
       "impact": "変更なし・材料なしの断定不可",
-      "last_checked_at": "2026-12-17T06:45:00+09:00",
+      "last_checked_at": "2026-12-18T06:49:00+09:00",
       "next_action": "次回も一次資料と公開範囲を再調査",
       "status": "QUALIFIED",
       "attempts": [
         {
           "method": "公式・公開情報横断確認",
           "result": "網羅性を保証できず非掲載",
-          "checked_at": "2026-12-17T06:45:00+09:00"
+          "checked_at": "2026-12-18T06:49:00+09:00"
         }
       ],
       "affected_components": [
@@ -1043,14 +1043,14 @@
       "id": "canonical-docs-unavailable",
       "missing": "Project正本4文書",
       "impact": "会話内Instructionsと現行mainを代替適用",
-      "last_checked_at": "2026-12-17T06:45:00+09:00",
+      "last_checked_at": "2026-12-18T06:49:00+09:00",
       "next_action": "次回Driveを再検索",
       "status": "QUALIFIED",
       "attempts": [
         {
           "method": "Google Drive完全名検索4件",
           "result": "該当ファイル0件",
-          "checked_at": "2026-12-17T06:45:00+09:00"
+          "checked_at": "2026-12-18T06:49:00+09:00"
         }
       ],
       "affected_components": [
@@ -1082,6 +1082,53 @@
       "excluded_claims": [
         "12月15日の17業種Breadth",
         "12月15日の34銘柄ランキング"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "boj-outcome-pending-20261218",
+      "missing": "日銀12月会合の決定内容・公表時刻・市場反応",
+      "impact": "銀行・不動産・輸出・高PERの確定方向を断定不可",
+      "last_checked_at": "2026-12-18T06:49:00+09:00",
+      "next_action": "声明・総裁会見と円・国内金利・株価を公表後確認",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "日銀公式公表予定・ニュース一覧確認",
+          "result": "12月18日公表予定、6:49 JST時点で未公表",
+          "checked_at": "2026-12-18T06:49:00+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report",
+        "japan_stocks"
+      ],
+      "excluded_claims": [
+        "利上げ・据え置きの先取り",
+        "政策後の業種方向"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "japan-retry-rate-limit-20261218",
+      "missing": "日本17業種・34銘柄の当朝再取得",
+      "impact": "新しい取得結果への更新不可。現行mainの12月17日整合済みデータを維持。",
+      "last_checked_at": "2026-12-18T06:49:00+09:00",
+      "next_action": "次回の独立取得で17/17・34/34を再確認",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "yfinance一括再取得",
+          "result": "rate limitでsector5/17・stock13/34。品質ゲートで既存値維持。",
+          "checked_at": "2026-12-18T06:49:00+09:00"
+        }
+      ],
+      "affected_components": [
+        "market",
+        "japan_stocks"
+      ],
+      "excluded_claims": [
+        "当朝の再取得成功"
       ],
       "excluded_from_publication": true
     }

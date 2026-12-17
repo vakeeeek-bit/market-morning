@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T06:45:00+09:00",
-  "report_date": "2026-12-17",
+  "updated_at": "2026-12-18T06:49:00+09:00",
+  "report_date": "2026-12-18",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-16",
+  "period_end": "2026-12-17",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-17",
+    "latest_report_date": "2026-12-18",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -357,6 +357,18 @@
             "dec16-industrial-production",
             "dec16-us-close"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "title": "ECB利上げ・強い輸入物価でも米株急反発",
+          "fact": "ECB+25bp、米輸入物価+0.8%、住宅着工-7.1%。",
+          "market_impact": "S&P500+3.19%、米金利上昇報道、EUR/USD下落。",
+          "source_ids": [
+            "dec17-ecb",
+            "dec17-us-import-prices",
+            "dec17-us-housing",
+            "dec17-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -364,16 +376,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-16",
-        "text": "小売横ばい・生産低下と株高が併存。"
+        "date": "2026-12-17",
+        "text": "インフレ材料と住宅弱含みが併存。"
       },
       "market_reaction": {
-        "date": "2026-12-16",
-        "text": "S&P500+1.17%、SOX+5.99%、VIX低下。"
+        "date": "2026-12-17",
+        "text": "米株は全面高、ユーロは下落。"
       },
-      "current_view": "景気全体の改善ではなく技術株主導。政策金利観測はECB・日銀後も確認。",
-      "japan_impact": "高PER追い風候補と、機械・素材の需要鈍化を分ける。",
-      "counter_evidence": "米3業種下落、Breadth限定。",
+      "current_view": "成長回復ではなく、政策・インフレ・買い戻しを分けて評価。",
+      "japan_impact": "銀行と高PER、不動産を日銀後の金利で分ける。",
+      "counter_evidence": "住宅着工・許可低下、ECB成長リスク下向き。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -443,7 +455,11 @@
         "dec14-oracle-q2",
         "dec16-retail",
         "dec16-industrial-production",
-        "dec16-us-close"
+        "dec16-us-close",
+        "dec17-ecb",
+        "dec17-us-import-prices",
+        "dec17-us-housing",
+        "dec17-us-close"
       ]
     },
     {
@@ -861,6 +877,16 @@
             "dec16-micron-apple",
             "dec16-us-close"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "title": "SOX急騰後、Micronは好決算でも時間外安",
+          "fact": "SOX+8.65%、Micron Q1過去最高・Q2強い見通し。",
+          "market_impact": "Micronは通常取引+7.2%後、時間外約5%安。",
+          "source_ids": [
+            "dec17-micron-q1",
+            "dec17-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -868,16 +894,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-16",
-        "text": "米国製メモリー契約で半導体需要期待が再評価。"
+        "date": "2026-12-17",
+        "text": "AIメモリー需要は強いが期待水準も高い。"
       },
       "market_reaction": {
-        "date": "2026-12-16",
-        "text": "Micron・SOX上昇、情報技術が11業種首位。"
+        "date": "2026-12-17",
+        "text": "SOX急騰、Micron時間外安。"
       },
-      "current_view": "AI・半導体は全面買いではなく、契約・実績が確認できる企業へ選別。",
-      "japan_impact": "日本装置・材料の追随とメモリー競争を同時確認。",
-      "counter_evidence": "生産開始は2028年、米市場Breadthは限定。",
+      "current_view": "AI・半導体は需要と株価織り込みを分けて選別。",
+      "japan_impact": "日本装置・材料の寄り後持続性を確認。",
+      "counter_evidence": "Micron時間外安、日銀結果未公表。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -951,7 +977,9 @@
         "dec14-oracle-q2",
         "dec15-us-close",
         "dec16-micron-apple",
-        "dec16-us-close"
+        "dec16-us-close",
+        "dec17-micron-q1",
+        "dec17-us-close"
       ]
     },
     {
@@ -1337,6 +1365,16 @@
           "source_ids": [
             "dec16-nikkei"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "title": "日本は市場幅改善、日銀結果待ち",
+          "fact": "日経+2.99%、TOPIX+1.80%、14/17業種上昇。",
+          "market_impact": "電機・精密+4.04%、銀行+2.00%。",
+          "source_ids": [
+            "dec17-nikkei",
+            "dec18-boj-schedule"
+          ]
         }
       ],
       "initial_view": {
@@ -1344,16 +1382,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-16",
-        "text": "日経よりTOPIX・構成銘柄幅が弱い。"
+        "date": "2026-12-17",
+        "text": "前日の市場幅限定から広い反発へ変化。"
       },
       "market_reaction": {
-        "date": "2026-12-16",
-        "text": "日経の下げは小さいが下落銘柄が多数。"
+        "date": "2026-12-17",
+        "text": "日経・TOPIX・銀行・半導体が上昇。"
       },
-      "current_view": "日銀会合前に大型成長と市場全体が分岐。",
-      "japan_impact": "半導体追随だけでなく銀行・素材・消費の広がりを確認。",
-      "counter_evidence": "テクノロジー・情報通信はプラス寄与。",
+      "current_view": "広い反発は確認したが、日銀後の円・金利で再評価。",
+      "japan_impact": "銀行対不動産・高PER、輸出を分ける。",
+      "counter_evidence": "自動車・運輸逆行安、日銀結果未公表。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -1426,7 +1464,9 @@
         "dec14-boj-fx",
         "dec14-nikkei",
         "dec15-nikkei",
-        "dec16-nikkei"
+        "dec16-nikkei",
+        "dec17-nikkei",
+        "dec18-boj-schedule"
       ]
     }
   ],
@@ -1916,6 +1956,34 @@
       "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
     },
     {
+      "id": "dec17-ecb",
+      "title": "ECB Monetary Policy Decisions",
+      "publisher": "European Central Bank",
+      "published_at": "2026-12-17",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "id": "dec17-us-import-prices",
+      "title": "U.S. Import and Export Price Indexes",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "published_at": "2026-12-17",
+      "url": "https://www.bls.gov/news.release/ximpim.htm"
+    },
+    {
+      "id": "dec17-us-housing",
+      "title": "Monthly New Residential Construction",
+      "publisher": "U.S. Census Bureau",
+      "published_at": "2026-12-17",
+      "url": "https://www.census.gov/construction/nrc/current/"
+    },
+    {
+      "id": "dec17-us-close",
+      "title": "Stocks surge, Nasdaq leaps more than 4%",
+      "publisher": "Reuters",
+      "published_at": "2026-12-17",
+      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -2173,6 +2241,13 @@
       "publisher": "Micron Technology",
       "published_at": "2026-12-16",
       "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+    },
+    {
+      "id": "dec17-micron-q1",
+      "title": "Micron Reports Record Fiscal Q1 2027 Results",
+      "publisher": "Micron Technology",
+      "published_at": "2026-12-17",
+      "url": "https://micron.gcs-web.com/node/51311/pdf"
     },
     {
       "id": "boj-apr28",
@@ -2509,6 +2584,20 @@
       "publisher": "Nikkei Indexes",
       "published_at": "2026-12-16",
       "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12162026&idx=nk225"
+    },
+    {
+      "id": "dec17-nikkei",
+      "title": "日経平均日次サマリー 2026年12月17日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-17",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261217&idx=nk225"
+    },
+    {
+      "id": "dec18-boj-schedule",
+      "title": "BOJ Release Schedule",
+      "publisher": "Bank of Japan",
+      "published_at": "2026-12-18",
+      "url": "https://www.boj.or.jp/en/about/calendar/"
     }
   ]
 }

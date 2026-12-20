@@ -2,7 +2,7 @@
   "version": "1.0",
   "timezone": "Asia/Tokyo",
   "window_days": 14,
-  "coverage_note": "公式日程で確認できた主要イベントのみ。市場予想・前回値を確認できない場合は未確認と表示する。",
+  "coverage_note": "12月21日時点の公式日程。市場予想・前回値を確認できない場合は未確認と表示する。",
   "events": [
     {
       "id": "boj-cspi-2026-10",
@@ -469,6 +469,76 @@
       "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
       "source_name": "Bank of Japan",
       "verified_on": "2026-12-07"
+    },
+    {
+      "id": "us-gdp-pce-20261223",
+      "event": "米GDP第3推計・11月PCE",
+      "start_at_jst": "2026-12-23T22:30:00+09:00",
+      "jst_time": "2026-12-23 22:30 JST",
+      "forecast": "未確認",
+      "previous": "未確認",
+      "focus": "成長・個人消費・インフレの同時確認",
+      "affected_markets": "米金利・ドル円・日本株",
+      "importance": "高",
+      "source_url": "https://www.bea.gov/news/schedule",
+      "source_name": "BEA",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "us-durable-20261223",
+      "event": "米11月耐久財受注",
+      "start_at_jst": "2026-12-23T22:30:00+09:00",
+      "jst_time": "2026-12-23 22:30 JST",
+      "forecast": "未確認",
+      "previous": "未確認",
+      "focus": "設備投資と製造業需要",
+      "affected_markets": "米金利・ドル円・機械",
+      "importance": "高",
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "source_name": "U.S. Census Bureau",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "us-home-sales-20261223",
+      "event": "米11月新築住宅販売",
+      "start_at_jst": "2026-12-24T00:00:00+09:00",
+      "jst_time": "2026-12-24 00:00 JST",
+      "forecast": "未確認",
+      "previous": "未確認",
+      "focus": "高金利下の住宅需要",
+      "affected_markets": "米金利・住宅関連・日本株",
+      "importance": "中",
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "source_name": "U.S. Census Bureau",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "tokyo-cpi-20261225",
+      "event": "東京都区部12月CPI",
+      "start_at_jst": "2026-12-25T08:30:00+09:00",
+      "jst_time": "2026-12-25 08:30 JST（時刻は暫定、要再確認）",
+      "forecast": "未確認",
+      "previous": "未確認",
+      "focus": "日銀利上げ後の国内物価基調",
+      "affected_markets": "円・日本国債・銀行・不動産",
+      "importance": "高",
+      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "source_name": "総務省統計局",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "us-advance-indicators-20261228",
+      "event": "米11月先行貿易・在庫",
+      "start_at_jst": "2026-12-28T22:30:00+09:00",
+      "jst_time": "2026-12-28 22:30 JST",
+      "forecast": "未確認",
+      "previous": "未確認",
+      "focus": "貿易と在庫のGDP寄与",
+      "affected_markets": "ドル・輸出株・景気敏感",
+      "importance": "中",
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "source_name": "U.S. Census Bureau",
+      "verified_on": "2026-12-21"
     }
   ]
 }

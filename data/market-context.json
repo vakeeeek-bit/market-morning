@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T06:49:00+09:00",
-  "report_date": "2026-12-18",
+  "updated_at": "2026-12-21T06:47:58+09:00",
+  "report_date": "2026-12-21",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-17",
+  "period_end": "2026-12-20",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-18",
+    "latest_report_date": "2026-12-21",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -369,6 +369,24 @@
             "dec17-us-housing",
             "dec17-us-close"
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "title": "日銀利上げ後も日米株は全面高",
+          "fact": "日銀は1.5%へ利上げ。日本17業種・米11業種は全て上昇。",
+          "market_impact": "円・国内金利は初動後に反転し、半導体は相対劣後。",
+          "source_ids": [
+            "dec18-boj-market"
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "title": "GDP・PCEの公表日程を再確認",
+          "fact": "GDP第3推計と11月PCEは12月23日8:30 ET公表予定。",
+          "market_impact": "実績公表前のため、金利・ドル・日本株への方向は未確定。",
+          "source_ids": [
+            "dec20-bea-schedule"
+          ]
         }
       ],
       "initial_view": {
@@ -376,16 +394,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-17",
-        "text": "インフレ材料と住宅弱含みが併存。"
+        "date": "2026-12-20",
+        "text": "12月23日のGDP第3推計・11月PCE日程を確認。"
       },
       "market_reaction": {
-        "date": "2026-12-17",
-        "text": "米株は全面高、ユーロは下落。"
+        "date": "2026-12-18",
+        "text": "日米株は全面高、円・国内金利は初動後に反転。"
       },
-      "current_view": "成長回復ではなく、政策・インフレ・買い戻しを分けて評価。",
-      "japan_impact": "銀行と高PER、不動産を日銀後の金利で分ける。",
-      "counter_evidence": "住宅着工・許可低下、ECB成長リスク下向き。",
+      "current_view": "政策変更自体より、円・金利・業種相対の実反応を優先。",
+      "japan_impact": "銀行・不動産・高PER・輸出を円と国内金利で選別。",
+      "counter_evidence": "円高と金利上昇は持続せず、半導体は相対劣後。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -459,7 +477,9 @@
         "dec17-ecb",
         "dec17-us-import-prices",
         "dec17-us-housing",
-        "dec17-us-close"
+        "dec17-us-close",
+        "dec18-boj-market",
+        "dec20-bea-schedule"
       ]
     },
     {
@@ -1982,6 +2002,20 @@
       "publisher": "Reuters",
       "published_at": "2026-12-17",
       "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+    },
+    {
+      "id": "dec18-boj-market",
+      "title": "BOJ decision and Dec-18 market reaction",
+      "publisher": "Bank of Japan / Reuters",
+      "published_at": "2026-12-18",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+    },
+    {
+      "id": "dec20-bea-schedule",
+      "title": "BEA release schedule",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "published_at": "2026-12-20",
+      "url": "https://www.bea.gov/news/schedule"
     },
     {
       "id": "ai-apr16",

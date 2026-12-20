@@ -1033,17 +1033,35 @@
   "scenario_review": {
     "market_date": "2026-12-18",
     "title": "昨日のシナリオ検証 → 今日への修正",
-    "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
-    "status": "対象なし",
-    "checks": [],
-    "previous_condition": "前回レポートに明示された条件なし",
-    "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
-    "market_reaction": "商社・卸売 +2.38% / エネルギー資源 +1.99% / 金融（銀行除く） +1.70%",
-    "unexpected_gap": "比較対象なし",
-    "gap_reason": "業種ETFの結果だけでは個別ニュースとの因果を分離できないため、理由は断定しません",
-    "revision": "修正対象なし",
-    "today_watch": [],
-    "note": "的中・外れを採点するものではありません。前回の見方と実績の差から、今日の監視点を修正します。"
+    "basis": "前回の半導体主導・日銀結果待ちを12月18日実績と照合",
+    "status": "確認済み・修正",
+    "checks": [
+      {
+        "sector": "市場幅",
+        "result": "17/17業種上昇"
+      },
+      {
+        "sector": "電機・精密",
+        "result": "+0.26%でTOPIX+0.74%を下回る"
+      },
+      {
+        "sector": "金融",
+        "result": "銀行+1.29%、金融（銀行除く）+1.70%"
+      }
+    ],
+    "previous_condition": "半導体高の持続と日銀後の円・金利を確認",
+    "condition_result": "全面高は維持したが半導体の相対主導は後退。日銀利上げ後の円・金利反応は一巡。",
+    "market_reaction": "日経+1.20%、TOPIX+0.74%、17業種全て上昇。",
+    "unexpected_gap": "SOX・Micron・日本電機が相対劣後。",
+    "gap_reason": "3日間の反発後の利益確定と企業固有材料が重なった可能性。単一原因は断定しない。",
+    "revision": "半導体主導から市場幅の持続性へ重点を移す。",
+    "today_watch": [
+      "17業種幅",
+      "電機・精密のTOPIX比",
+      "USD/JPY・国内金利",
+      "金融対不動産"
+    ],
+    "note": "的中・外れを採点せず、17業種ETF・限定34銘柄を全市場Breadthとは扱わない。"
   },
   "data_quality": {
     "sector_total": 17,
@@ -1052,7 +1070,7 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-18",
-      "report_target_market_date": "2026-12-17",
+      "report_target_market_date": "2026-12-18",
       "sector_market_date": "2026-12-18",
       "stock_market_date": "2026-12-18",
       "benchmark_market_date": "2026-12-18",
@@ -1807,19 +1825,21 @@
     }
   ],
   "morning_summary": {
-    "stance": "主要指数がそろって上昇",
-    "reason": "日経平均型ETF +1.16%、TOPIX連動ETF +0.90%",
+    "stance": "全面高の翌日、半導体の相対力と日銀後反応を確認",
+    "reason": "17業種全て上昇した一方、電機・精密はTOPIXに相対劣後。",
     "tailwinds": [
-      "米国半導体株：追い風",
-      "米国大型ハイテク株：追い風"
+      "米11業種全面高",
+      "商社・エネルギー・金融の相対強さ"
     ],
     "headwinds": [
-      "米10年金利：高PER株に向かい風"
+      "Micron-6.2%",
+      "SOX+0.14%"
     ],
     "focus_sectors": [
       "商社・卸売",
       "エネルギー資源",
-      "金融（銀行除く）"
+      "金融",
+      "電機・精密"
     ]
   },
   "methodology": {

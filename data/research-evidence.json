@@ -1,31 +1,31 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-18",
-  "target_market_date": "2026-12-17",
-  "updated_at": "2026-12-18T06:49:00+09:00",
-  "scope_note": "12月17日日米指数・米11業種ETF・市場Breadth、日本17業種ETF・限定34銘柄、Micron決算・時間外反応、ECB決定、米労働・輸入物価・住宅、日銀予定を確認。異時点金利・Silverと未公表政策結果を除外。",
+  "report_date": "2026-12-21",
+  "target_market_date": "2026-12-18",
+  "updated_at": "2026-12-21T06:47:58+09:00",
+  "scope_note": "12月18日日米指数・日米全業種幅、日銀決定と実市場反応、半導体相対劣後、Michigan、FRED同日金利、今後14日公式日程を確認。正本・商品限月・非網羅材料はQUALIFIED。",
   "research_coverage": {
     "status": "QUALIFIED",
     "directions": [
       {
         "id": "fixed_universe",
         "status": "PASS",
-        "evidence": "米主要6指数・VIX・11業種ETF、日本公式2指数・日経225幅・17業種ETF・限定34銘柄を12月17日で確認。"
+        "evidence": "米主要6指数・VIX・11業種、日本公式2指数・17業種ETF・限定34銘柄を確認。"
       },
       {
         "id": "cross_news",
-        "status": "QUALIFIED",
-        "evidence": "Nikkei、JPX、Micron、ECB、DOL、BLS、Census、BOJを実読。全開示・通商・制裁は非網羅。"
+        "status": "PASS",
+        "evidence": "BOJ、Michigan、BEA、Census、FRED、Reuters市場反応を横断確認。"
       },
       {
         "id": "reverse_from_anomalies",
         "status": "PASS",
-        "evidence": "日米の急反発、Micron時間外安、自動車・運輸逆行安、原油高から逆引き。"
+        "evidence": "全面高の中のSOX・Micron・日本電機相対劣後から逆引き。"
       },
       {
         "id": "previous_day_change",
         "status": "PASS",
-        "evidence": "市場幅限定想定から日本14/17業種・米11/11業種上昇へ変化。"
+        "evidence": "半導体主導・日銀結果待ちから、広い物色・決定後実反応へ修正。"
       }
     ],
     "items": [
@@ -34,7 +34,7 @@
         "label": "米国・日本の指数と市場内部",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "12月14日日米株、日本17/17業種34/34銘柄、米11業種、短観・為替・公式日程を確認。異時点項目を分離。",
+        "evidence": "12月18日日米市場、日銀決定、日本17/17業種・34/34銘柄、米11業種、公式日程を確認。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -439,7 +439,7 @@
         "label": "日本17業種・34銘柄",
         "tier": "Required",
         "status": "取得済",
-        "evidence": "12月11日日米終値、日本17業種34銘柄、米業種・Breadth・原油、公式日程を確認。異時点項目を分離。",
+        "evidence": "12月18日日米市場、日銀決定、日本17/17業種・34/34銘柄、米11業種、公式日程を確認。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -815,7 +815,7 @@
         "label": "政策・マクロ",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "12月11日日米終値、日本17業種34銘柄、米業種・Breadth・原油、公式日程を確認。異時点項目を分離。",
+        "evidence": "12月18日日米市場、日銀決定、日本17/17業種・34/34銘柄、米11業種、公式日程を確認。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -1191,7 +1191,7 @@
         "tier": "Required",
         "status": "十分調査したが取得不能",
         "evidence": "12月11日日米終値、日本17業種34銘柄、米業種・Breadth・原油、公式日程を確認。異時点項目を分離。",
-        "impact_if_unavailable": "評価変更に依存する個別株判断を除外。",
+        "impact_if_unavailable": "網羅的な変更なしとは断定せず、個別記事・評価変更を公開対象から除外。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -1531,7 +1531,7 @@
         "tier": "Required",
         "status": "十分調査したが取得不能",
         "evidence": "12月11日日米終値、日本17業種34銘柄、米業種・Breadth・原油、公式日程を確認。異時点項目を分離。",
-        "impact_if_unavailable": "企業固有材料に依存する個別株判断を除外。",
+        "impact_if_unavailable": "網羅的な変更なしとは断定せず、個別記事・評価変更を公開対象から除外。",
         "attempts": [
           {
             "method": "12月2日朝の一次資料・現行main・代替取得照合",
@@ -1871,176 +1871,179 @@
     "status": "QUALIFIED",
     "materials": [
       {
-        "headline": "日米で半導体主導の反発が広がる",
+        "headline": "日米の全面高と半導体相対劣後",
         "fact": {
-          "text": "日本17日は日経平均59,765.96円（+2.99%）、TOPIX3,815.97（+1.80%）。日経225は165上昇・58下落・2変わらず、17業種ETFは14上昇・3下落。電機・精密+4.04%、銀行+2.00%に対し、自動車・輸送機-0.63%、運輸・物流-0.31%。米17日はS&P500 7,196.60（+3.19%）、NASDAQ総合24,420.18（+4.14%）、NASDAQ100 27,406.29（+4.39%）、SOX10,180.03（+8.65%）、ダウ48,973.79（+2.21%）、Russell2000 2,667.86（+2.34%）、VIX20.38（-14.26%）。11業種ETFは全て上昇し、NYSE・NASDAQとも上昇銘柄が下落銘柄の約3倍。",
+          "text": "日本18日は日経平均60,482.35円（+1.20%）、TOPIX3,844.38（+0.74%）。17業種ETFは全て上昇し、商社・卸売+2.38%、エネルギー+1.99%、金融（銀行除く）+1.70%が上位。電機・精密は+0.26%でTOPIXを下回った。米18日はS&P500 7,301.33（+1.46%）、NASDAQ総合24,888.18（+1.92%）、ダウ49,574.63（+1.23%）。米11業種は全て上昇し、NYSEの上昇/下落比は2.62倍、NASDAQは1.69倍、VIXは17.39へ低下した。半導体は3日間では大幅反発を維持したが、18日のSOXは+0.14%にとどまり、Micronは-6.2%。日本の電機・精密も+0.26%で、前日までの半導体主導から市場全体・エネルギー等への広がりを確認する局面に移った。",
           "source_urls": [
-            "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261217&idx=nk225",
-            "https://www.jpx.co.jp/english/markets/indices/realvalues/",
-            "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+            "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261218&idx=nk225",
+            "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "日本は日経+2.99%、TOPIX+1.80%。米国はSOX+8.65%、S&P500+3.19%。",
+          "text": "日本17業種・米11業種は全て上昇したが、SOX・Micron・日本電機は相対劣後。",
           "assets_checked": [
             "日経平均",
             "TOPIX",
             "S&P500",
-            "NASDAQ100",
             "SOX",
-            "VIX"
+            "Micron"
           ]
         },
         "market_internals": {
-          "text": "日本14/17業種上昇、米11/11業種上昇。NYSE・NASDAQとも上昇銘柄が下落の約3倍。"
+          "text": "日本17業種・米11業種は全て上昇したが、SOX・Micron・日本電機は相対劣後。"
         },
         "market_pricing": {
           "status": "partially_priced"
         },
         "interpretation": {
-          "text": "買い戻しは指数寄与銘柄から市場幅へ拡大した。",
-          "evidence": "公式指数、業種ETF、Breadth報道。",
-          "uncertainty": "反発の持続期間と政策後反応は未確認。",
+          "text": "広い上昇と半導体の相対失速を同時に確認。",
+          "evidence": "一次資料・公式市場値・実際の複数資産反応を照合。",
+          "uncertainty": "材料別寄与と今後の持続性は未確定。",
           "confidence": "supported"
         },
         "japan_transmission": {
-          "economic_channel": "米半導体→日本電機・精密・機械→市場幅",
+          "economic_channel": "株式→リスク選好→日本の業種幅",
           "intermediate_reactions": [
-            "米16日SOX反発",
-            "日本17日14業種上昇",
-            "米17日全面高"
+            "日本17業種全て上昇",
+            "米11業種全て上昇",
+            "SOX+0.14%"
           ],
           "affected_sectors": [
-            "電機・精密",
-            "機械",
-            "銀行"
+            "商社・卸売",
+            "エネルギー資源",
+            "金融",
+            "電機・精密"
           ],
-          "pricing_in_japan": "日本17日終値は確認。米17日引け・時間外と日銀18日結果は日本18日未反映。",
-          "assessment": "追い風を確認したが18日は日銀と時間外反応を再評価。"
+          "pricing_in_japan": "日本18日終値で広い上昇と半導体相対劣後を確認。",
+          "assessment": "広い上昇と半導体の相対失速を同時に確認。"
         },
         "counter_evidence": [
-          "Micron時間外安",
-          "日本自動車・運輸逆行安"
+          "Micron-6.2%",
+          "NASDAQ新安値数が新高値数を上回る"
         ],
         "change_conditions": [
           "電機・精密のTOPIX比",
-          "値上がり業種数"
+          "17業種の上昇数"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "急反発と持続性を分離。"
+        "conflict_resolution": "決定・実績・市場反応・解釈を分離。"
       },
       {
-        "headline": "Micron好決算でも時間外安",
+        "headline": "日銀1.5%利上げと一方向でない市場反応",
         "fact": {
-          "text": "Micronは10〜12月期売上高636.13億ドル、希薄化後EPS39.93ドルとし、次四半期売上高を680億ドル±15億ドル、EPS43.50ドル±1.00ドルと予想。株価は通常取引で+7.2%後、時間外で約5%下落し、強い実績・見通しでも期待水準の高さが反証になった。",
+          "text": "日銀は無担保コール翌日物金利を1.5%程度へ引き上げることを7対2で決定し、12月21日から適用。日経平均は決定日も+1.20%で引け、円は一時1ドル160.82円まで上昇後161円台へ戻り、国内10年金利も高値から低下した。",
           "source_urls": [
-            "https://micron.gcs-web.com/node/51311/pdf"
+            "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "通常取引+7.2%後、時間外約5%安。",
+          "text": "円は一時上昇後に戻り、国内金利も高値から低下、日経は上昇。",
           "assets_checked": [
-            "Micron",
-            "SOX"
+            "USD/JPY",
+            "国内10年金利",
+            "日経平均"
           ]
         },
         "market_internals": {
-          "text": "SOXは通常取引で+8.65%だが、決算後のMicronは逆行。"
-        },
-        "market_pricing": {
-          "status": "unpriced"
-        },
-        "interpretation": {
-          "text": "需要の強さより市場期待がさらに高かった可能性を示す。",
-          "evidence": "会社一次資料と実際の株価反応。",
-          "uncertainty": "市場予想との詳細差、時間外の流動性、日本企業受注は未確認。",
-          "confidence": "supported"
-        },
-        "japan_transmission": {
-          "economic_channel": "Micron実績・見通し→メモリー期待→日本装置・材料",
-          "intermediate_reactions": [
-            "決算公表",
-            "時間外下落",
-            "日本18日に未反映"
-          ],
-          "affected_sectors": [
-            "電機・精密",
-            "機械",
-            "電子材料"
-          ],
-          "pricing_in_japan": "日本17日終値は確認。米17日引け・時間外と日銀18日結果は日本18日未反映。",
-          "assessment": "需要期待は維持するが全面追い風評価を弱める反証。"
-        },
-        "counter_evidence": [
-          "Q2見通しは市場予想を上回る",
-          "長期需要・米投資は継続"
-        ],
-        "change_conditions": [
-          "日本メモリー・装置株の寄り後相対騰落"
-        ],
-        "chronology_check": "PASS",
-        "conflict_resolution": "好決算と株価下落を同時に記載。"
-      },
-      {
-        "headline": "ECB利上げと米マクロの分岐",
-        "fact": {
-          "text": "ECBは3政策金利を25bp引き上げ、預金金利を2.75%とした。持続するエネルギーショックと物価上振れを理由にしたが、成長リスクは下向き、今後は会合ごとの判断。EUR/USDは12月17日の市場観測で約1.07、前日比-0.75%で、利上げだけでユーロ高とはならなかった。米新規失業保険申請は18.1万件へ低下、11月輸入物価は前月比+0.8%。一方、住宅着工は119.1万戸で前月比-7.1%、許可件数も-8.2%。労働・輸入物価の強さと住宅の弱さが併存し、日銀は18日に結果公表予定だが時刻・決定内容は未確認。",
-          "source_urls": [
-            "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-            "https://www.dol.gov/ui/data.pdf",
-            "https://www.bls.gov/news.release/ximpim.htm",
-            "https://www.census.gov/construction/nrc/current/"
-          ],
-          "verification_status": "PASS"
-        },
-        "observed_market_reaction": {
-          "text": "米株高、EUR/USD下落、米金利上昇報道。",
-          "assets_checked": [
-            "EUR/USD",
-            "米国株",
-            "米国債"
-          ]
-        },
-        "market_internals": {
-          "text": "米11業種は上昇したが、住宅着工・許可は低下。"
+          "text": "円は一時上昇後に戻り、国内金利も高値から低下、日経は上昇。"
         },
         "market_pricing": {
           "status": "partially_priced"
         },
         "interpretation": {
-          "text": "インフレ・労働の強さと住宅の弱さが併存し、政策金利と成長の両リスクが残る。",
-          "evidence": "ECB・DOL・BLS・Census一次資料。",
-          "uncertainty": "日銀結果と米12月17日公式金利終値は未確認。",
+          "text": "利上げ決定とタカ派的な市場反応を同一視しない。",
+          "evidence": "一次資料・公式市場値・実際の複数資産反応を照合。",
+          "uncertainty": "材料別寄与と今後の持続性は未確定。",
           "confidence": "supported"
         },
         "japan_transmission": {
-          "economic_channel": "世界金利→円・国内金利→銀行／不動産・高PER",
+          "economic_channel": "日銀→円・国内金利→銀行／不動産・高PER・輸出",
           "intermediate_reactions": [
-            "ECB利上げ",
-            "米輸入物価上昇",
-            "日銀結果待ち"
+            "政策金利1.5%",
+            "円一時160.82",
+            "国内10年2.72%後2.69%"
           ],
           "affected_sectors": [
             "銀行",
+            "金融",
             "不動産",
-            "電機・精密",
             "自動車・輸送機"
           ],
-          "pricing_in_japan": "日本17日終値は確認。米17日引け・時間外と日銀18日結果は日本18日未反映。",
-          "assessment": "方向は日銀結果と市場反応待ち。"
+          "pricing_in_japan": "決定日終値と政策後の円・金利初動を確認。",
+          "assessment": "利上げ決定とタカ派的な市場反応を同一視しない。"
         },
         "counter_evidence": [
-          "住宅着工・許可低下",
-          "ECB成長リスク下向き"
+          "円高が持続しなかった",
+          "株価は決定後も上昇"
         ],
         "change_conditions": [
-          "日銀声明",
-          "USD/JPY・国内金利"
+          "USD/JPY 160.82",
+          "国内10年再上昇",
+          "銀行対不動産"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "政策決定と市場方向を分離し、日銀結果を先取りしない。"
+        "conflict_resolution": "決定・実績・市場反応・解釈を分離。"
+      },
+      {
+        "headline": "米消費者心理改善と今週のPCE",
+        "fact": {
+          "text": "米12月消費者態度指数は56.4（11月51.5）、1年先インフレ予想3.5%（3.7%）、長期3.2%（3.3%）。改善は確認できるが不確実性は高い。12月23日22:30 JSTに米GDP第3推計・11月PCE・耐久財、24日0:00 JSTに新築住宅販売を予定。予想値は未確認。",
+          "source_urls": [
+            "https://www.sca.isr.umich.edu/",
+            "https://www.bea.gov/news/schedule"
+          ],
+          "verification_status": "PASS"
+        },
+        "observed_market_reaction": {
+          "text": "指数改善・物価予想低下と株高・金利上昇が併存。",
+          "assets_checked": [
+            "米国株",
+            "米2年金利",
+            "米10年金利"
+          ]
+        },
+        "market_internals": {
+          "text": "指数改善・物価予想低下と株高・金利上昇が併存。"
+        },
+        "market_pricing": {
+          "status": "partially_priced"
+        },
+        "interpretation": {
+          "text": "心理改善は消費支援候補だがPCE前の政策方向を確定しない。",
+          "evidence": "一次資料・公式市場値・実際の複数資産反応を照合。",
+          "uncertainty": "材料別寄与と今後の持続性は未確定。",
+          "confidence": "supported"
+        },
+        "japan_transmission": {
+          "economic_channel": "米消費・物価→米金利・ドル→日本輸出・高PER",
+          "intermediate_reactions": [
+            "Michigan 56.4",
+            "米2年4.81%",
+            "米10年4.99%"
+          ],
+          "affected_sectors": [
+            "自動車・輸送機",
+            "機械",
+            "情報通信",
+            "銀行"
+          ],
+          "pricing_in_japan": "12月18日市場反応を確認、12月23日PCEは未発表。",
+          "assessment": "心理改善は消費支援候補だがPCE前の政策方向を確定しない。"
+        },
+        "counter_evidence": [
+          "不確実性は高い",
+          "良好な時期を予想する回答は8%"
+        ],
+        "change_conditions": [
+          "PCE実績",
+          "米2年・10年反応",
+          "USD/JPY"
+        ],
+        "chronology_check": "PASS",
+        "conflict_resolution": "決定・実績・市場反応・解釈を分離。"
       }
     ],
     "template_degradation_audit": {
@@ -2051,33 +2054,31 @@
       "conflicting_materials_compared": true,
       "transmission_explained": true,
       "observable_change_conditions": true,
-      "comparison_note": "市場幅限定想定を上回る広い反発。ただしMicron時間外安、ECB利上げ、日銀未決定、住宅弱含みを反証として追加。"
+      "comparison_note": "半導体主導・日銀結果待ちから、広い物色・日銀決定後の実反応・半導体相対失速へ更新。"
     }
   },
   "counter_evidence_audit": {
     "status": "PASS",
     "conclusions": [
       {
-        "conclusion": "半導体高は日本に全面追い風",
+        "conclusion": "全面高は持続する",
         "checks": [
-          "SOX+8.65%",
-          "日本電機+4.04%",
-          "Micron時間外約5%安",
-          "日銀結果未公表"
+          "Micron-6.2%",
+          "NASDAQ新安値数126対新高値83",
+          "商品限月不明"
         ],
-        "weighing": "追い風は確認したが18日の持続性は未確認。",
-        "uncertainty": "日本18日の価格反応待ち。"
+        "weighing": "業種幅は強いが内部の弱点を残す。",
+        "uncertainty": "日本21日寄り後の幅は未確認。"
       },
       {
-        "conclusion": "全面高は景気改善を示す",
+        "conclusion": "日銀利上げは銀行全面追い風",
         "checks": [
-          "NYSE・NASDAQ Breadth改善",
-          "輸入物価+0.8%",
-          "住宅着工-7.1%",
-          "ECB成長リスク下向き"
+          "円高は持続せず",
+          "国内金利は高値から低下",
+          "不動産・高PERへの影響未確定"
         ],
-        "weighing": "買い戻しの広がりを景気全体の改善としない。",
-        "uncertainty": "GDP・PCE待ち。"
+        "weighing": "金利実反応と相対株価で選別。",
+        "uncertainty": "次回利上げ速度は未確定。"
       }
     ]
   },
@@ -2092,64 +2093,62 @@
     ],
     "relationships": [
       {
-        "combination": "日米半導体高・市場幅改善",
-        "explanation": "指数高とBreadth改善を別々に確認。",
+        "combination": "日銀利上げ・円・国内金利・日本株",
+        "explanation": "利上げ後も円高・金利上昇が持続せず株は上昇。決定と方向を分離。",
         "unresolved": false
       },
       {
-        "combination": "Micron好決算・時間外安",
-        "explanation": "強い事業実績と高い市場期待を分離。",
-        "unresolved": true,
-        "uncertainty": "日本18日の反応未確認。"
+        "combination": "日米全面高・半導体相対劣後",
+        "explanation": "市場幅改善とSOX・Micron・日本電機の鈍化が併存。",
+        "unresolved": false
       },
       {
-        "combination": "米株12月17日対米金利・Silver12月16日",
-        "explanation": "基準日が違うため同時因果から除外。",
+        "combination": "商品・暗号資産",
+        "explanation": "自動値は確認したが商品限月不明。結論から除外。",
         "unresolved": true,
-        "uncertainty": "同一基準日の確定値未取得。"
+        "uncertainty": "商品限月と在庫は未確認。"
       }
     ]
   },
   "previous_day_change": {
     "status": "PASS",
-    "prior_view": "米半導体高でも日本TOPIX・業種幅への広がりは限定と想定。",
+    "prior_view": "半導体主導の急反発、日銀結果待ち。",
     "new_events": [
-      "日本17日は日経+2.99%、14/17業種上昇",
-      "米17日はSOX+8.65%、11業種全面高",
-      "Micron好決算後の時間外は約5%安",
-      "ECB25bp利上げ、米輸入物価+0.8%、住宅着工-7.1%"
+      "日銀1.5%利上げ",
+      "日米全業種上昇",
+      "Micron-6.2%",
+      "Michigan改善"
     ],
     "changed": [
-      "日米の市場幅評価を改善へ変更",
-      "Micron時間外安を半導体の反証に追加",
-      "日銀後の円・国内金利を最優先へ"
+      "半導体主導から広い物色へ",
+      "日銀は結果待ちから実反応確認へ"
     ],
     "unchanged": [
-      "異時点金利・Silverの因果は除外",
-      "未公表日銀結果を先取りしない",
-      "17業種・限定34銘柄を全市場Breadthとしない"
+      "AI需要の中期背景",
+      "推測補完禁止",
+      "市場幅と因果の分離"
     ],
-    "japan_revision": "市場幅限定から広い反発へ修正し、政策後の分岐と半導体の持続性確認へ。"
+    "japan_revision": "全面高の持続と半導体相対力、円・国内金利の実反応を優先。"
   },
   "source_quality": {
     "status": "PASS",
     "checks": [
-      "Nikkei Indexes・JPXを実読",
-      "Micron決算資料を実読",
-      "ECB決定を実読",
-      "DOL・BLS・Censusを実読",
-      "BOJ公表予定を確認",
-      "Reutersで実際の米市場反応を照合"
+      "BOJ一次資料実読",
+      "Nikkei・JPX公式値",
+      "Michigan一次表",
+      "BEA・Census公式日程",
+      "FRED/H.15同日金利",
+      "Reutersで実市場反応照合"
     ]
   },
   "data_integrity": {
     "status": "QUALIFIED",
     "checks": [
-      "日米株・日本17業種ETF・限定34銘柄は12月17日",
-      "米2年・10年は12月16日同日のみで+19bp",
-      "USD/JPYは日銀17時公表値と明示",
-      "商品は値種別・限月を明示",
-      "Silver異時点・ETH二次データをQUALIFIED"
+      "日付・値種別を明記",
+      "米2年・10年は同一12月17日でスプレッド計算",
+      "商品限月不明を除外",
+      "再取得劣化時に既存完全データを保全",
+      "未確認予想値を推測しない"
     ]
   },
   "quality_gates": {
@@ -2165,43 +2164,71 @@
   },
   "publication_decision": {
     "status": "QUALIFIED",
-    "decided_at": "2026-12-18T06:49:00+09:00",
-    "summary": "問題項目と依存主張を除外し、確認済みAIレポート・市場・日本株・ニュースを注記付き公開。",
+    "decided_at": "2026-12-21T06:47:58+09:00",
+    "summary": "正本取得不能・商品限月・非網羅項目を除外し、確認済みAI・市場・日本株・ニュースを注記付き公開。",
     "components": {
       "ai_report": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-18T06:49:00+09:00",
-        "reason": "異時点金利・Silver、日銀結果待ち、非網羅材料を除外。"
+        "updated_at": "2026-12-21T06:47:58+09:00",
+        "reason": "正本取得不能、商品限月、非網羅材料を除外。"
       },
       "japan_stocks": {
         "status": "PASS",
-        "updated_at": "2026-12-18T06:49:00+09:00",
-        "reason": "公式指数・日経225幅・17業種ETF・限定34銘柄を12月17日で確認。"
+        "updated_at": "2026-12-21T06:47:58+09:00",
+        "reason": "公式指数・17業種ETF・限定34銘柄を12月18日で確認。"
       },
       "market": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-18T06:49:00+09:00",
-        "reason": "株式・主要クロスアセット更新。異時点系列は基準日付き維持。"
+        "updated_at": "2026-12-21T06:47:58+09:00",
+        "reason": "主要値を更新。商品限月不明は依存主張から除外。"
       },
       "news": {
         "status": "PASS",
-        "updated_at": "2026-12-18T06:49:00+09:00",
+        "updated_at": "2026-12-21T06:47:58+09:00",
         "reason": "一次資料実読5件のみ掲載。"
       }
     },
     "unresolved_items": [
       {
-        "id": "stale-cross-asset",
-        "missing": "12月17日の公式米2年・10年終値とSilver、同時点のECB後USD/JPY",
-        "impact": "株式との同時因果と政策後のクロスアセット断定不可",
-        "last_checked_at": "2026-12-18T06:49:00+09:00",
-        "next_action": "次回取得で同一市場日・値種別を再確認",
+        "id": "canonical-documents",
+        "missing": "Project正本4文書をGoogle Drive完全名検索で取得不能。",
+        "impact": "会話内Instructionsと現行mainを適用。差分見落としリスク。",
+        "last_checked_at": "2026-12-21T06:47:58+09:00",
+        "next_action": "次回もDriveで再検索。",
         "status": "QUALIFIED",
         "attempts": [
           {
-            "method": "yfinance/FRED再取得、BOJ・Reuters・市場資料照合",
-            "result": "株式は12月17日、公式米金利・Silverは12月16日。円は17時値。",
-            "checked_at": "2026-12-18T06:49:00+09:00"
+            "method": "Google Drive完全名検索",
+            "result": "4件とも0件。",
+            "source_urls": [
+              "https://drive.google.com/"
+            ],
+            "checked_at": "2026-12-21T06:47:58+09:00"
+          }
+        ],
+        "affected_components": [
+          "ai_report"
+        ],
+        "excluded_claims": [
+          "正本との完全一致"
+        ],
+        "excluded_from_publication": true
+      },
+      {
+        "id": "contracts",
+        "missing": "Gold・Silver・WTI・Brentの先物限月不明。",
+        "impact": "商品・在庫・限月依存の分析を除外。",
+        "last_checked_at": "2026-12-21T06:47:58+09:00",
+        "next_action": "次回取得時に限月を再確認。",
+        "status": "QUALIFIED",
+        "attempts": [
+          {
+            "method": "自動取得とReuters照合",
+            "result": "価格方向は取得したが限月を確定できず。",
+            "source_urls": [
+              "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+            ],
+            "checked_at": "2026-12-21T06:47:58+09:00"
           }
         ],
         "affected_components": [
@@ -2209,23 +2236,51 @@
           "market"
         ],
         "excluded_claims": [
-          "同時点の金利・為替因果",
-          "Silverの12月17日反応"
+          "商品価格を主因とする結論"
         ],
         "excluded_from_publication": true
       },
       {
-        "id": "boj-outcome-pending-20261218",
-        "missing": "日銀12月会合の決定内容・公表時刻・市場反応",
-        "impact": "銀行・不動産・輸出・高PERの確定方向を断定不可",
-        "last_checked_at": "2026-12-18T06:49:00+09:00",
-        "next_action": "声明・総裁会見と円・国内金利・株価を公表後確認",
+        "id": "japan-refresh-rate-limit",
+        "missing": "12月21日再取得が9/17業種・9/34銘柄。",
+        "impact": "不完全な再取得値で上書きせず、12月18日17/17・34/34を保全。",
+        "last_checked_at": "2026-12-21T06:47:58+09:00",
+        "next_action": "次回再取得。",
         "status": "QUALIFIED",
         "attempts": [
           {
-            "method": "日銀公式公表予定・ニュース一覧確認",
-            "result": "12月18日公表予定、6:49 JST時点で未公表",
-            "checked_at": "2026-12-18T06:49:00+09:00"
+            "method": "Yahoo Finance一括再取得",
+            "result": "rate limit。品質ゲートで保存停止。",
+            "source_urls": [
+              "https://finance.yahoo.com/"
+            ],
+            "checked_at": "2026-12-21T06:47:58+09:00"
+          }
+        ],
+        "affected_components": [
+          "market"
+        ],
+        "excluded_claims": [
+          "再取得値の完全性"
+        ],
+        "excluded_from_publication": true
+      },
+      {
+        "id": "non-exhaustive-domestic",
+        "missing": "国内全適時開示・評価変更・通商・制裁の全件確認未完了。",
+        "impact": "変更なし・材料なしとは断定せず個別記事を除外。",
+        "last_checked_at": "2026-12-21T06:47:58+09:00",
+        "next_action": "次回も公式開示を再調査。",
+        "status": "QUALIFIED",
+        "attempts": [
+          {
+            "method": "公式・検索横断",
+            "result": "網羅性を保証できず。",
+            "source_urls": [
+              "https://www.release.tdnet.info/inbs/I_main_00.html",
+              "https://www.mof.go.jp/"
+            ],
+            "checked_at": "2026-12-21T06:47:58+09:00"
           }
         ],
         "affected_components": [
@@ -2233,78 +2288,8 @@
           "japan_stocks"
         ],
         "excluded_claims": [
-          "利上げ・据え置きの先取り",
-          "政策後の業種方向"
-        ],
-        "excluded_from_publication": true
-      },
-      {
-        "id": "japan-retry-rate-limit-20261218",
-        "missing": "日本17業種・34銘柄の当朝再取得",
-        "impact": "新しい取得結果への更新不可。現行mainの12月17日整合済みデータを維持。",
-        "last_checked_at": "2026-12-18T06:49:00+09:00",
-        "next_action": "次回の独立取得で17/17・34/34を再確認",
-        "status": "QUALIFIED",
-        "attempts": [
-          {
-            "method": "yfinance一括再取得",
-            "result": "rate limitでsector5/17・stock13/34。品質ゲートで既存値維持。",
-            "checked_at": "2026-12-18T06:49:00+09:00"
-          }
-        ],
-        "affected_components": [
-          "market",
-          "japan_stocks"
-        ],
-        "excluded_claims": [
-          "当朝の再取得成功"
-        ],
-        "excluded_from_publication": true
-      },
-      {
-        "id": "non-exhaustive-disclosures",
-        "missing": "国内全適時開示・評価変更・通商・制裁の全件確認",
-        "impact": "変更なし・材料なしの断定不可",
-        "last_checked_at": "2026-12-18T06:49:00+09:00",
-        "next_action": "次回も一次資料と公開範囲を再調査",
-        "status": "QUALIFIED",
-        "attempts": [
-          {
-            "method": "公式・公開情報横断確認",
-            "result": "網羅性を保証できず非掲載",
-            "checked_at": "2026-12-18T06:49:00+09:00"
-          }
-        ],
-        "affected_components": [
-          "ai_report",
-          "japan_stocks",
-          "news"
-        ],
-        "excluded_claims": [
-          "全件で変更なし",
-          "新規材料なし"
-        ],
-        "excluded_from_publication": true
-      },
-      {
-        "id": "canonical-docs-unavailable",
-        "missing": "Project正本4文書",
-        "impact": "会話内Instructionsと現行mainを代替適用",
-        "last_checked_at": "2026-12-18T06:49:00+09:00",
-        "next_action": "次回Driveを再検索",
-        "status": "QUALIFIED",
-        "attempts": [
-          {
-            "method": "Google Drive完全名検索4件",
-            "result": "該当ファイル0件",
-            "checked_at": "2026-12-18T06:49:00+09:00"
-          }
-        ],
-        "affected_components": [
-          "ai_report"
-        ],
-        "excluded_claims": [
-          "正本添付を実読済みとの主張"
+          "変更なし",
+          "材料なし"
         ],
         "excluded_from_publication": true
       }

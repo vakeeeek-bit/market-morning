@@ -1,253 +1,32 @@
 {
-  "updated_at": "2026-12-18T06:49:00+09:00",
-  "source_report_date": "2026-12-18",
+  "updated_at": "2026-12-21T06:47:58+09:00",
+  "source_report_date": "2026-12-21",
   "items": [
     {
       "id": "contracts",
+      "missing": "Gold・Silver・WTI・Brentの先物限月不明。",
+      "impact": "商品・在庫・限月依存の分析を除外。",
+      "last_checked_at": "2026-12-21T06:47:58+09:00",
+      "next_action": "次回取得時に限月を再確認。",
       "status": "QUALIFIED",
-      "missing": "Gold・Silver・WTI・Brent・Copperは12月11日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-      "impact": "商品・在庫・先物限月に依存する分析を除外。",
-      "last_checked_at": "2026-12-14T06:58:00+09:00",
-      "next_action": "次回取得時に再照合し、確認完了まで引き継ぐ。",
       "attempts": [
         {
-          "method": "12月2日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは11月30日先物スナップショットで、限月・12月1日終値を完全確認できず、商品に依存する結論から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-02T07:08:00+09:00"
-        },
-        {
-          "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-03T07:02:00+09:00"
-        },
-        {
-          "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-03T07:02:00+09:00"
-        },
-        {
-          "method": "12月3日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-03T07:02:00+09:00"
-        },
-        {
-          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは先物限月または12月2日終値を完全確認できず、商品・在庫に依存する結論から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-04T06:55:00+09:00"
-        },
-        {
-          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
-          "source_urls": [],
-          "checked_at": "2026-12-04T06:55:00+09:00"
-        },
-        {
-          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
-          "source_urls": [],
-          "checked_at": "2026-12-04T06:55:00+09:00"
-        },
-        {
-          "method": "12月4日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは先物限月を特定できず、商品価格や在庫に依存する因果主張から除外。Copper欠測・限月不明だけで全体は停止しない。",
-          "source_urls": [],
-          "checked_at": "2026-12-04T06:55:00+09:00"
-        },
-        {
-          "method": "12月7日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月4日値を取得したが先物限月を特定できず、商品・在庫に依存する断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-07T06:55:00+09:00"
-        },
-        {
-          "method": "12月8日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月4日値を取得したが先物限月を特定できず、商品・在庫に依存する断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-08T06:55:00+09:00"
-        },
-        {
-          "method": "12月8日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月4日値を取得したが先物限月を特定できず、商品・在庫に依存する断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-08T06:55:00+09:00"
-        },
-        {
-          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-09T06:55:00+09:00"
-        },
-        {
-          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-09T06:55:00+09:00"
-        },
-        {
-          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-09T06:55:00+09:00"
-        },
-        {
-          "method": "12月9日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月7日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-09T06:55:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-10T06:46:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-11T06:52:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月14日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月11日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月14日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月11日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月14日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月11日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月10日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月8日値を取得したが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月11日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月9日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
-        },
-        {
-          "method": "12月14日朝の再取得・一次資料・現行main・Google Drive照合",
-          "result": "Gold・Silver・WTI・Brent・Copperは12月11日値だが先物限月を特定できず、商品・在庫・限月依存の断定から除外。",
-          "source_urls": [],
-          "checked_at": "2026-12-14T06:58:00+09:00"
+          "method": "自動取得とReuters照合",
+          "result": "価格方向は取得したが限月を確定できず。",
+          "source_urls": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+          ],
+          "checked_at": "2026-12-21T06:47:58+09:00"
         }
       ],
       "affected_components": [
         "ai_report",
-        "japan_stocks"
+        "market"
       ],
       "excluded_claims": [
-        "未確認項目に依存する断定"
+        "商品価格を主因とする結論"
       ],
-      "excluded_from_publication": true,
-      "first_seen_at": "2026-11-24T06:55:00+09:00"
+      "excluded_from_publication": true
     },
     {
       "id": "coverage",
@@ -1129,6 +908,84 @@
       ],
       "excluded_claims": [
         "当朝の再取得成功"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "canonical-documents",
+      "missing": "Project正本4文書をGoogle Drive完全名検索で取得不能。",
+      "impact": "会話内Instructionsと現行mainを適用。差分見落としリスク。",
+      "last_checked_at": "2026-12-21T06:47:58+09:00",
+      "next_action": "次回もDriveで再検索。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "Google Drive完全名検索",
+          "result": "4件とも0件。",
+          "source_urls": [
+            "https://drive.google.com/"
+          ],
+          "checked_at": "2026-12-21T06:47:58+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report"
+      ],
+      "excluded_claims": [
+        "正本との完全一致"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "japan-refresh-rate-limit",
+      "missing": "12月21日再取得が9/17業種・9/34銘柄。",
+      "impact": "不完全な再取得値で上書きせず、12月18日17/17・34/34を保全。",
+      "last_checked_at": "2026-12-21T06:47:58+09:00",
+      "next_action": "次回再取得。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "Yahoo Finance一括再取得",
+          "result": "rate limit。品質ゲートで保存停止。",
+          "source_urls": [
+            "https://finance.yahoo.com/"
+          ],
+          "checked_at": "2026-12-21T06:47:58+09:00"
+        }
+      ],
+      "affected_components": [
+        "market"
+      ],
+      "excluded_claims": [
+        "再取得値の完全性"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "non-exhaustive-domestic",
+      "missing": "国内全適時開示・評価変更・通商・制裁の全件確認未完了。",
+      "impact": "変更なし・材料なしとは断定せず個別記事を除外。",
+      "last_checked_at": "2026-12-21T06:47:58+09:00",
+      "next_action": "次回も公式開示を再調査。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "公式・検索横断",
+          "result": "網羅性を保証できず。",
+          "source_urls": [
+            "https://www.release.tdnet.info/inbs/I_main_00.html",
+            "https://www.mof.go.jp/"
+          ],
+          "checked_at": "2026-12-21T06:47:58+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report",
+        "japan_stocks"
+      ],
+      "excluded_claims": [
+        "変更なし",
+        "材料なし"
       ],
       "excluded_from_publication": true
     }

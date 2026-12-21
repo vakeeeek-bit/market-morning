@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 09:31:23 JST",
+  "updated_at": "2026-12-21 10:20:20 JST",
   "market_date": "2026-12-18",
   "data_phase": "前営業日終値（本日取引中）",
   "data_state": {
@@ -1159,31 +1159,6 @@
   },
   "key_drivers": [
     {
-      "driver": "米10年金利",
-      "category": "金利",
-      "assessment": "高PER株に向かい風",
-      "status": "observed",
-      "market_value": 4.99,
-      "change_pct": 1.84,
-      "transmission_path": "高PER株の割引率と銀行収益期待が変化",
-      "reason": "米10年債利回り 4.99、前日比 +1.84%（2026-12-17）→ 高PER株の割引率と銀行収益期待が変化",
-      "affected_sectors": [
-        "電機・精密",
-        "情報通信・サービス",
-        "銀行"
-      ],
-      "market_date": "2026-12-17",
-      "selection_factors": {
-        "日本株現物への織り込み": "同日または既反映の参考値",
-        "日本株への波及範囲": 3,
-        "影響業種数": 3,
-        "ニュース重要度": 3,
-        "値動き": 3
-      },
-      "pricing_status": "同日または既反映の参考値",
-      "change_condition": "金利の方向が反転し、電機・精密や銀行の反応も変われば見方を修正する"
-    },
-    {
       "driver": "ドル円",
       "category": "為替",
       "assessment": "外需に向かい風／輸入コストに追い風",
@@ -1255,6 +1230,23 @@
       },
       "pricing_status": "同日または既反映の参考値",
       "change_condition": "米国ハイテク株が反転し、日本のグロース株が追随しなければ影響を弱く見る"
+    },
+    {
+      "driver": "米10年金利",
+      "category": "金利",
+      "assessment": "確認できず",
+      "status": "unavailable",
+      "reason": "確認済みの同系列データがない",
+      "affected_sectors": [
+        "電機・精密",
+        "情報通信・サービス",
+        "銀行"
+      ],
+      "pricing_status": "同日または既反映の参考値",
+      "selection_factors": {
+        "日本株現物への織り込み": "同日または既反映の参考値"
+      },
+      "change_condition": "金利の方向が反転し、電機・精密や銀行の反応も変われば見方を修正する"
     }
   ],
   "rotation_read": {
@@ -1814,7 +1806,6 @@
       "米国大型ハイテク株：追い風"
     ],
     "headwinds": [
-      "米10年金利：高PER株に向かい風",
       "ドル円：外需に向かい風／輸入コストに追い風"
     ],
     "focus_sectors": [

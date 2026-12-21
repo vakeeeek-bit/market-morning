@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 09:31:00",
+  "updated_at": "2026-12-21 10:19:57",
   "timezone": "Asia/Tokyo",
   "source": "Yahoo Finance via yfinance for market closes; FRED DGS2/DGS10 for US Treasury yields",
   "notes": {
@@ -141,10 +141,13 @@
       "previous": 4.9,
       "change": 0.09,
       "change_pct": 1.84,
-      "status": "取得成功",
+      "status": "取得不能・前回値維持",
       "market_date": "2026-12-17",
       "previous_market_date": "2026-12-16",
-      "stale_reason": "FRED公表値は米株の市場日より1営業日古い。DGS2とDGS10は同一公表日のためスプレッドを算出するが、米株2026-12-18と同日時点のカーブとは扱わない"
+      "stale_reason": "通常取得3回と個別chart代替取得が失敗。最新値ではなく前回確認値を維持",
+      "retrieval_status": "failed",
+      "last_checked_at": "2026-12-21T10:19:57+09:00",
+      "latest_attempt_error": "HTTP Error 403: Forbidden"
     },
     "vix": {
       "name": "VIX",
@@ -367,10 +370,13 @@
       "previous": 4.71,
       "change": 0.1,
       "change_pct": 2.12,
-      "status": "取得成功",
+      "status": "取得不能・前回値維持",
       "market_date": "2026-12-17",
       "previous_market_date": "2026-12-16",
-      "stale_reason": "FRED公表値は米株の市場日より1営業日古い。DGS2とDGS10は同一公表日のためスプレッドを算出するが、米株2026-12-18と同日時点のカーブとは扱わない"
+      "stale_reason": "通常取得3回と個別chart代替取得が失敗。最新値ではなく前回確認値を維持",
+      "retrieval_status": "failed",
+      "last_checked_at": "2026-12-21T10:19:57+09:00",
+      "latest_attempt_error": "HTTP Error 403: Forbidden"
     }
   },
   "derived": {
@@ -390,12 +396,27 @@
   },
   "data_quality": {
     "total": 32,
-    "success_count": 32,
-    "failed_count": 0,
-    "success_rate_pct": 100.0,
-    "failed_keys": [],
-    "publication_status": "PASS",
-    "retrieval_attempts": [],
-    "limitations": []
+    "success_count": 30,
+    "failed_count": 2,
+    "success_rate_pct": 93.8,
+    "failed_keys": [
+      "us10y",
+      "us2y"
+    ],
+    "publication_status": "QUALIFIED",
+    "retrieval_attempts": [
+      {
+        "method": "yfinance通常取得を最大3回再試行",
+        "result": "失敗系列のみYahoo個別chart APIへ切替"
+      },
+      {
+        "method": "過去の検証済みスナップショットを照合",
+        "result": "取得不能系列は元のmarket_dateを保持して前回値と明示"
+      }
+    ],
+    "limitations": [
+      "取得不能系列は最新値として扱わず、各行のstatus・market_date・stale_reasonを確認",
+      "取得不能系列に依存する方向判断は総合レポート側で保留または除外"
+    ]
   }
 }

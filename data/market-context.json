@@ -1,17 +1,17 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T06:47:58+09:00",
-  "report_date": "2026-12-21",
+  "updated_at": "2026-12-22T06:55:00+09:00",
+  "report_date": "2026-12-22",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-20",
+  "period_end": "2026-12-21",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-21",
-    "source_report_count": 11,
+    "latest_report_date": "2026-12-22",
+    "source_report_count": 12,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
-  "headline": "市場の見方がどう変わったかを3つのテーマで確認",
-  "summary": "約半年の重要な転換点を時系列でたどり、直近のニュースがそれまでの見方をどう変えたかを示します。確認できない変化は作らず、反証も併記します。",
+  "headline": "日本は広い上昇、米国は指数続伸と半導体逆行安が併存",
+  "summary": "日本株は21日に日経平均61,438.76円（+1.58%）、TOPIX3,909.69（+1.70%）と広く上昇し、東証プライムは値上がり1,101対値下がり398だった。米国株も4日続伸したが、S&P500+0.66%、NASDAQ総合+0.52%、Russell2000+0.32%に対してSOXは-0.70%。22日は米株高が下支え候補である一方、日本の半導体には相対逆風が残る。日銀1.5%適用初日も17時のUSD/JPYは161.73-75円で、利上げを即時の円高材料と断定しない。",
   "themes": [
     {
       "theme": "米物価と金融政策",
@@ -387,6 +387,15 @@
           "source_ids": [
             "dec20-bea-schedule"
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "title": "PCE前に米株4日続伸",
+          "fact": "S&P500+0.66%、NASDAQ+0.52%。米2年・10年の最新同日公式値は12月17日。",
+          "market_impact": "株高は確認したがPCE前の金利反応は未確認で、政策方向を株価だけから断定しない。",
+          "source_ids": [
+            "dec21-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -394,16 +403,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-20",
-        "text": "12月23日のGDP第3推計・11月PCE日程を確認。"
+        "date": "2026-12-21",
+        "text": "S&P500+0.66%、NASDAQ+0.52%。米2年・10年の最新同日公式値は12月17日。"
       },
       "market_reaction": {
-        "date": "2026-12-18",
-        "text": "日米株は全面高、円・国内金利は初動後に反転。"
+        "date": "2026-12-21",
+        "text": "株高は確認したがPCE前の金利反応は未確認で、政策方向を株価だけから断定しない。"
       },
-      "current_view": "政策変更自体より、円・金利・業種相対の実反応を優先。",
+      "current_view": "景気耐久力と物価粘着の両方を12月23日のGDP・PCEで再評価。",
       "japan_impact": "銀行・不動産・高PER・輸出を円と国内金利で選別。",
-      "counter_evidence": "円高と金利上昇は持続せず、半導体は相対劣後。",
+      "counter_evidence": "PCE下振れと米金利低下、または上振れと株高継続。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -907,6 +916,15 @@
             "dec17-micron-q1",
             "dec17-us-close"
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "title": "指数続伸の中でSOX逆行安",
+          "fact": "SOX-0.70%、S&P500+0.66%。日本でも東京エレクトロン、ルネサス、KOKUSAI ELECTRICが下落。",
+          "market_impact": "AI長期需要を否定せず、短期の価格反応は半導体一律高から銘柄選別へ。",
+          "source_ids": [
+            "dec21-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -914,16 +932,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-17",
-        "text": "AIメモリー需要は強いが期待水準も高い。"
+        "date": "2026-12-21",
+        "text": "SOX-0.70%、S&P500+0.66%。日本でも東京エレクトロン、ルネサス、KOKUSAI ELECTRICが下落。"
       },
       "market_reaction": {
-        "date": "2026-12-17",
-        "text": "SOX急騰、Micron時間外安。"
+        "date": "2026-12-21",
+        "text": "AI長期需要を否定せず、短期の価格反応は半導体一律高から銘柄選別へ。"
       },
-      "current_view": "AI・半導体は需要と株価織り込みを分けて選別。",
+      "current_view": "需要拡大の長期背景は維持するが、短期はSOXと日本電機・精密の相対回復を確認する。",
       "japan_impact": "日本装置・材料の寄り後持続性を確認。",
-      "counter_evidence": "Micron時間外安、日銀結果未公表。",
+      "counter_evidence": "SOXがS&P500を上回り、日本電機・精密もTOPIXを上回る。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -1395,6 +1413,15 @@
             "dec17-nikkei",
             "dec18-boj-schedule"
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "title": "1.5%適用初日も円は161円台後半",
+          "fact": "BOJ公表17時USD/JPYは161.73-75円。日経+1.58%、TOPIX+1.70%。",
+          "market_impact": "利上げ適用と持続的円高は同時に確認されず、日本株は広く上昇。",
+          "source_ids": [
+            "dec21-boj-fx"
+          ]
         }
       ],
       "initial_view": {
@@ -1402,16 +1429,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-17",
-        "text": "前日の市場幅限定から広い反発へ変化。"
+        "date": "2026-12-21",
+        "text": "BOJ公表17時USD/JPYは161.73-75円。日経+1.58%、TOPIX+1.70%。"
       },
       "market_reaction": {
-        "date": "2026-12-17",
-        "text": "日経・TOPIX・銀行・半導体が上昇。"
+        "date": "2026-12-21",
+        "text": "利上げ適用と持続的円高は同時に確認されず、日本株は広く上昇。"
       },
-      "current_view": "広い反発は確認したが、日銀後の円・金利で再評価。",
+      "current_view": "政策変更そのものより、円・国内金利と銀行、不動産、輸出の実反応を重視。",
       "japan_impact": "銀行対不動産・高PER、輸出を分ける。",
-      "counter_evidence": "自動車・運輸逆行安、日銀結果未公表。",
+      "counter_evidence": "USD/JPYが160円台前半へ低下し、国内金利上昇と輸出株劣後が同時進行。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -2632,6 +2659,27 @@
       "publisher": "Bank of Japan",
       "published_at": "2026-12-18",
       "url": "https://www.boj.or.jp/en/about/calendar/"
+    },
+    {
+      "id": "dec21-us-close",
+      "title": "Wall Street ends higher for fourth straight session",
+      "publisher": "Reuters",
+      "published_at": "2026-12-21",
+      "url": "https://www.reuters.com/markets/us/"
+    },
+    {
+      "id": "dec21-nikkei",
+      "title": "日経平均日次サマリー 2026年12月21日",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-21",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261221&idx=nk225"
+    },
+    {
+      "id": "dec21-boj-fx",
+      "title": "外国為替市況 2026年12月21日",
+      "publisher": "日本銀行",
+      "published_at": "2026-12-21",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm"
     }
   ]
 }

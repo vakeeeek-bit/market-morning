@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T06:47:58+09:00",
-  "source_report_date": "2026-12-21",
+  "updated_at": "2026-12-22T06:55:00+09:00",
+  "source_report_date": "2026-12-22",
   "items": [
     {
       "id": "contracts",
@@ -988,6 +988,33 @@
         "材料なし"
       ],
       "excluded_from_publication": true
+    },
+    {
+      "id": "canonical-docs-20261222",
+      "status": "open",
+      "reason": "Google Drive完全名検索でProject正本4文書を取得できず。",
+      "impact": "会話内Project Instructionsと現行mainを適用。正本との完全照合は未完了。",
+      "next_action": "次回も完全名検索し、取得時に差分監査。",
+      "first_seen": "2026-12-22",
+      "last_checked": "2026-12-22T06:55:00+09:00"
+    },
+    {
+      "id": "jp-sector-stock-20261221",
+      "status": "open",
+      "reason": "12月21日の日本17業種ETF・限定34銘柄の全量再取得不能。",
+      "impact": "業種・個別ランキングを公開単位から除外。",
+      "next_action": "取得復旧後に同一市場日で再生成・再検証。",
+      "first_seen": "2026-12-22",
+      "last_checked": "2026-12-22T06:55:00+09:00"
+    },
+    {
+      "id": "cross-asset-20261221",
+      "status": "open",
+      "reason": "VIX・NASDAQ100・米業種終値、商品先物限月を確認できず。",
+      "impact": "依存主張を除外し、旧値は最新値として使用せず。",
+      "next_action": "公式または契約済み同一基準データで再取得。",
+      "first_seen": "2026-12-22",
+      "last_checked": "2026-12-22T06:55:00+09:00"
     }
   ]
 }

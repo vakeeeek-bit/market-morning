@@ -1,65 +1,27 @@
 {
-  "report_date": "2026-12-21",
-  "target_market_date": "2026-12-18",
-  "updated_at": "2026-12-21T06:47:58+09:00",
+  "report_date": "2026-12-22",
+  "target_market_date": "2026-12-21",
+  "updated_at": "2026-12-22T06:55:00+09:00",
   "publication_mode": "verified_news",
   "coverage_status": "partial",
   "coverage_note": "一次資料を実読できた5件のみ。国内全開示・評価変更・通商・制裁の網羅調査ではない。",
-  "collected_at": "2026-12-21T06:47:58+09:00",
+  "collected_at": "2026-12-22T06:55:00+09:00",
   "edition": "live",
   "articles": [
     {
-      "id": "boj-20261218",
-      "title": "日銀、政策金利を1.5%程度へ引き上げ",
-      "published_date": "2026-12-18",
-      "publisher": "日本銀行",
-      "source_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-      "fact": "政策委員会は7対2で無担保コール翌日物金利を1.5%程度とし、12月21日から適用すると決定。",
-      "analysis": "円・金利・銀行、不動産、高PER株への伝達を別途確認する。",
-      "limitations": "追加利上げ時期は確定していない。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-21T06:47:58+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "公式本文または表を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "nikkei-20261218",
-      "title": "日経平均60,482.35円、1.20%高",
-      "published_date": "2026-12-18",
+      "id": "nikkei-20261221",
+      "title": "日経平均61,438.76円、1.58%高",
+      "published_date": "2026-12-21",
       "publisher": "Nikkei Indexes",
-      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261218&idx=nk225",
-      "fact": "日経平均は716.39円高の60,482.35円。",
-      "analysis": "TOPIX・17業種ETFと併用し市場幅を評価する。",
+      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261221&idx=nk225",
+      "fact": "日経平均は956.41円高の61,438.76円。",
+      "analysis": "TOPIX・市場幅と併用して広がりを評価。",
       "limitations": "日経225だけを日本市場全体Breadthとしない。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-21T06:47:58+09:00",
+      "verified_at": "2026-12-22T06:55:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261218&idx=nk225",
+      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261221&idx=nk225",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -85,19 +47,19 @@
       }
     },
     {
-      "id": "umich-20261218",
-      "title": "米12月消費者態度指数は56.4",
-      "published_date": "2026-12-18",
-      "publisher": "University of Michigan",
-      "source_url": "https://www.sca.isr.umich.edu/",
-      "fact": "12月最終指数は56.4、11月51.5。現況52.9、期待58.7。",
-      "analysis": "消費の改善候補だが不確実性と物価予想を併記する。",
-      "limitations": "市場予想との差は未確認。",
+      "id": "jpx-20261221",
+      "title": "TOPIX3,909.69、1.70%高",
+      "published_date": "2026-12-21",
+      "publisher": "JPX",
+      "source_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
+      "fact": "TOPIXは65.31ポイント高の3,909.69。",
+      "analysis": "日経平均を0.12ポイント上回り、プライム市場幅と整合。",
+      "limitations": "17業種全量は未取得。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-21T06:47:58+09:00",
+      "verified_at": "2026-12-22T06:55:00+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.sca.isr.umich.edu/",
+      "verification_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
@@ -123,17 +85,55 @@
       }
     },
     {
-      "id": "bea-calendar-20261220",
+      "id": "boj-fx-20261221",
+      "title": "日銀公表17時ドル円161.73-75円",
+      "published_date": "2026-12-21",
+      "publisher": "日本銀行",
+      "source_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "fact": "12月21日17時のUSD/JPYは161.73-75円、EUR/USDは1.0674-75。",
+      "analysis": "政策金利1.5%適用初日の為替水準として確認。",
+      "limitations": "17時スポットであり日足終値ではない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-22T06:55:00+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "公式本文または表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "数値・対象日・公表日を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "発表・市場日・確認日を分離。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と分析を別欄に記載。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "因果・網羅性の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "bea-calendar-20261222",
       "title": "米GDP・PCEは12月23日公表予定",
-      "published_date": "2026-12-20",
+      "published_date": "2026-12-22",
       "publisher": "BEA",
       "source_url": "https://www.bea.gov/news/schedule",
       "fact": "GDP第3推計と11月Personal Income and Outlaysは12月23日8:30 ET予定。",
       "analysis": "22:30 JSTとして金利・ドル円・日本株の監視イベントに設定。",
-      "limitations": "予想値・前回値は未確認。",
+      "limitations": "予想値は一次資料で確認できず不掲載。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-21T06:47:58+09:00",
+      "verified_at": "2026-12-22T06:55:00+09:00",
       "source_type": "primary",
       "verification_url": "https://www.bea.gov/news/schedule",
       "verification_status": "PASS",
@@ -161,17 +161,17 @@
       }
     },
     {
-      "id": "census-calendar-20261221",
+      "id": "census-calendar-20261222",
       "title": "米耐久財・新築住宅販売の日程を確認",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "publisher": "U.S. Census Bureau",
       "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
       "fact": "11月耐久財は12月23日8:30 ET、新築住宅販売は同10:00 ET予定。",
       "analysis": "設備投資・住宅需要の確認イベント。",
-      "limitations": "予想値・前回値は未確認。",
+      "limitations": "予想値は一次資料で確認できず不掲載。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-21T06:47:58+09:00",
+      "verified_at": "2026-12-22T06:55:00+09:00",
       "source_type": "primary",
       "verification_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
       "verification_status": "PASS",

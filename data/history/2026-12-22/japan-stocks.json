@@ -1,0 +1,148 @@
+{
+  "report_date": "2026-12-22",
+  "target_market_date": "2026-12-21",
+  "updated_at": "2026-12-22T06:55:00+09:00",
+  "report_type": "daily",
+  "japan_quick_view": {
+    "headline": "TOPIX優位の広い上昇、半導体は選別",
+    "summary": "日本株は21日に日経平均61,438.76円（+1.58%）、TOPIX3,909.69（+1.70%）と広く上昇し、東証プライムは値上がり1,101対値下がり398だった。米国株も4日続伸したが、S&P500+0.66%、NASDAQ総合+0.52%、Russell2000+0.32%に対してSOXは-0.70%。22日は米株高が下支え候補である一方、日本の半導体には相対逆風が残る。日銀1.5%適用初日も17時のUSD/JPYは161.73-75円で、利上げを即時の円高材料と断定しない。",
+    "top_materials": [
+      "日本21日は日経平均61,438.76円（+1.58%）、TOPIX3,909.69（+1.70%）。東証プライムは値上がり1,101、値下がり398、変わらず51で、指数だけでなく市場幅も改善した。",
+      "防衛・AI関連が上昇を主導。三菱重工+5.66%、IHI+6.12%、ソフトバンクグループ+8.35%の一方、東京エレクトロン-1.42%、ルネサス-7.67%、KOKUSAI ELECTRIC-5.46%で、半導体内部は選別色が強い。",
+      "米21日はS&P500 7,349.16（+0.66%）、NASDAQ総合25,017.28（+0.52%）、ダウ49,799.83（+0.45%）、Russell2000 2,695.66（+0.32%）。4日続伸だがSOXは-0.70%。",
+      "米国の上昇/下落比はNYSE1.72倍、NASDAQ1.09倍。両市場で新安値数が新高値数を上回り、全面的なリスク解消とは評価しない。",
+      "日銀1.5%の適用初日、BOJ公表の17時USD/JPYは161.73-75円、EUR/USDは1.0674-75。12月23日22:30 JSTの米GDP・PCE・耐久財を前に、為替・金利の再反応を監視する。"
+    ],
+    "individual_news_review": {
+      "status": "partial",
+      "story_count": 0,
+      "scope": "企業一次開示の全件確認は未完了。市場記事の個別反応を企業固有ニュースとして扱わない。"
+    },
+    "total_story_count": 0,
+    "top_stories": []
+  },
+  "top_stories": [],
+  "important_stories": [],
+  "other_stories": [],
+  "data_quality": {
+    "overall": "QUALIFIED",
+    "missing": [
+      "Project正本4文書はGoogle Drive完全名検索で取得できず、会話内Project Instructionsと現行mainを適用。",
+      "12月21日の日本17業種ETF・限定34銘柄、米11業種ETF、NASDAQ100、VIX終値を取得できず、旧値を混在させず該当主張から除外。",
+      "Gold・Silver・WTI・Brentは限月と同一基準値を確認できず除外。Copper欠測は全体停止理由にしない。",
+      "国内全適時開示、アナリスト評価変更、通商・制裁・地政学の全件確認は未完了。",
+      "イベント予想値は一次資料で確認できず不掲載。"
+    ],
+    "scope": "公式2指数・プライム市場幅・確認済み主要銘柄反応。17業種ETF・限定34銘柄の全量は除外。"
+  },
+  "analyst_rating_changes": {
+    "headline": "公開可能な評価変更は掲載せず",
+    "coverage_status": "十分調査したが取得不能",
+    "items": [],
+    "source_review": [
+      {
+        "name": "株探 公開ニュース",
+        "url": "https://kabutan.jp/news/",
+        "result": "無料公開範囲を確認したが、証券会社原文・全件の網羅性を担保できず不掲載。",
+        "coverage": "無料公開範囲のみ。証券会社原文・全件は未確認。"
+      }
+    ],
+    "summary": "証券会社原文と全件網羅性を確認できず、変更なしとは断定せず除外。"
+  },
+  "sector_implications": [
+    {
+      "sector": "防衛関連",
+      "view": "追い風候補",
+      "reason": "三菱重工・IHIの実反応を確認。",
+      "change_condition": "TOPIXを下回り出来高が縮小すれば弱める。"
+    },
+    {
+      "sector": "半導体",
+      "view": "中立〜慎重",
+      "reason": "米SOX-0.70%、日本主要銘柄もまちまち。",
+      "change_condition": "SOXと日本電機・精密が市場全体を上回れば弱める。"
+    },
+    {
+      "sector": "輸出・金融",
+      "view": "条件付き",
+      "reason": "USD/JPYは161円台後半だが、国内金利・業種全量は未確認。",
+      "change_condition": "円・金利と相対株価の実反応で修正。"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "ベース",
+      "conditions": "米主要指数の続伸が下支えするが、SOX逆行安とNASDAQの弱い市場幅が半導体を抑える。USD/JPYは161円台を維持。",
+      "impact_on_japan": "指数は底堅く、防衛・大型株が支え。半導体は銘柄選別。",
+      "strong_sectors": [
+        "防衛関連",
+        "大型株",
+        "輸出（円安維持時）"
+      ],
+      "weak_sectors": [
+        "半導体（相対）"
+      ],
+      "invalidation": "SOX反発と日本の電機・精密のTOPIX超過、またはUSD/JPYが160円台前半へ低下。"
+    },
+    {
+      "name": "上振れ",
+      "conditions": "米株の市場幅が改善し、SOXがS&P500を上回り、円・国内金利が安定。",
+      "impact_on_japan": "防衛から半導体・機械・輸出へ上昇が拡大。",
+      "strong_sectors": [
+        "半導体",
+        "機械",
+        "防衛関連",
+        "自動車"
+      ],
+      "weak_sectors": [],
+      "invalidation": "NASDAQの上昇/下落比が1倍を割り、SOXが続落。"
+    },
+    {
+      "name": "下振れ",
+      "conditions": "PCE前に米金利・VIXが上昇、SOX続落、円高が同時進行。",
+      "impact_on_japan": "高PER・半導体・輸出が弱く、ディフェンシブへ選別。",
+      "strong_sectors": [
+        "食品",
+        "医薬",
+        "通信"
+      ],
+      "weak_sectors": [
+        "半導体",
+        "自動車",
+        "不動産"
+      ],
+      "invalidation": "米金利・VIXが低下し、SOXと日本Breadthが改善。"
+    }
+  ],
+  "monitoring_points": [
+    {
+      "point": "半導体の相対力",
+      "watch": "SOX、日本の電機・精密、東京エレクトロン等",
+      "change_condition": "SOXと日本電機・精密が市場全体を上回れば慎重評価を弱める。"
+    },
+    {
+      "point": "市場幅",
+      "watch": "東証プライム、NYSE、NASDAQの上昇/下落比と新高値・新安値",
+      "change_condition": "日本の値下がり超過またはNASDAQ比率1倍割れなら指数下支え評価を弱める。"
+    },
+    {
+      "point": "日銀後の円・金利",
+      "watch": "USD/JPY、国内金利、銀行対不動産・高PER",
+      "change_condition": "160円台前半への円高と国内金利上昇が同時進行すれば引き締め影響を強める。"
+    },
+    {
+      "point": "米PCE",
+      "watch": "12月23日22:30 JST、米2年・10年、USD/JPY",
+      "change_condition": "物価上振れと金利上昇なら高PER逆風、下振れと金利低下なら逆。"
+    }
+  ],
+  "source_notes": [
+    "Nikkei Indexes、JPX、BOJ一次資料とReuters/AP市場反応を照合。",
+    "日本業種・個別の旧日付データは混在防止のため除外。"
+  ],
+  "publication_policy": {
+    "status": "QUALIFIED",
+    "updated_at": "2026-12-22T06:55:00+09:00",
+    "note": "指数・市場幅・確認済み主要反応のみ。企業固有ニュースは一次資料未確認のため0件。"
+  }
+}

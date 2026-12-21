@@ -1,31 +1,31 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-21",
-  "target_market_date": "2026-12-18",
-  "updated_at": "2026-12-21T06:47:58+09:00",
-  "scope_note": "12月18日日米指数・日米全業種幅、日銀決定と実市場反応、半導体相対劣後、Michigan、FRED同日金利、今後14日公式日程を確認。正本・商品限月・非網羅材料はQUALIFIED。",
+  "report_date": "2026-12-22",
+  "target_market_date": "2026-12-21",
+  "updated_at": "2026-12-22T06:55:00+09:00",
+  "scope_note": "12月21日日米主要指数、日本公式市場幅、SOX相対劣後、BOJ公式為替、公式イベント日程を確認。正本・日本業種個別・商品限月・非網羅材料はQUALIFIED。",
   "research_coverage": {
     "status": "QUALIFIED",
     "directions": [
       {
         "id": "fixed_universe",
-        "status": "PASS",
-        "evidence": "米主要6指数・VIX・11業種、日本公式2指数・17業種ETF・限定34銘柄を確認。"
+        "status": "QUALIFIED",
+        "evidence": "米主要4指数、日本公式2指数・プライム市場幅を確認。NASDAQ100・VIX・業種全量は取得不能として除外。"
       },
       {
         "id": "cross_news",
         "status": "PASS",
-        "evidence": "BOJ、Michigan、BEA、Census、FRED、Reuters市場反応を横断確認。"
+        "evidence": "Nikkei Indexes、JPX、BOJ、BEA、Census、Reuters/APを横断確認。"
       },
       {
         "id": "reverse_from_anomalies",
         "status": "PASS",
-        "evidence": "全面高の中のSOX・Micron・日本電機相対劣後から逆引き。"
+        "evidence": "指数続伸の中のSOX逆行安、新安値超過、日本半導体選別から逆引き。"
       },
       {
         "id": "previous_day_change",
         "status": "PASS",
-        "evidence": "半導体主導・日銀結果待ちから、広い物色・決定後実反応へ修正。"
+        "evidence": "日本の広い上昇を実績確認し、米国は指数強・内部選別へ更新。"
       }
     ],
     "items": [

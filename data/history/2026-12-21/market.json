@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 10:19:57",
+  "updated_at": "2026-12-21 11:21:59",
   "timezone": "Asia/Tokyo",
   "source": "Yahoo Finance via yfinance for market closes; FRED DGS2/DGS10 for US Treasury yields",
   "notes": {
@@ -146,7 +146,7 @@
       "previous_market_date": "2026-12-16",
       "stale_reason": "通常取得3回と個別chart代替取得が失敗。最新値ではなく前回確認値を維持",
       "retrieval_status": "failed",
-      "last_checked_at": "2026-12-21T10:19:57+09:00",
+      "last_checked_at": "2026-12-21T11:21:59+09:00",
       "latest_attempt_error": "HTTP Error 403: Forbidden"
     },
     "vix": {
@@ -370,13 +370,10 @@
       "previous": 4.71,
       "change": 0.1,
       "change_pct": 2.12,
-      "status": "取得不能・前回値維持",
+      "status": "取得成功",
       "market_date": "2026-12-17",
       "previous_market_date": "2026-12-16",
-      "stale_reason": "通常取得3回と個別chart代替取得が失敗。最新値ではなく前回確認値を維持",
-      "retrieval_status": "failed",
-      "last_checked_at": "2026-12-21T10:19:57+09:00",
-      "latest_attempt_error": "HTTP Error 403: Forbidden"
+      "stale_reason": "FRED DGS2/DGS10の公表日が一致しないため、スプレッドは算出しない"
     }
   },
   "derived": {
@@ -396,12 +393,11 @@
   },
   "data_quality": {
     "total": 32,
-    "success_count": 30,
-    "failed_count": 2,
-    "success_rate_pct": 93.8,
+    "success_count": 31,
+    "failed_count": 1,
+    "success_rate_pct": 96.9,
     "failed_keys": [
-      "us10y",
-      "us2y"
+      "us10y"
     ],
     "publication_status": "QUALIFIED",
     "retrieval_attempts": [

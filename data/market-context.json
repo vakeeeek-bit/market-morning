@@ -7,11 +7,11 @@
   "freshness": {
     "status": "current",
     "latest_report_date": "2026-12-22",
-    "source_report_count": 12,
+    "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
-  "headline": "日本は広い上昇、米国は指数続伸と半導体逆行安が併存",
-  "summary": "日本株は21日に日経平均61,438.76円（+1.58%）、TOPIX3,909.69（+1.70%）と広く上昇し、東証プライムは値上がり1,101対値下がり398だった。米国株も4日続伸したが、S&P500+0.66%、NASDAQ総合+0.52%、Russell2000+0.32%に対してSOXは-0.70%。22日は米株高が下支え候補である一方、日本の半導体には相対逆風が残る。日銀1.5%適用初日も17時のUSD/JPYは161.73-75円で、利上げを即時の円高材料と断定しない。",
+  "headline": "市場の見方がどう変わったかを3つのテーマで確認",
+  "summary": "約半年の重要な転換点を時系列でたどり、直近のニュースがそれまでの見方をどう変えたかを示します。確認できない変化は作らず、反証も併記します。",
   "themes": [
     {
       "theme": "米物価と金融政策",
@@ -488,7 +488,8 @@
         "dec17-us-housing",
         "dec17-us-close",
         "dec18-boj-market",
-        "dec20-bea-schedule"
+        "dec20-bea-schedule",
+        "dec21-us-close"
       ]
     },
     {
@@ -1017,7 +1018,8 @@
         "dec16-micron-apple",
         "dec16-us-close",
         "dec17-micron-q1",
-        "dec17-us-close"
+        "dec17-us-close",
+        "dec21-us-close"
       ]
     },
     {
@@ -1513,7 +1515,8 @@
         "dec15-nikkei",
         "dec16-nikkei",
         "dec17-nikkei",
-        "dec18-boj-schedule"
+        "dec18-boj-schedule",
+        "dec21-boj-fx"
       ]
     }
   ],
@@ -2043,6 +2046,13 @@
       "publisher": "U.S. Bureau of Economic Analysis",
       "published_at": "2026-12-20",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "dec21-us-close",
+      "title": "Wall Street ends higher for fourth straight session",
+      "publisher": "Reuters",
+      "published_at": "2026-12-21",
+      "url": "https://www.reuters.com/markets/us/"
     },
     {
       "id": "ai-apr16",
@@ -2659,20 +2669,6 @@
       "publisher": "Bank of Japan",
       "published_at": "2026-12-18",
       "url": "https://www.boj.or.jp/en/about/calendar/"
-    },
-    {
-      "id": "dec21-us-close",
-      "title": "Wall Street ends higher for fourth straight session",
-      "publisher": "Reuters",
-      "published_at": "2026-12-21",
-      "url": "https://www.reuters.com/markets/us/"
-    },
-    {
-      "id": "dec21-nikkei",
-      "title": "日経平均日次サマリー 2026年12月21日",
-      "publisher": "Nikkei Indexes",
-      "published_at": "2026-12-21",
-      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261221&idx=nk225"
     },
     {
       "id": "dec21-boj-fx",

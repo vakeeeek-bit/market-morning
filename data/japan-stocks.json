@@ -16,7 +16,7 @@
     "individual_news_review": {
       "status": "partial",
       "story_count": 0,
-      "scope": "企業一次開示の全件確認は未完了。市場記事の個別反応を企業固有ニュースとして扱わない。"
+      "scope": "確認済み企業固有材料は0件。未調査や取得不能を『材料なし』とは扱わない"
     },
     "total_story_count": 0,
     "top_stories": []
@@ -44,7 +44,10 @@
         "name": "株探 公開ニュース",
         "url": "https://kabutan.jp/news/",
         "result": "無料公開範囲を確認したが、証券会社原文・全件の網羅性を担保できず不掲載。",
-        "coverage": "無料公開範囲のみ。証券会社原文・全件は未確認。"
+        "coverage": "無料公開範囲のみ。証券会社原文・全件は未確認。",
+        "freshness": "当日確認状況をJSONに記録",
+        "automation": "契約API未導入",
+        "rights": "確認できた事実だけを掲載"
       }
     ],
     "summary": "証券会社原文と全件網羅性を確認できず、変更なしとは断定せず除外。"

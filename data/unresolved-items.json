@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T06:55:00+09:00",
-  "source_report_date": "2026-12-22",
+  "updated_at": "2026-12-23T06:55:00+09:00",
+  "source_report_date": "2026-12-23",
   "items": [
     {
       "id": "contracts",
       "missing": "Gold・Silver・WTI・Brentの先物限月不明。",
       "impact": "商品・在庫・限月依存の分析を除外。",
-      "last_checked_at": "2026-12-21T06:47:58+09:00",
+      "last_checked_at": "2026-12-23T06:55:00+09:00",
       "next_action": "次回取得時に限月を再確認。",
       "status": "QUALIFIED",
       "attempts": [
@@ -915,7 +915,7 @@
       "id": "canonical-documents",
       "missing": "Project正本4文書をGoogle Drive完全名検索で取得不能。",
       "impact": "会話内Instructionsと現行mainを適用。差分見落としリスク。",
-      "last_checked_at": "2026-12-21T06:47:58+09:00",
+      "last_checked_at": "2026-12-23T06:55:00+09:00",
       "next_action": "次回もDriveで再検索。",
       "status": "QUALIFIED",
       "attempts": [
@@ -965,7 +965,7 @@
       "id": "non-exhaustive-domestic",
       "missing": "国内全適時開示・評価変更・通商・制裁の全件確認未完了。",
       "impact": "変更なし・材料なしとは断定せず個別記事を除外。",
-      "last_checked_at": "2026-12-21T06:47:58+09:00",
+      "last_checked_at": "2026-12-23T06:55:00+09:00",
       "next_action": "次回も公式開示を再調査。",
       "status": "QUALIFIED",
       "attempts": [
@@ -1015,6 +1015,60 @@
       "next_action": "公式または契約済み同一基準データで再取得。",
       "first_seen": "2026-12-22",
       "last_checked": "2026-12-22T06:55:00+09:00"
+    },
+    {
+      "id": "sox-close-conflict-20261222",
+      "missing": "12月22日のNasdaq公式表示間でSOX終値・騰落率が不一致。",
+      "impact": "正確な終値水準を除外しReutersの約-4.6%のみ本文採用。",
+      "last_checked_at": "2026-12-23T06:55:00+09:00",
+      "next_action": "次回公式履歴確定後に再照合。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "Nasdaq公式2画面・Reuters照合",
+          "result": "公式表示不一致、Reuters終値騰落率のみ採用。",
+          "source_urls": [
+            "https://indexes.nasdaq.com/Index/Overview/SOX",
+            "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+          ],
+          "checked_at": "2026-12-23T06:55:00+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report",
+        "market"
+      ],
+      "excluded_claims": [
+        "SOXの正確な終値水準"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "japan-sector-stock-full-20261222",
+      "missing": "12月22日の日本17業種・個別株ランキング全量。",
+      "impact": "旧日付値を除外し、公式2指数と確認済み反応に限定。",
+      "last_checked_at": "2026-12-23T06:55:00+09:00",
+      "next_action": "次回再取得。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "公式指数・公開市場記事照合",
+          "result": "指数と上位下位業種は確認、全量は未取得。",
+          "source_urls": [
+            "https://www.jpx.co.jp/markets/indices/realvalues/"
+          ],
+          "checked_at": "2026-12-23T06:55:00+09:00"
+        }
+      ],
+      "affected_components": [
+        "japan_stocks",
+        "market"
+      ],
+      "excluded_claims": [
+        "全17業種ランキング",
+        "個別株資金流入ランキング"
+      ],
+      "excluded_from_publication": true
     }
   ]
 }

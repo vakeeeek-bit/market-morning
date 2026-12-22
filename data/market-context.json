@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T06:55:00+09:00",
-  "report_date": "2026-12-22",
+  "updated_at": "2026-12-23T06:55:00+09:00",
+  "report_date": "2026-12-23",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-21",
+  "period_end": "2026-12-22",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-22",
+    "latest_report_date": "2026-12-23",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -396,6 +396,15 @@
           "source_ids": [
             "dec21-us-close"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "title": "PCE前に米株反落",
+          "fact": "S&P500-0.42%、NASDAQ-1.08%。米金利最新同日公式値は12月18日。",
+          "market_impact": "PCE前の株安は確認したが、金利反応未確認で政策方向を断定しない。",
+          "source_ids": [
+            "dec22-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -489,7 +498,8 @@
         "dec17-us-close",
         "dec18-boj-market",
         "dec20-bea-schedule",
-        "dec21-us-close"
+        "dec21-us-close",
+        "dec22-us-close"
       ]
     },
     {
@@ -926,6 +936,16 @@
           "source_ids": [
             "dec21-us-close"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "title": "輸出管理法案後に半導体急落",
+          "fact": "米下院はS.6088を331対0で可決。米半導体はReutersで約4.6%安。",
+          "market_impact": "AI長期需要を否定せず、短期は規制・採算・集中度の選別が強まる。",
+          "source_ids": [
+            "house-s6088",
+            "dec22-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -1019,7 +1039,9 @@
         "dec16-us-close",
         "dec17-micron-q1",
         "dec17-us-close",
-        "dec21-us-close"
+        "dec21-us-close",
+        "house-s6088",
+        "dec22-us-close"
       ]
     },
     {
@@ -1424,6 +1446,16 @@
           "source_ids": [
             "dec21-boj-fx"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "title": "日経安・TOPIX高、円は161円台",
+          "fact": "日経-0.69%、TOPIX+0.30%、BOJ17時USD/JPYは161.52-54円。",
+          "market_impact": "政策変更より半導体・内需ローテーションと円の実反応を重視。",
+          "source_ids": [
+            "dec22-nikkei",
+            "dec22-boj-fx"
+          ]
         }
       ],
       "initial_view": {
@@ -1516,7 +1548,9 @@
         "dec16-nikkei",
         "dec17-nikkei",
         "dec18-boj-schedule",
-        "dec21-boj-fx"
+        "dec21-boj-fx",
+        "dec22-nikkei",
+        "dec22-boj-fx"
       ]
     }
   ],
@@ -2055,6 +2089,13 @@
       "url": "https://www.reuters.com/markets/us/"
     },
     {
+      "id": "dec22-us-close",
+      "title": "How major US stock indexes fared Tuesday",
+      "publisher": "Associated Press / Reuters",
+      "published_at": "2026-12-22",
+      "url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -2319,6 +2360,13 @@
       "publisher": "Micron Technology",
       "published_at": "2026-12-17",
       "url": "https://micron.gcs-web.com/node/51311/pdf"
+    },
+    {
+      "id": "house-s6088",
+      "title": "Roll Call 382: Export Controls Modernization Act",
+      "publisher": "U.S. House Clerk",
+      "published_at": "2026-12-21",
+      "url": "https://clerk.house.gov/Votes/2026382"
     },
     {
       "id": "boj-apr28",
@@ -2676,6 +2724,20 @@
       "publisher": "日本銀行",
       "published_at": "2026-12-21",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm"
+    },
+    {
+      "id": "dec22-nikkei",
+      "title": "日経平均 日次サマリー",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-22",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261222&idx=nk225"
+    },
+    {
+      "id": "dec22-boj-fx",
+      "title": "外国為替市況 2026年12月22日",
+      "publisher": "日本銀行",
+      "published_at": "2026-12-22",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf"
     }
   ]
 }

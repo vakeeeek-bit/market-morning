@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-22",
-  "target_market_date": "2026-12-21",
-  "updated_at": "2026-12-22T06:55:00+09:00",
-  "scope_note": "12月21日日米主要指数、日本公式市場幅、SOX相対劣後、BOJ公式為替、公式イベント日程を確認。正本・日本業種個別・商品限月・非網羅材料はQUALIFIED。",
+  "report_date": "2026-12-23",
+  "target_market_date": "2026-12-22",
+  "updated_at": "2026-12-23T06:55:00+09:00",
+  "scope_note": "12月22日日米主要指数、日経・TOPIX分岐、米半導体大幅安、下院法案、BOJ公式為替、公式イベント日程を確認。正本・業種個別全量・商品限月はQUALIFIED。",
   "research_coverage": {
     "status": "QUALIFIED",
     "directions": [
@@ -2112,43 +2112,42 @@
   },
   "previous_day_change": {
     "status": "PASS",
-    "prior_view": "半導体主導の急反発、日銀結果待ち。",
+    "prior_view": "日本全面高・米半導体相対劣後。",
     "new_events": [
-      "日銀1.5%利上げ",
-      "日米全業種上昇",
-      "Micron-6.2%",
-      "Michigan改善"
+      "日経安・TOPIX高",
+      "米主要指数反落",
+      "米半導体約4.6%安",
+      "S.6088下院可決"
     ],
     "changed": [
-      "半導体主導から広い物色へ",
-      "日銀は結果待ちから実反応確認へ"
+      "全面高からローテーションへ",
+      "半導体相対劣後が大幅安へ拡大"
     ],
     "unchanged": [
       "AI需要の中期背景",
       "推測補完禁止",
       "市場幅と因果の分離"
     ],
-    "japan_revision": "全面高の持続と半導体相対力、円・国内金利の実反応を優先。"
+    "japan_revision": "半導体逆風とTOPIX型内需・自動車の相対力を分けて確認。"
   },
   "source_quality": {
     "status": "PASS",
     "checks": [
-      "BOJ一次資料実読",
       "Nikkei・JPX公式値",
-      "Michigan一次表",
-      "BEA・Census公式日程",
-      "FRED/H.15同日金利",
-      "Reutersで実市場反応照合"
+      "BOJ公式為替",
+      "米下院投票記録",
+      "BEA・統計局・BOJ公式日程",
+      "AP/Reutersで市場反応照合"
     ]
   },
   "data_integrity": {
     "status": "QUALIFIED",
     "checks": [
       "日付・値種別を明記",
-      "米2年・10年は同一12月17日でスプレッド計算",
+      "米2年・10年は同一12月18日でスプレッド計算",
+      "SOX終値不一致を除外",
       "商品限月不明を除外",
-      "再取得劣化時に既存完全データを保全",
-      "未確認予想値を推測しない"
+      "予想値を推測しない"
     ]
   },
   "quality_gates": {
@@ -2164,135 +2163,30 @@
   },
   "publication_decision": {
     "status": "QUALIFIED",
-    "decided_at": "2026-12-21T06:47:58+09:00",
-    "summary": "正本取得不能・商品限月・非網羅項目を除外し、確認済みAI・市場・日本株・ニュースを注記付き公開。",
+    "decided_at": "2026-12-23T06:55:00+09:00",
+    "summary": "正本・業種個別全量・商品限月・不一致のSOX終値を除外し、確認済みAI・市場・日本株・ニュースを注記付き公開。",
     "components": {
       "ai_report": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-21T06:47:58+09:00",
-        "reason": "正本取得不能、商品限月、非網羅材料を除外。"
+        "updated_at": "2026-12-23T06:55:00+09:00",
+        "reason": "正本取得不能と非網羅材料を除外。"
       },
       "japan_stocks": {
-        "status": "PASS",
-        "updated_at": "2026-12-21T06:47:58+09:00",
-        "reason": "公式指数・17業種ETF・限定34銘柄を12月18日で確認。"
+        "status": "QUALIFIED",
+        "updated_at": "2026-12-23T06:55:00+09:00",
+        "reason": "公式指数は確認、業種・個別全量は除外。"
       },
       "market": {
         "status": "QUALIFIED",
-        "updated_at": "2026-12-21T06:47:58+09:00",
-        "reason": "主要値を更新。商品限月不明は依存主張から除外。"
+        "updated_at": "2026-12-23T06:55:00+09:00",
+        "reason": "主要指数を更新、SOX終値不一致と商品限月を除外。"
       },
       "news": {
         "status": "PASS",
-        "updated_at": "2026-12-21T06:47:58+09:00",
+        "updated_at": "2026-12-23T06:55:00+09:00",
         "reason": "一次資料実読5件のみ掲載。"
       }
     },
-    "unresolved_items": [
-      {
-        "id": "canonical-documents",
-        "missing": "Project正本4文書をGoogle Drive完全名検索で取得不能。",
-        "impact": "会話内Instructionsと現行mainを適用。差分見落としリスク。",
-        "last_checked_at": "2026-12-21T06:47:58+09:00",
-        "next_action": "次回もDriveで再検索。",
-        "status": "QUALIFIED",
-        "attempts": [
-          {
-            "method": "Google Drive完全名検索",
-            "result": "4件とも0件。",
-            "source_urls": [
-              "https://drive.google.com/"
-            ],
-            "checked_at": "2026-12-21T06:47:58+09:00"
-          }
-        ],
-        "affected_components": [
-          "ai_report"
-        ],
-        "excluded_claims": [
-          "正本との完全一致"
-        ],
-        "excluded_from_publication": true
-      },
-      {
-        "id": "contracts",
-        "missing": "Gold・Silver・WTI・Brentの先物限月不明。",
-        "impact": "商品・在庫・限月依存の分析を除外。",
-        "last_checked_at": "2026-12-21T06:47:58+09:00",
-        "next_action": "次回取得時に限月を再確認。",
-        "status": "QUALIFIED",
-        "attempts": [
-          {
-            "method": "自動取得とReuters照合",
-            "result": "価格方向は取得したが限月を確定できず。",
-            "source_urls": [
-              "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
-            ],
-            "checked_at": "2026-12-21T06:47:58+09:00"
-          }
-        ],
-        "affected_components": [
-          "ai_report",
-          "market"
-        ],
-        "excluded_claims": [
-          "商品価格を主因とする結論"
-        ],
-        "excluded_from_publication": true
-      },
-      {
-        "id": "japan-refresh-rate-limit",
-        "missing": "12月21日再取得が9/17業種・9/34銘柄。",
-        "impact": "不完全な再取得値で上書きせず、12月18日17/17・34/34を保全。",
-        "last_checked_at": "2026-12-21T06:47:58+09:00",
-        "next_action": "次回再取得。",
-        "status": "QUALIFIED",
-        "attempts": [
-          {
-            "method": "Yahoo Finance一括再取得",
-            "result": "rate limit。品質ゲートで保存停止。",
-            "source_urls": [
-              "https://finance.yahoo.com/"
-            ],
-            "checked_at": "2026-12-21T06:47:58+09:00"
-          }
-        ],
-        "affected_components": [
-          "market"
-        ],
-        "excluded_claims": [
-          "再取得値の完全性"
-        ],
-        "excluded_from_publication": true
-      },
-      {
-        "id": "non-exhaustive-domestic",
-        "missing": "国内全適時開示・評価変更・通商・制裁の全件確認未完了。",
-        "impact": "変更なし・材料なしとは断定せず個別記事を除外。",
-        "last_checked_at": "2026-12-21T06:47:58+09:00",
-        "next_action": "次回も公式開示を再調査。",
-        "status": "QUALIFIED",
-        "attempts": [
-          {
-            "method": "公式・検索横断",
-            "result": "網羅性を保証できず。",
-            "source_urls": [
-              "https://www.release.tdnet.info/inbs/I_main_00.html",
-              "https://www.mof.go.jp/"
-            ],
-            "checked_at": "2026-12-21T06:47:58+09:00"
-          }
-        ],
-        "affected_components": [
-          "ai_report",
-          "japan_stocks"
-        ],
-        "excluded_claims": [
-          "変更なし",
-          "材料なし"
-        ],
-        "excluded_from_publication": true
-      }
-    ]
+    "unresolved_items": []
   }
 }

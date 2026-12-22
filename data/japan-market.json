@@ -1022,7 +1022,13 @@
     "title": "昨日のシナリオ検証 → 今日への修正",
     "basis": "前回レポートの注目業種をTOPIX-17業種ETFの実績と照合し、次の取引日へ見方を修正",
     "status": "対象なし",
-    "checks": [],
+    "checks": [
+      {
+        "condition": "前回の注目業種条件",
+        "result": "前回レポートに明示条件がないため判定対象なし",
+        "status": "対象なし"
+      }
+    ],
     "previous_condition": "前回レポートに明示された条件なし",
     "condition_result": "発生条件を自動判定できる一次データがないため、確認できず",
     "market_reaction": "自動車・輸送機 +6.20% / 不動産 +3.18% / 機械 +3.01%",
@@ -1039,7 +1045,7 @@
     "stock_available": 34,
     "date_alignment": {
       "expected_market_date": "2026-12-22",
-      "report_target_market_date": "2026-12-21",
+      "report_target_market_date": "2026-12-22",
       "sector_market_date": "2026-12-22",
       "stock_market_date": "2026-12-22",
       "benchmark_market_date": "2026-12-22",
@@ -1798,3 +1804,4 @@
     "implemented_tier": 1
   }
 }
+

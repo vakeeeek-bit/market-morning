@@ -1,585 +1,572 @@
 {
-  "report_date": "2026-12-23",
-  "target_market_date": "2026-12-22",
-  "updated_at": "2026-12-23T06:55:00+09:00",
+  "report_date": "2026-12-24",
+  "target_market_date": "2026-12-23",
+  "updated_at": "2026-12-24T06:51:18+09:00",
   "report_type": "daily_morning",
   "quick_view": {
-    "headline": "日米とも半導体が指数を圧迫、広い市場は相対的に底堅い",
+    "headline": "東京は半導体主導で続落、米国では反発。日本株は寄り後の広がりが焦点",
     "top_news": [
       {
-        "title": "日経-0.69%、TOPIX+0.30%と分岐"
+        "title": "日本株：日経-1.34%、TOPIXも反落"
       },
       {
-        "title": "米NASDAQ-1.08%、半導体は大幅安"
+        "title": "米国株：大型半導体が反発、騰落の広がりは弱い"
       },
       {
-        "title": "米GDP・PCEを23日22:30 JSTに確認"
+        "title": "米PCE：総合は鈍化、コアは前年比3.4%"
       }
     ],
     "important_today": [
-      "日本22日は日経平均61,013.60円（-0.69%）に対し、TOPIXは3,921.51（+0.30%）。半導体大型株が日経を押し下げる一方、輸送用機器・不動産などがTOPIXを支え、前日の全面高からローテーションへ変化した。",
-      "米22日はS&P500 7,318.07（-0.42%）、NASDAQ総合24,745.98（-1.08%）、ダウ49,781.23（-0.04%）、Russell2000 2,676.87（-0.70%）。4日続伸は途切れたが、S&P500構成銘柄の過半は上昇し、時価総額の大きい半導体株の下落が指数を押し下げた。",
-      "米下院は12月21日にExport Controls Modernization Act（S.6088）を331対0で可決。高度な集積回路の輸出等に許可を求める法案で、成立・施行前の段階を決定済み規制と扱わない。",
-      "Reutersによると米半導体指数は終値で約4.6%安。NASDAQ公式ページ間で終値表示が一致しなかったため、正確な終値水準は掲載せず、方向と大幅下落のみを採用する。",
-      "BOJ公表の22日17時USD/JPYは161.52-54円、EUR/USDは1.0685-87。23日22:30 JSTの米GDP第3推計・11月PCEを前に、金利・為替・半導体の再反応を監視する。"
+      "23日の東京では日経-1.34%、TOPIX-0.56%。前回の日経安・TOPIX高から両指数安へ変わったが、日経下落の約59%を装置大手2銘柄が占めた。その後の米国ではNASDAQ総合+1.14%、S&P500+0.82%、小型株+0.44%。大型半導体は反発した一方、NASDAQ市場では値下がり銘柄が多く、広いリスク選好の回復とはまだ言いにくい。日本の24日は半導体の反発余地と、その上昇がTOPIXや他業種に広がるかを分けて見る。",
+      "米金利は両年限とも+1bp。日銀17時のドル円は161.72–73円。東京引け後の米指標は24日の日本現物で確認。",
+      "日銀総裁の経団連講演予定（時刻未定）。米NYSEは25日03:00 JSTまでの短縮取引。"
     ]
   },
   "executive_summary": {
-    "headline": "半導体急落と市場全体の底堅さを分離して判断",
-    "market_mood": "日本株は22日に日経平均-0.69%とTOPIX+0.30%が分岐し、前日の広い上昇から半導体売り・内需と自動車へのローテーションへ移った。米国はS&P500-0.42%、NASDAQ-1.08%、Russell2000-0.70%で4日続伸が終了し、半導体の大幅安が主因候補となった。ただしS&P500構成銘柄の過半は上昇しており、全面的なリスクオフとは評価しない。23日の日本株は半導体が明確な逆風、TOPIX型内需・自動車には相対優位候補。22:30 JSTの米GDP・PCE後の米金利とUSD/JPYが次の変更条件。",
-    "main_driver": "米輸出規制法案可決後に半導体が下落。日本でも半導体大型株が日経を押し下げた一方、TOPIXとS&P500構成銘柄の多数は底堅く、集中調整と全面安を分離する。",
+    "headline": "東京は半導体主導で続落、米国では反発。日本株は寄り後の広がりが焦点",
+    "market_mood": "23日の東京では日経-1.34%、TOPIX-0.56%。前回の日経安・TOPIX高から両指数安へ変わったが、日経下落の約59%を装置大手2銘柄が占めた。その後の米国ではNASDAQ総合+1.14%、S&P500+0.82%、小型株+0.44%。大型半導体は反発した一方、NASDAQ市場では値下がり銘柄が多く、広いリスク選好の回復とはまだ言いにくい。日本の24日は半導体の反発余地と、その上昇がTOPIXや他業種に広がるかを分けて見る。",
+    "main_driver": "東証プライムは706上昇、764下落、72変わらず。33業種中9業種が上昇。アドバンテストと東京エレクトロンの指数押し下げは計478.92円で、日経の下落幅の約59%。 米国では引け後に大型半導体が反発。",
     "winners": [
-      "日本の輸送用機器",
-      "日本の不動産",
-      "S&P500の非半導体銘柄群"
+      "米大型半導体",
+      "東京の鉱業・石油石炭・海運"
     ],
     "losers": [
-      "米半導体",
-      "日本の半導体大型株",
-      "NASDAQ総合"
+      "東京の半導体製造装置",
+      "東京の空運・電気機器・ゴム製品",
+      "米小型株は大型株に劣後"
     ],
     "important_today": [
-      "日本22日は日経平均61,013.60円（-0.69%）に対し、TOPIXは3,921.51（+0.30%）。半導体大型株が日経を押し下げる一方、輸送用機器・不動産などがTOPIXを支え、前日の全面高からローテーションへ変化した。",
-      "米22日はS&P500 7,318.07（-0.42%）、NASDAQ総合24,745.98（-1.08%）、ダウ49,781.23（-0.04%）、Russell2000 2,676.87（-0.70%）。4日続伸は途切れたが、S&P500構成銘柄の過半は上昇し、時価総額の大きい半導体株の下落が指数を押し下げた。",
-      "米下院は12月21日にExport Controls Modernization Act（S.6088）を331対0で可決。高度な集積回路の輸出等に許可を求める法案で、成立・施行前の段階を決定済み規制と扱わない。",
-      "Reutersによると米半導体指数は終値で約4.6%安。NASDAQ公式ページ間で終値表示が一致しなかったため、正確な終値水準は掲載せず、方向と大幅下落のみを採用する。",
-      "BOJ公表の22日17時USD/JPYは161.52-54円、EUR/USDは1.0685-87。23日22:30 JSTの米GDP第3推計・11月PCEを前に、金利・為替・半導体の再反応を監視する。"
+      "日本株：日経-1.34%、TOPIXも反落｜これまで：22日は日経安でもTOPIXは上昇し、売りは大型半導体に偏っていた。 今回：23日の日経平均は60,196.63円（-816.97円、-1.34%）。TOPIXは3,899.59（-21.92、-0.56%）。日経225の76銘柄が上昇、147が下落。 見方：23日はTOPIXも反落し、下落の範囲がやや広がった。ただし日経225と東証プライムの騰落数の差から、全面安ではなく指数寄与度の高い銘柄の弱さがなお大きい。 日本株：米22日半導体安・輸出規制への懸念 → 国内装置株のリスク評価 → 日経平均の相対劣後。米23日の反発は東京23日引け後。",
+      "米国株：大型半導体が反発、騰落の広がりは弱い｜これまで：22日は半導体の急落がNASDAQを押し下げた。 今回：米23日終値はS&P500 7,378.44（+0.82%）、NASDAQ総合25,028.96（+1.14%）、ダウ50,106.46（+0.65%）、Russell2000 2,688.78（+0.44%）。 見方：大型半導体の買い戻しが主導した反発とみる。小型株も上昇したがS&P500に0.38ポイント劣後。成長・割安の正式指数比較ではなく、指数差は構成の違いを示すもの。 日本株：米大型半導体の反発 → 日本の半導体装置株の売り一巡期待 → 日経寄与度の高い銘柄から反発しうるが、内需波及は別に確認。",
+      "米PCE：総合は鈍化、コアは前年比3.4%｜これまで：前回は物価・成長の同時発表待ち。 今回：BEAの11月PCE物価は前年同月比+3.8%（10月+3.9%）、コア+3.4%。前月比は総合+0.1%、コア+0.2%、実質消費+0.3%。7〜9月期GDP第3推計は年率+4.3%で前回推計と同じ。 見方：総合とコアの前年比、月次の鈍化を分ける。景気は底堅いがGDPは上方改定ではない。米株高と金利・ドル高が同居しており、株高を金融緩和期待とは読まない。 日本株：米コア物価の粘り → 米短期金利とドルに上昇圧力 → 円換算の輸出採算には支え、高PER株には割引率が重し。銀行は国内金利と利ざやを併せて判断。",
+      "日銀：10月議事要旨を公表、新たな利上げ決定ではない｜これまで：12月の利上げ後も、円や銀行株の実際の反応を重視していた。 今回：日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。 見方：過去の議論は追加利上げの条件を示すが、次回の時期や利上げ幅を決めない。23日17時観測で円高への転換は確認できない。 日本株：日銀の政策金利見通し → 国内金利と円の実反応 → 銀行の利ざや期待、REIT・不動産の資金調達、輸出株の円換算利益。",
+      "輸出管理法案：買い戻しでも許可要件のリスクは残る｜これまで：前回は、法案と既存規制を区別しつつ米半導体安からの日本株波及を警戒。 今回：米下院は21日、半導体輸出管理に関するS.6088を331対0で可決。確認した下院記録は議決であり、成立・施行や最終的な許可の適用を示さない。 見方：米23日の反発は警戒の巻き戻しを示唆するが、対中売上・許可条件に関するリスクの消滅を示さない。一連の価格変動に占める法案の寄与は特定できない。 日本株：最終条文・許可条件 → 中国向け装置の受注・出荷見通し → 日本の装置・部材各社の利益見積もり。"
     ],
     "watch_markets": [
-      "米半導体と日本電機・精密",
-      "TOPIX対日経平均",
-      "USD/JPY 161円台",
-      "米GDP・PCE後の2年・10年金利"
+      "半導体反発の東京への伝達",
+      "市場の広がり",
+      "金利・円・日銀講演",
+      "原油と休日前後の流動性"
     ],
     "current_environment": [
-      "日経-0.69%、TOPIX+0.30%",
-      "S&P500-0.42%、NASDAQ-1.08%",
-      "米半導体は約4.6%安（Reuters）",
-      "USD/JPY 17時161.52-54円"
+      "日経 -1.34%／TOPIX -0.56%",
+      "NASDAQ総合 +1.14%／S&P500 +0.82%",
+      "米2年 4.86%／米10年 5.03%",
+      "東京17時ドル円 161.72–73"
     ]
   },
   "news": [
     {
-      "title": "日本は日経安・TOPIX高へ分岐",
-      "fact": "日本22日は日経平均61,013.60円（-0.69%）に対し、TOPIXは3,921.51（+0.30%）。半導体大型株が日経を押し下げる一方、輸送用機器・不動産などがTOPIXを支え、前日の全面高からローテーションへ変化した。",
-      "analysis": "前日の全面高から、半導体大型株売りと内需・自動車買いのローテーションへ変化。",
-      "japan_impact": "日経平均型は逆風、TOPIX型内需・自動車は相対優位候補。",
-      "confidence": "高（Nikkei・JPX公式値、Reuters/Kyodo反応）"
+      "title": "日本株：日経-1.34%、TOPIXも反落",
+      "fact": "23日の日経平均は60,196.63円（-816.97円、-1.34%）。TOPIXは3,899.59（-21.92、-0.56%）。日経225の76銘柄が上昇、147が下落。",
+      "published_at": "2026-12-23 15:30 JST（取引終了）",
+      "market_reaction": "東証プライムは706上昇、764下落、72変わらず。33業種中9業種が上昇。アドバンテストと東京エレクトロンの指数押し下げは計478.92円で、日経の下落幅の約59%。",
+      "analysis": "前回：22日は日経安でもTOPIXは上昇し、売りは大型半導体に偏っていた。 今回の解釈：23日はTOPIXも反落し、下落の範囲がやや広がった。ただし日経225と東証プライムの騰落数の差から、全面安ではなく指数寄与度の高い銘柄の弱さがなお大きい。 織り込み：日本23日引けに米22日安は織り込み候補。米23日反発は未反映。 反証：鉱業・石油石炭・海運は上昇。東証プライムは値下がりが半数未満で、日経の下げ幅だけで市場全体を判断できない。 見方を変える条件：日経がTOPIXを上回り、電機・精密がTOPIX比で上昇し、東証プライムの値上がり数が値下がり数を上回るか。",
+      "japan_impact": "米22日半導体安・輸出規制への懸念 → 国内装置株のリスク評価 → 日経平均の相対劣後。米23日の反発は東京23日引け後。",
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
+      "source_urls": [
+        "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
+        "https://minkabu.jp/news/4691214",
+        "https://s.kabutan.jp/news/n202612230860/"
+      ],
+      "related_assets": [
+        "日経平均",
+        "TOPIX",
+        "東証プライム"
+      ],
+      "related_japan_sectors": [
+        "半導体製造装置",
+        "機械",
+        "鉱業",
+        "空運"
+      ],
+      "importance": "高",
+      "confidence": "確認済み事実と条件付き解釈を区別"
     },
     {
-      "title": "米国は半導体主導で4日続伸が終了",
-      "fact": "米22日はS&P500 7,318.07（-0.42%）、NASDAQ総合24,745.98（-1.08%）、ダウ49,781.23（-0.04%）、Russell2000 2,676.87（-0.70%）。4日続伸は途切れたが、S&P500構成銘柄の過半は上昇し、時価総額の大きい半導体株の下落が指数を押し下げた。",
-      "analysis": "指数下落は確認したが、構成銘柄の過半上昇と整合し、全面的リスクオフではなく大型半導体集中調整。",
-      "japan_impact": "日本半導体には直接逆風。内需・バリューへの波及は限定的な可能性。",
-      "confidence": "高（AP/Reuters終値、Breadth）"
+      "title": "米国株：大型半導体が反発、騰落の広がりは弱い",
+      "fact": "米23日終値はS&P500 7,378.44（+0.82%）、NASDAQ総合25,028.96（+1.14%）、ダウ50,106.46（+0.65%）、Russell2000 2,688.78（+0.44%）。",
+      "published_at": "2026-12-23 16:00 ET（取引終了）",
+      "market_reaction": "ReutersによるとNVIDIA+4.4%、Broadcom+2.8%、S&P500情報技術+1.35%。NASDAQ市場は2,225銘柄上昇・2,460下落。米取引所の商いは125.3億株で直近20日平均190億株を下回った。",
+      "analysis": "前回：22日は半導体の急落がNASDAQを押し下げた。 今回の解釈：大型半導体の買い戻しが主導した反発とみる。小型株も上昇したがS&P500に0.38ポイント劣後。成長・割安の正式指数比較ではなく、指数差は構成の違いを示すもの。 織り込み：米23日引けは東京23日引け後。東京現物の反応は24日寄り以降。 反証：NASDAQ市場の下落銘柄が上昇銘柄を上回り、薄商い。SOXは+1.75%だが、市場全体へ波及したとはいえない。 見方を変える条件：日本の電機・精密がTOPIX比で弱ければ米国からの反発波及を否定。値上がり数優勢が続けば広がりを認める。",
+      "japan_impact": "米大型半導体の反発 → 日本の半導体装置株の売り一巡期待 → 日経寄与度の高い銘柄から反発しうるが、内需波及は別に確認。",
+      "source_url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+      "source_urls": [
+        "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+        "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+      ],
+      "related_assets": [
+        "NASDAQ総合",
+        "S&P500",
+        "Russell2000",
+        "NVIDIA"
+      ],
+      "related_japan_sectors": [
+        "半導体製造装置",
+        "電機・精密",
+        "情報通信"
+      ],
+      "importance": "高",
+      "confidence": "確認済み事実と条件付き解釈を区別"
     },
     {
-      "title": "米下院が半導体輸出管理法案を可決",
-      "fact": "米下院は12月21日にExport Controls Modernization Act（S.6088）を331対0で可決。高度な集積回路の輸出等に許可を求める法案で、成立・施行前の段階を決定済み規制と扱わない。",
-      "analysis": "市場は規制強化懸念を価格へ反映したが、法案成立・具体的運用は未確定。",
-      "japan_impact": "日本の半導体装置・材料は中国売上感応度で選別。",
-      "confidence": "高（米下院一次資料、成立・施行は未確認）"
+      "title": "米PCE：総合は鈍化、コアは前年比3.4%",
+      "fact": "BEAの11月PCE物価は前年同月比+3.8%（10月+3.9%）、コア+3.4%。前月比は総合+0.1%、コア+0.2%、実質消費+0.3%。7〜9月期GDP第3推計は年率+4.3%で前回推計と同じ。",
+      "published_at": "2026-12-23 22:30 JST",
+      "market_reaction": "米財務省CMTは2年4.86%、10年5.03%、ともに前日比+1bp。差は+17bpで前日と同じ。ReutersのNY時間観測ではドル指数106.35、前日比+0.24%。",
+      "analysis": "前回：前回は物価・成長の同時発表待ち。 今回の解釈：総合とコアの前年比、月次の鈍化を分ける。景気は底堅いがGDPは上方改定ではない。米株高と金利・ドル高が同居しており、株高を金融緩和期待とは読まない。 織り込み：米金利とNY時間の為替は公表後。東京23日17時レートは公表前。 反証：総合PCE前年比とコア前月比は鈍化。金利の日次上昇は両年限とも1bpにとどまる。 見方を変える条件：米2年が4.85%を下回り、ドル円も23日東京17時レンジを下回るなら、金利・ドル上昇を前提とした見方を弱める。",
+      "japan_impact": "米コア物価の粘り → 米短期金利とドルに上昇圧力 → 円換算の輸出採算には支え、高PER株には割引率が重し。銀行は国内金利と利ざやを併せて判断。",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "source_urls": [
+        "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+        "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/"
+      ],
+      "related_assets": [
+        "米2年債",
+        "米10年債",
+        "DXY",
+        "S&P500"
+      ],
+      "related_japan_sectors": [
+        "自動車",
+        "機械",
+        "グロース株",
+        "銀行"
+      ],
+      "importance": "高",
+      "confidence": "確認済み事実と条件付き解釈を区別"
     },
     {
-      "title": "米GDP・PCEを本日夜に確認",
-      "fact": "BEAはGDP第3推計と11月Personal Income and Outlaysを12月23日8:30 ET（22:30 JST）に予定。",
-      "analysis": "結果前のため政策方向を断定しない。",
-      "japan_impact": "米金利・USD/JPYを通じ半導体、輸出、銀行、不動産へ波及。",
-      "confidence": "高（BEA一次日程、予想値は未確認）"
+      "title": "日銀：10月議事要旨を公表、新たな利上げ決定ではない",
+      "fact": "日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。",
+      "published_at": "2026-12-23 08:50 JST",
+      "market_reaction": "日銀公表の23日17時ドル円は161.72–73円、ユーロドル1.0683–84。日本株は日経・TOPIXともに下落したが、議事要旨の単独寄与は未確認。",
+      "analysis": "前回：12月の利上げ後も、円や銀行株の実際の反応を重視していた。 今回の解釈：過去の議論は追加利上げの条件を示すが、次回の時期や利上げ幅を決めない。23日17時観測で円高への転換は確認できない。 織り込み：公表日は東京23日。独立した価格寄与や金利先物の織り込み量は未確認。 反証：議事要旨は10月分で、12月の会合結果と混同不可。円は東京17時161円台後半。 見方を変える条件：総裁講演や都区部CPI後に国内金利と円がともに上昇し、銀行が不動産を上回るか。",
+      "japan_impact": "日銀の政策金利見通し → 国内金利と円の実反応 → 銀行の利ざや期待、REIT・不動産の資金調達、輸出株の円換算利益。",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "source_urls": [
+        "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+        "https://www.boj.or.jp/en/about/calendar/",
+        "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
+        "https://minkabu.jp/news/4691214"
+      ],
+      "related_assets": [
+        "USD/JPY",
+        "TOPIX",
+        "日経平均"
+      ],
+      "related_japan_sectors": [
+        "銀行",
+        "不動産・REIT",
+        "自動車"
+      ],
+      "importance": "高",
+      "confidence": "確認済み事実と条件付き解釈を区別"
+    },
+    {
+      "title": "輸出管理法案：買い戻しでも許可要件のリスクは残る",
+      "fact": "米下院は21日、半導体輸出管理に関するS.6088を331対0で可決。確認した下院記録は議決であり、成立・施行や最終的な許可の適用を示さない。",
+      "published_at": "2026-12-21 米東部（下院採決日）",
+      "market_reaction": "米22日は半導体が急落。東京23日は装置株が日経を押し下げたが、東京引け後の米23日にはNVIDIA・Broadcomが反発。",
+      "analysis": "前回：前回は、法案と既存規制を区別しつつ米半導体安からの日本株波及を警戒。 今回の解釈：米23日の反発は警戒の巻き戻しを示唆するが、対中売上・許可条件に関するリスクの消滅を示さない。一連の価格変動に占める法案の寄与は特定できない。 織り込み：規制懸念の価格反応は観測。最終内容や売上寄与の織り込みは測れない。 反証：米大型半導体の買い戻しが発生。法案の影響度は対象品目・許可・日本企業の売上構成によって異なる。 見方を変える条件：成立・施行日、対象品目、経産省や企業の正式説明を確認し、受注やガイダンスの影響が判明した段階で見直す。",
+      "japan_impact": "最終条文・許可条件 → 中国向け装置の受注・出荷見通し → 日本の装置・部材各社の利益見積もり。",
+      "source_url": "https://clerk.house.gov/Votes/2026382",
+      "source_urls": [
+        "https://clerk.house.gov/Votes/2026382",
+        "https://s.kabutan.jp/news/n202612230860/",
+        "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+      ],
+      "related_assets": [
+        "日経平均",
+        "NASDAQ総合",
+        "NVIDIA",
+        "Broadcom"
+      ],
+      "related_japan_sectors": [
+        "半導体製造装置",
+        "精密機器",
+        "電子部材"
+      ],
+      "importance": "高",
+      "confidence": "確認済み事実と条件付き解釈を区別"
     }
   ],
   "policy": {
     "economic_indicators": {
-      "fact": "12月23日22:30 JSTに米GDP第3推計・11月PCE。12月25日に東京都区部12月CPI、12月28日8:50 JSTに日銀主な意見。予想値は一次資料で未確認。",
+      "fact": "BEAの11月PCE物価は前年同月比+3.8%（10月+3.9%）、コア+3.4%。前月比は総合+0.1%、コア+0.2%、実質消費+0.3%。7〜9月期GDP第3推計は年率+4.3%で前回推計と同じ。",
       "source_urls": [
-        "https://www.bea.gov/news/schedule",
-        "https://www.stat.go.jp/data/cpi/1582.html",
-        "https://www.boj.or.jp/en/about/calendar"
+        "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
       ]
     },
     "central_banks": {
-      "fact": "日銀は12月21日から政策金利1.5%程度を適用。17時USD/JPYは161.73-75円。",
+      "fact": "日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。 24日の総裁講演は予定時刻未定。",
       "source_urls": [
-        "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-        "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm"
+        "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+        "https://www.boj.or.jp/en/about/calendar/"
       ]
     },
     "trade_tariffs": {
-      "fact": "米下院はS.6088を331対0で可決。成立・施行前であり、決定済みの規制実務とは扱わない。",
+      "fact": "米下院は21日、半導体輸出管理に関するS.6088を331対0で可決。確認した下院記録は議決であり、成立・施行や最終的な許可の適用を示さない。",
       "source_urls": [
         "https://clerk.house.gov/Votes/2026382"
       ]
     },
     "sanctions": {
-      "fact": "制裁・地政学材料の全件確認は未完了。未調査を新規材料なしと扱わない。",
-      "source_urls": []
+      "fact": "中東情勢と原油反落の報道は照合したが、海上輸送障害の新規実績や原油先物限月・在庫は照合未了。確定値や単独原因を掲載しない。",
+      "source_urls": [
+        "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd"
+      ]
     }
   },
   "scenarios": [
     {
-      "name": "ベース",
-      "conditions": "米半導体安が日本半導体を圧迫する一方、TOPIX型内需・自動車が吸収。USD/JPYは161円台。",
-      "impact_on_japan": "日経平均は上値が重く、TOPIX優位と業種選別。",
+      "name": "基本",
+      "conditions": "米半導体の反発を受け装置株に買い戻し。ただし東京の業種幅は狭く、米金利は高止まり。",
+      "impact_on_japan": "半導体の短期反発と、日本株全体の方向を分ける。寄り後の継続を優先。",
       "strong_sectors": [
-        "輸送用機器",
-        "不動産",
-        "内需"
+        "半導体装置（条件付き）"
       ],
       "weak_sectors": [
-        "半導体",
-        "電機・精密"
+        "高PER株（長期金利が上がる場合）"
       ],
-      "invalidation": "米半導体がS&P500を上回り、日本電機・精密がTOPIXを上回る。"
+      "invalidation": "寄り後に装置・電機がTOPIXを下回れば、買い戻しの見立てを取り下げる。"
     },
     {
       "name": "上振れ",
-      "conditions": "PCE下振れ・米金利低下と半導体反発が同時進行。",
-      "impact_on_japan": "半導体・高PERへ買い戻しが広がる。",
+      "conditions": "日経・TOPIXがともに上昇し、東証プライム値上がりが過半。ドル円・米金利は急変しない。",
+      "impact_on_japan": "半導体以外の景気敏感、内需にも反発が広がる。",
       "strong_sectors": [
-        "半導体",
-        "情報通信",
-        "機械"
+        "電機・精密",
+        "機械",
+        "内需"
       ],
-      "weak_sectors": [],
-      "invalidation": "米半導体続落または日本の市場幅悪化。"
+      "weak_sectors": [
+        "相対的にはディフェンシブ"
+      ],
+      "invalidation": "上昇銘柄数が再び劣勢、またはTOPIXがマイナスへ反転。"
     },
     {
       "name": "下振れ",
-      "conditions": "PCE上振れ・米金利上昇、半導体続落、円高が併発。",
-      "impact_on_japan": "半導体・輸出・高PERが下落し、防御株へ退避。",
+      "conditions": "輸出管理の正式な追加情報、米金利上昇、原油再上昇のいずれかを確認し、東京の物色が細る。",
+      "impact_on_japan": "半導体装置・高PER株が再び劣後。原油高の場合のみ空運・運輸にもコスト圧力。",
       "strong_sectors": [
-        "食品",
-        "通信",
-        "医薬"
+        "ディフェンシブ（相対）"
       ],
       "weak_sectors": [
-        "半導体",
-        "自動車",
-        "不動産"
+        "半導体装置",
+        "空運（原油再上昇時）"
       ],
-      "invalidation": "米金利低下と市場幅改善。"
+      "invalidation": "正式条件の緩和、米金利低下、または電機・精密の相対反発と市場幅の改善。"
     }
   ],
   "market_data": [
     {
       "market": "S&P500",
-      "price": "7,318.07",
-      "change": "-0.42%",
-      "basis_time": "2026-12-22 日足終値",
-      "source": "AP/Reuters",
-      "confidence": "PASS",
+      "price": "7378.44",
+      "change": "+0.82%",
+      "basis_time": "2026-12-23 現地終値",
+      "source": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+      "confidence": "確認済",
       "status": "取得成功"
     },
     {
       "market": "NASDAQ総合",
-      "price": "24,745.98",
-      "change": "-1.08%",
-      "basis_time": "2026-12-22 日足終値",
-      "source": "AP/Reuters",
-      "confidence": "PASS",
+      "price": "25028.96",
+      "change": "+1.14%",
+      "basis_time": "2026-12-23 現地終値",
+      "source": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+      "confidence": "確認済",
       "status": "取得成功"
     },
     {
       "market": "NYダウ",
-      "price": "49,781.23",
-      "change": "-0.04%",
-      "basis_time": "2026-12-22 日足終値",
-      "source": "AP",
-      "confidence": "PASS",
+      "price": "50106.46",
+      "change": "+0.65%",
+      "basis_time": "2026-12-23 現地終値",
+      "source": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+      "confidence": "確認済",
       "status": "取得成功"
     },
     {
       "market": "Russell2000",
-      "price": "2,676.87",
-      "change": "-0.70%",
-      "basis_time": "2026-12-22 日足終値",
-      "source": "AP",
-      "confidence": "PASS",
+      "price": "2688.78",
+      "change": "+0.44%",
+      "basis_time": "2026-12-23 現地終値",
+      "source": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+      "confidence": "確認済",
       "status": "取得成功"
     },
     {
-      "market": "米半導体",
-      "price": "終値水準不掲載",
-      "change": "約-4.6%",
-      "basis_time": "2026-12-22 日足騰落率",
-      "source": "Reuters",
-      "confidence": "QUALIFIED",
-      "status": "公式ページ間の終値不一致"
-    },
-    {
-      "market": "日経225",
-      "price": "61,013.60",
-      "change": "-0.69%",
-      "basis_time": "2026-12-22 現物終値",
-      "source": "Nikkei Indexes",
-      "confidence": "PASS",
+      "market": "日経平均株価",
+      "price": "60196.63",
+      "change": "-1.34%",
+      "basis_time": "2026-12-23 現地終値",
+      "source": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
+      "confidence": "確認済",
       "status": "取得成功"
     },
     {
-      "market": "TOPIX",
-      "price": "3,921.51",
-      "change": "+0.30%",
-      "basis_time": "2026-12-22 現物終値",
-      "source": "JPX",
-      "confidence": "PASS",
-      "status": "取得成功"
-    },
-    {
-      "market": "USD/JPY",
-      "price": "161.52-54",
-      "change": "値種別が異なるため算出せず",
-      "basis_time": "2026-12-22 17:00 JSTスポット",
-      "source": "日本銀行",
-      "confidence": "PASS",
-      "status": "取得成功"
-    },
-    {
-      "market": "EUR/USD",
-      "price": "1.0685-87",
-      "change": "値種別が異なるため算出せず",
-      "basis_time": "2026-12-22 17:00 JSTスポット",
-      "source": "日本銀行",
-      "confidence": "PASS",
+      "market": "TOPIX（東証株価指数）",
+      "price": "3899.59",
+      "change": "-0.56%",
+      "basis_time": "2026-12-23 現地終値",
+      "source": "https://minkabu.jp/news/4691214",
+      "confidence": "確認済",
       "status": "取得成功"
     },
     {
       "market": "米2年債利回り",
-      "price": "4.81%",
-      "change": "前日比は掲載せず",
-      "basis_time": "2026-12-18 Treasury",
-      "source": "U.S. Treasury",
-      "confidence": "QUALIFIED",
-      "status": "前回確認値"
+      "price": "4.86",
+      "change": "+1bp",
+      "basis_time": "2026-12-23 米財務省CMT 15:30 ET頃",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "confidence": "確認済",
+      "status": "取得成功"
     },
     {
       "market": "米10年債利回り",
-      "price": "4.98%",
-      "change": "前日比は掲載せず",
-      "basis_time": "2026-12-18 Treasury",
-      "source": "U.S. Treasury",
-      "confidence": "QUALIFIED",
-      "status": "前回確認値"
+      "price": "5.03",
+      "change": "+1bp",
+      "basis_time": "2026-12-23 米財務省CMT 15:30 ET頃",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "confidence": "確認済",
+      "status": "取得成功"
     },
     {
-      "market": "2年-10年スプレッド",
+      "market": "USD/JPY（日銀17時・中値）",
+      "price": "161.725",
+      "change": "+1bp",
+      "basis_time": "2026-12-23 日銀17:00 JST気配中値（終値ではない）",
+      "source": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
+      "confidence": "確認済",
+      "status": "取得成功"
+    },
+    {
+      "market": "EUR/USD（日銀17時・中値）",
+      "price": "1.06835",
+      "change": "-0.02%",
+      "basis_time": "2026-12-23 日銀17:00 JST気配中値（終値ではない）",
+      "source": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
+      "confidence": "確認済",
+      "status": "取得成功"
+    },
+    {
+      "market": "VIX",
+      "price": "15.86",
+      "change": "-8.59%",
+      "basis_time": "2026-12-23 現地終値",
+      "source": "https://finance.yahoo.com/quote/%5EVIX/history/",
+      "confidence": "確認済",
+      "status": "取得成功"
+    },
+    {
+      "market": "米ドル指数（DXY）",
+      "price": "106.35",
+      "change": "+0.24%",
+      "basis_time": "12/23 NY時間のReuters観測（日足終値・厳密な観測時刻は未確認）",
+      "source": "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
+      "confidence": "観測値のみ",
+      "status": "取得済"
+    },
+    {
+      "market": "米2年・10年スプレッド",
       "price": "+17bp",
-      "change": "同一基準日で計算",
-      "basis_time": "2026-12-18 Treasury",
-      "source": "U.S. Treasury",
-      "confidence": "QUALIFIED",
-      "status": "前回確認値"
+      "change": "0bp",
+      "basis_time": "2026-12-23同一米財務省CMT",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "confidence": "確認済",
+      "status": "計算成功"
     },
     {
-      "market": "BTC",
-      "price": "47,580.80",
-      "change": "+6.0%",
-      "basis_time": "2026-12-22 Reuters確認時点",
-      "source": "Reuters",
-      "confidence": "QUALIFIED",
-      "status": "現在値"
+      "market": "TOPIX参考 1306 ETF",
+      "price": "409.5円",
+      "change": "-0.68%",
+      "basis_time": "12/23 東証15:30終値。現物TOPIXとは別。",
+      "source": "https://etf.kabumap.com/servlets/etf/Action?SRC=page%2Fbasic&codetext=1306",
+      "confidence": "同日終値確認済",
+      "status": "取得成功"
     },
     {
-      "market": "DXY / VIX / Gold / Silver / WTI / Brent / ETH",
-      "price": "掲載せず",
-      "change": "同一基準終値・限月未確認",
-      "basis_time": "2026-12-22",
-      "source": "取得不能または不整合",
-      "confidence": "QUALIFIED",
-      "status": "除外"
+      "market": "NASDAQ100",
+      "price": "27865.04",
+      "change": "+1.22%",
+      "basis_time": "12/23 現地日足終値",
+      "source": "https://finance.yahoo.com/quote/%5ENDX/history/?p=%5ENDX",
+      "confidence": "日足終値行を確認済",
+      "status": "取得成功"
+    },
+    {
+      "market": "PHLX半導体（SOX）",
+      "price": "9831.26",
+      "change": "+1.75%",
+      "basis_time": "12/23 現地日足終値",
+      "source": "https://finance.yahoo.com/quote/%5ESOX/history/",
+      "confidence": "日足終値行を確認済",
+      "status": "取得成功"
     }
   ],
   "market_overview": [
     {
-      "asset": "米国株",
-      "view": "主要指数は下落。NASDAQ-1.08%、S&P500-0.42%。",
-      "status": "確認済"
-    },
-    {
       "asset": "日本株",
-      "view": "日経-0.69%、TOPIX+0.30%で分岐。",
+      "view": "23日の日経安にTOPIXも追随。ただし日経225の騰落とプライム全体に差。鉱業・石油石炭が逆行。",
       "status": "確認済"
     },
     {
-      "asset": "市場内部",
-      "view": "米半導体は約4.6%安。一方、S&P500構成銘柄の過半は上昇。",
-      "status": "QUALIFIED"
+      "asset": "米国株",
+      "view": "大型半導体反発。NASDAQ市場の騰落数は下落優勢。VIXは15.86。",
+      "status": "確認済"
     },
     {
       "asset": "金利・為替",
-      "view": "USD/JPYは22日17時161.52-54円。米2年4.81%、10年4.98%は18日の同一日確認値。",
-      "status": "QUALIFIED"
+      "view": "2年4.86%、10年5.03%とも+1bp。ドル高の時点観測は金利の小幅上昇と整合するが単独因果は未確認。",
+      "status": "確認済"
     },
     {
-      "asset": "商品・暗号資産",
-      "view": "BTCはReuters確認時点47,580.80（+6%）。商品先物は限月不明で除外。",
-      "status": "QUALIFIED"
+      "asset": "商品",
+      "view": "米原油反落の報道あり。正確な限月・清算値・在庫量は未照合につき非掲載。空運・鉱業の評価は24日東京で確認。",
+      "status": "限定・確定値非掲載"
+    },
+    {
+      "asset": "暗号資産",
+      "view": "BTCの米時間下落報道は確認したが24時間市場で同時点のBTC・ETH日足を照合できず、株高の広がり判断には用いない。",
+      "status": "限定・確定値非掲載"
     }
   ],
   "market_move_explanation": {
-    "title": "半導体集中売りで日経・NASDAQが劣後、広い市場は相対的に底堅い",
-    "move": "日経-0.69%対TOPIX+0.30%、NASDAQ-1.08%対S&P500-0.42%。米半導体は約4.6%安。",
-    "trigger": "米下院の半導体輸出管理法案可決後に関連株が下落。法案以外の同時材料もあり単一因果は断定しない。",
+    "title": "日経の下げは装置大手に集中、米半導体はその後に反発",
+    "move": "日経-1.34%、TOPIX-0.56%。その後の米NASDAQ総合+1.14%、S&P500+0.82%。",
+    "trigger": "23日東京で装置株の売りが続いた。背景候補は前夜の米半導体安と輸出許可への懸念。材料別寄与は推定しない。",
     "transmission_chain": [
-      "米下院がS.6088可決",
-      "米半導体が大幅下落",
-      "NASDAQが劣後",
-      "日本半導体に逆風",
-      "TOPIX型内需・自動車へ相対回転"
+      "前夜の米半導体安・輸出管理への懸念",
+      "23日東京の装置株安",
+      "日経平均の指数寄与に集中",
+      "次の米国取引で大型半導体反発",
+      "24日東京で装置株と市場の広がりを別々に確認"
     ],
     "hit_hardest": [
       {
-        "market": "米半導体",
-        "reason": "Reutersで終値約4.6%安。"
+        "market": "日経平均型大型半導体",
+        "reason": "装置2社で合計478.92円のマイナス寄与。"
       },
       {
-        "market": "日本の日経平均型半導体",
-        "reason": "日経がTOPIXを0.99pt下回る。"
+        "market": "空運・電気機器・ゴム製品",
+        "reason": "東証33業種のうち下落上位。"
       }
     ],
-    "relative_resilience": "TOPIX、輸送用機器、不動産、S&P500の非半導体多数銘柄。",
-    "japan_impact": "半導体は直接逆風。内需・自動車は相対優位候補だが追随を確認する。",
-    "confidence": "指数・法案・BOJ為替は高。半導体の正確な終値と業種全量は限定。",
-    "invalidation": "米半導体と日本電機・精密が市場全体を上回る。"
+    "relative_resilience": "鉱業、石油・石炭、海運は東京で上昇。TOPIXの下落幅は日経より0.78ポイント小さい。",
+    "japan_impact": "米大型半導体反発で買い戻し余地。ただしNASDAQ市場の騰落と米金利を踏まえ持続・広がりは未確認。",
+    "confidence": "指数・騰落数は高。規制法案単独の寄与・反発持続は低い。SOXは時刻付き終値行で確認し取引途中値は除外。",
+    "invalidation": "装置2社と電機・精密が相対高を維持すれば反発波及を認める。寄り天でTOPIX対比マイナスなら見送り。"
   },
   "internal_strength": {
-    "breadth": "S&P500構成銘柄の過半は上昇。NYSEは値下がりが値上がりを1.04倍上回った。NASDAQ全体の確定Breadthは未確認。",
-    "growth_value": "厳密なGrowth/Value指数は未収集。NASDAQ劣後とTOPIX優位だけで価値優位を断定しない。",
-    "large_small": "S&P500-0.42%対Russell2000-0.70%で大型が0.28pt優位。",
-    "semiconductors": "米半導体は約4.6%安でS&P500を大きく劣後。日本でも日経がTOPIXを0.99pt劣後。",
-    "financials": "日本銀行株は昼時点で弱かったが終値全量未確認のため掲載結論にしない。",
-    "japan": "日経-0.69%、TOPIX+0.30%。半導体大型株と広い市場が分岐。"
+    "breadth": "東証プライム706上昇・764下落・72変わらず。日経225は76上昇・147下落・2変わらず。NASDAQ市場は2,225上昇・2,460下落。比較母集団を混同しない。",
+    "growth_value": "正式な成長／割安指数の同時点比較は未確認。NASDAQ総合のS&P500比+0.32ポイントは構成の違いを含む。",
+    "large_small": "米S&P500+0.82%に対しRussell2000+0.44%。日本は日経とTOPIXで規模差を判定しない。",
+    "semiconductors": "日本は装置大手が日経の下落に大きく寄与。米NVIDIA・Broadcom反発。SOXは9,831.26、+1.75%。NASDAQ100は27,865.04、+1.22%。",
+    "financials": "日本の銀行連動ETFは-0.69%とTOPIX連動ETF-0.68%に近く、利上げ＝銀行株高とはいえない。米金融業種の同日値は非掲載。",
+    "japan": "東証33業種は9業種上昇。鉱業・石油石炭・海運優位、空運・電機・ゴム製品が下落上位。景気敏感全体の方向は一括評価しない。"
   },
-  "us_sector_etf_closes": [
-    {
-      "name": "米コミュニケーション・サービス（XLC）",
-      "ticker": "XLC",
-      "price": 113.99,
-      "previous": 111.12,
-      "change": 2.87,
-      "change_pct": 2.58,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xlc"
-    },
-    {
-      "name": "米一般消費財（XLY）",
-      "ticker": "XLY",
-      "price": 117.67,
-      "previous": 115.36,
-      "change": 2.31,
-      "change_pct": 2.0,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xly"
-    },
-    {
-      "name": "米生活必需品（XLP）",
-      "ticker": "XLP",
-      "price": 89.14,
-      "previous": 88.02,
-      "change": 1.12,
-      "change_pct": 1.27,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xlp"
-    },
-    {
-      "name": "米エネルギー（XLE）",
-      "ticker": "XLE",
-      "price": 60.05,
-      "previous": 58.69,
-      "change": 1.36,
-      "change_pct": 2.32,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xle"
-    },
-    {
-      "name": "米金融（XLF）",
-      "ticker": "XLF",
-      "price": 54.91,
-      "previous": 54.25,
-      "change": 0.66,
-      "change_pct": 1.22,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xlf"
-    },
-    {
-      "name": "米ヘルスケア（XLV）",
-      "ticker": "XLV",
-      "price": 178.04,
-      "previous": 177.8,
-      "change": 0.24,
-      "change_pct": 0.13,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xlv"
-    },
-    {
-      "name": "米資本財（XLI）",
-      "ticker": "XLI",
-      "price": 165.98,
-      "previous": 163.64,
-      "change": 2.34,
-      "change_pct": 1.43,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xli"
-    },
-    {
-      "name": "米素材（XLB）",
-      "ticker": "XLB",
-      "price": 48.96,
-      "previous": 48.47,
-      "change": 0.49,
-      "change_pct": 1.01,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xlb"
-    },
-    {
-      "name": "米不動産（XLRE）",
-      "ticker": "XLRE",
-      "price": 44.3,
-      "previous": 44.21,
-      "change": 0.09,
-      "change_pct": 0.2,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xlre"
-    },
-    {
-      "name": "米情報技術（XLK）",
-      "ticker": "XLK",
-      "price": 168.27,
-      "previous": 165.48,
-      "change": 2.79,
-      "change_pct": 1.69,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xlk"
-    },
-    {
-      "name": "米公益（XLU）",
-      "ticker": "XLU",
-      "price": 42.97,
-      "previous": 42.72,
-      "change": 0.25,
-      "change_pct": 0.59,
-      "status": "取得成功",
-      "market_date": "2026-12-18",
-      "previous_market_date": "2026-12-17",
-      "id": "sector_xlu"
-    }
-  ],
+  "us_sector_etf_closes": [],
   "monitoring_points": [
     {
-      "point": "半導体の相対力",
-      "watch": "米半導体、日本電機・精密、日経対TOPIX",
-      "change_condition": "米半導体と日本電機・精密が市場全体を上回れば慎重評価を弱める。"
+      "point": "半導体反発の東京への伝達",
+      "watch": "電機・精密のTOPIX比、アドバンテスト・東京エレクトロン、日経／TOPIX",
+      "change_condition": "装置2社と電機・精密が相対高を維持すれば反発波及を認める。寄り天でTOPIX対比マイナスなら見送り。",
+      "target": "半導体反発の東京への伝達",
+      "view_change_condition": "装置2社と電機・精密が相対高を維持すれば反発波及を認める。寄り天でTOPIX対比マイナスなら見送り。"
     },
     {
-      "point": "市場幅",
-      "watch": "東証プライム、S&P500構成銘柄、NYSE/NASDAQ Breadth",
-      "change_condition": "TOPIXも下落し値下がりが広がれば集中調整から全面安へ修正。"
+      "point": "市場の広がり",
+      "watch": "東証プライム騰落数、業種上昇数、TOPIX",
+      "change_condition": "TOPIX上昇と値上がり銘柄優勢が同時に続けば、指数の寄与度に依存しない反発とみる。",
+      "target": "市場の広がり",
+      "view_change_condition": "TOPIX上昇と値上がり銘柄優勢が同時に続けば、指数の寄与度に依存しない反発とみる。"
     },
     {
-      "point": "米GDP・PCE",
-      "watch": "23日22:30 JST、米2年・10年、USD/JPY",
-      "change_condition": "物価上振れと金利上昇なら高PER逆風、下振れと金利低下なら逆。"
+      "point": "金利・円・日銀講演",
+      "watch": "米2年4.86%と10年5.03%、ドル円、国内金利、銀行対不動産",
+      "change_condition": "円高・国内金利上昇が揃うなら銀行と不動産・輸出の強弱を再評価。日銀総裁講演は予定時刻未定。",
+      "target": "金利・円・日銀講演",
+      "view_change_condition": "円高・国内金利上昇が揃うなら銀行と不動産・輸出の強弱を再評価。日銀総裁講演は予定時刻未定。"
     },
     {
-      "point": "法案の進展",
-      "watch": "S.6088の大統領署名・施行規則・同盟国対応",
-      "change_condition": "署名・具体的対象確定で日本装置・材料の影響を再評価。"
+      "point": "原油と休日前後の流動性",
+      "watch": "原油の取引所別・限月別清算値、空運対鉱業、NYSE短縮",
+      "change_condition": "原油安と空運の相対上昇が同時に確認できればコスト改善を検討。供給不安再燃なら無効。",
+      "target": "原油と休日前後の流動性",
+      "view_change_condition": "原油安と空運の相対上昇が同時に確認できればコスト改善を検討。供給不安再燃なら無効。"
     }
   ],
   "data_quality": {
     "overall": "QUALIFIED",
     "missing": [
-      "Project正本4文書はGoogle Drive完全名検索で取得できず、会話内Instructionsと現行mainを適用。",
-      "12月22日の日本17業種・個別株全量、米11業種ETF、NASDAQ100、VIX終値を取得できず、依存主張を除外。",
-      "米半導体の公式ページ間で終値表示が不一致。Reutersの騰落率のみ採用。",
-      "Gold・Silver・WTI・Brentは限月と同一基準終値を確認できず除外。Copper欠測は全体停止理由にしない。",
-      "国内全適時開示・評価変更・通商制裁の全件確認は未完了。"
+      "米11業種ETF全量",
+      "DXYは時点観測のみ。日足欄から除外",
+      "商品限月・在庫、暗号資産の日足基準、未照合の日本個別ランキング",
+      "Project Instructions原本と指定のv2正本3点（添付・Drive・保存ファイルで確認不能）"
     ],
     "differences": [
-      "前回の日本全面高から、日経安・TOPIX高のローテーションへ。",
-      "米国は4日続伸から反落。ただしS&P500構成銘柄の過半上昇で全面安ではない。",
-      "半導体の相対弱さは-0.70%から約-4.6%へ拡大。"
+      "前回はTOPIX上昇・米半導体下落。東京23日は両指数安、その後の米国は大型半導体反発。"
     ],
     "excluded": [
-      "不一致の米半導体終値水準",
-      "日付不一致の日本業種・個別株ランキング",
-      "限月不明の商品先物",
-      "未確認のVIX・NASDAQ100・米業種終値",
-      "未確認のイベント予想値"
+      "米11業種ETF全量",
+      "DXYは時点観測のみ。日足欄から除外",
+      "商品限月・在庫、暗号資産の日足基準、未照合の日本個別ランキング"
     ],
     "cautions": [
-      "法案可決と施行済み規制を混同しない。",
-      "S&P500の多数上昇と指数下落を同時に扱い、全面安と断定しない。",
-      "米金利スプレッドは12月18日の同一基準日のみ。"
+      "東京23日引けと米23日引けは別時点。後者の日本現物の反応は24日寄り以降。",
+      "株価指数、ETF、日銀17時為替、CMTを区別。",
+      "休日前後の薄商い。Reutersの市場価格は事実、同時発生から単独因果は断定しない。"
     ],
     "quality_gates": {
-      "date_value_type": "PASS（確認済み項目）／未取得項目を除外",
-      "sources": "PASS（掲載事実）",
+      "date_value_type": "PASS（採用品目）",
+      "sources": "PASS（採用品目）",
       "no_imputation": "PASS",
       "fact_reaction_analysis_separation": "PASS",
       "japan_transmission": "PASS"
     }
   },
   "final_conclusion": {
-    "stance": "QUALIFIED",
-    "summary": "日本株は22日に日経平均-0.69%とTOPIX+0.30%が分岐し、前日の広い上昇から半導体売り・内需と自動車へのローテーションへ移った。米国はS&P500-0.42%、NASDAQ-1.08%、Russell2000-0.70%で4日続伸が終了し、半導体の大幅安が主因候補となった。ただしS&P500構成銘柄の過半は上昇しており、全面的なリスクオフとは評価しない。23日の日本株は半導体が明確な逆風、TOPIX型内需・自動車には相対優位候補。22:30 JSTの米GDP・PCE後の米金利とUSD/JPYが次の変更条件。",
-    "key_risk": "米半導体の追加下落とGDP・PCE後の金利・為替変動。",
-    "change_condition": "米半導体・日本電機の相対回復で上方、TOPIXも下落し市場幅悪化なら下方修正。"
+    "stance": "半導体の買い戻しはあり得るが広がりを見極める",
+    "summary": "23日の東京では日経-1.34%、TOPIX-0.56%。前回の日経安・TOPIX高から両指数安へ変わったが、日経下落の約59%を装置大手2銘柄が占めた。その後の米国ではNASDAQ総合+1.14%、S&P500+0.82%、小型株+0.44%。大型半導体は反発した一方、NASDAQ市場では値下がり銘柄が多く、広いリスク選好の回復とはまだ言いにくい。日本の24日は半導体の反発余地と、その上昇がTOPIXや他業種に広がるかを分けて見る。",
+    "key_risk": "米金利高止まり、輸出管理法案の最終条件、クリスマス前の薄商い。",
+    "change_condition": "装置2社と電機・精密が相対高を維持すれば反発波及を認める。寄り天でTOPIX対比マイナスなら見送り。 TOPIX上昇と値上がり銘柄優勢が同時に続けば、指数の寄与度に依存しない反発とみる。"
   },
   "japan_equities_preview": {
-    "summary": "半導体逆風とTOPIX型ローテーションを分けて確認",
+    "summary": "23日の東京では日経-1.34%、TOPIX-0.56%。前回の日経安・TOPIX高から両指数安へ変わったが、日経下落の約59%を装置大手2銘柄が占めた。その後の米国ではNASDAQ総合+1.14%、S&P500+0.82%、小型株+0.44%。大型半導体は反発した一方、NASDAQ市場では値下がり銘柄が多く、広いリスク選好の回復とはまだ言いにくい。日本の24日は半導体の反発余地と、その上昇がTOPIXや他業種に広がるかを分けて見る。",
     "top_materials": [
-      "日本22日は日経平均61,013.60円（-0.69%）に対し、TOPIXは3,921.51（+0.30%）。半導体大型株が日経を押し下げる一方、輸送用機器・不動産などがTOPIXを支え、前日の全面高からローテーションへ変化した。",
-      "米22日はS&P500 7,318.07（-0.42%）、NASDAQ総合24,745.98（-1.08%）、ダウ49,781.23（-0.04%）、Russell2000 2,676.87（-0.70%）。4日続伸は途切れたが、S&P500構成銘柄の過半は上昇し、時価総額の大きい半導体株の下落が指数を押し下げた。",
-      "米下院は12月21日にExport Controls Modernization Act（S.6088）を331対0で可決。高度な集積回路の輸出等に許可を求める法案で、成立・施行前の段階を決定済み規制と扱わない。",
-      "Reutersによると米半導体指数は終値で約4.6%安。NASDAQ公式ページ間で終値表示が一致しなかったため、正確な終値水準は掲載せず、方向と大幅下落のみを採用する。",
-      "BOJ公表の22日17時USD/JPYは161.52-54円、EUR/USDは1.0685-87。23日22:30 JSTの米GDP第3推計・11月PCEを前に、金利・為替・半導体の再反応を監視する。"
+      "日本株：日経-1.34%、TOPIXも反落｜これまで：22日は日経安でもTOPIXは上昇し、売りは大型半導体に偏っていた。 今回：23日の日経平均は60,196.63円（-816.97円、-1.34%）。TOPIXは3,899.59（-21.92、-0.56%）。日経225の76銘柄が上昇、147が下落。 見方：23日はTOPIXも反落し、下落の範囲がやや広がった。ただし日経225と東証プライムの騰落数の差から、全面安ではなく指数寄与度の高い銘柄の弱さがなお大きい。 日本株：米22日半導体安・輸出規制への懸念 → 国内装置株のリスク評価 → 日経平均の相対劣後。米23日の反発は東京23日引け後。",
+      "米国株：大型半導体が反発、騰落の広がりは弱い｜これまで：22日は半導体の急落がNASDAQを押し下げた。 今回：米23日終値はS&P500 7,378.44（+0.82%）、NASDAQ総合25,028.96（+1.14%）、ダウ50,106.46（+0.65%）、Russell2000 2,688.78（+0.44%）。 見方：大型半導体の買い戻しが主導した反発とみる。小型株も上昇したがS&P500に0.38ポイント劣後。成長・割安の正式指数比較ではなく、指数差は構成の違いを示すもの。 日本株：米大型半導体の反発 → 日本の半導体装置株の売り一巡期待 → 日経寄与度の高い銘柄から反発しうるが、内需波及は別に確認。",
+      "米PCE：総合は鈍化、コアは前年比3.4%｜これまで：前回は物価・成長の同時発表待ち。 今回：BEAの11月PCE物価は前年同月比+3.8%（10月+3.9%）、コア+3.4%。前月比は総合+0.1%、コア+0.2%、実質消費+0.3%。7〜9月期GDP第3推計は年率+4.3%で前回推計と同じ。 見方：総合とコアの前年比、月次の鈍化を分ける。景気は底堅いがGDPは上方改定ではない。米株高と金利・ドル高が同居しており、株高を金融緩和期待とは読まない。 日本株：米コア物価の粘り → 米短期金利とドルに上昇圧力 → 円換算の輸出採算には支え、高PER株には割引率が重し。銀行は国内金利と利ざやを併せて判断。",
+      "日銀：10月議事要旨を公表、新たな利上げ決定ではない｜これまで：12月の利上げ後も、円や銀行株の実際の反応を重視していた。 今回：日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。 見方：過去の議論は追加利上げの条件を示すが、次回の時期や利上げ幅を決めない。23日17時観測で円高への転換は確認できない。 日本株：日銀の政策金利見通し → 国内金利と円の実反応 → 銀行の利ざや期待、REIT・不動産の資金調達、輸出株の円換算利益。",
+      "輸出管理法案：買い戻しでも許可要件のリスクは残る｜これまで：前回は、法案と既存規制を区別しつつ米半導体安からの日本株波及を警戒。 今回：米下院は21日、半導体輸出管理に関するS.6088を331対0で可決。確認した下院記録は議決であり、成立・施行や最終的な許可の適用を示さない。 見方：米23日の反発は警戒の巻き戻しを示唆するが、対中売上・許可条件に関するリスクの消滅を示さない。一連の価格変動に占める法案の寄与は特定できない。 日本株：最終条文・許可条件 → 中国向け装置の受注・出荷見通し → 日本の装置・部材各社の利益見積もり。"
     ],
     "focus_sectors": [
-      "半導体",
-      "輸送用機器",
-      "不動産",
-      "内需"
+      "半導体装置・電機精密",
+      "銀行／不動産",
+      "空運／鉱業"
     ],
     "top_stories": [],
     "total_story_count": 0
   },
   "what_changed": {
-    "previous_report_date": "2026-12-22",
+    "previous_report_date": "2026-12-23",
     "changed": [
-      "日本は日経安・TOPIX高へ分岐。",
-      "米主要指数は反落し半導体の弱さが拡大。",
-      "米下院S.6088可決を確認。成立・施行とは分離。"
+      "日経とTOPIXがともに下落。本日の反発候補は東京引け後の米半導体反発。",
+      "GDP・PCEは予定から実績へ。米金利は小幅上昇、ドル高と株高が同居。"
     ],
     "unchanged": [
-      "AI需要の中期背景。",
-      "取得不能業種・限月不明商品を除外。",
-      "全開示・評価変更の非網羅性。"
+      "輸出管理法案を成立・施行済みと扱わない。薄商い、米コア物価、日本の為替反応を監視。"
     ]
   },
   "publication_policy": {
     "status": "QUALIFIED",
-    "updated_at": "2026-12-23T06:55:00+09:00",
-    "note": "確認済み指数・法案・為替・一次日程のみ公開。不一致の半導体終値と未取得業種・商品依存主張を除外。"
+    "updated_at": "2026-12-24T06:51:18+09:00",
+    "note": "QUALIFIED：正本および同日確認できない系列・未照合の個別順位を除外。確認した指数・為替・CMT・一次資料は区分して掲載。",
+    "copper_included": false
   },
   "market_context_themes": [
     {
@@ -974,6 +961,18 @@
           "source_ids": [
             "dec22-us-close"
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "title": "PCE公表と金利・株高の同時進行",
+          "fact": "BEAの11月PCE物価は前年同月比+3.8%（10月+3.9%）、コア+3.4%。前月比は総合+0.1%、コア+0.2%、実質消費+0.3%。7〜9月期GDP第3推計は年率+4.3%で前回推計と同じ。",
+          "market_impact": "米財務省CMTは2年4.86%、10年5.03%、ともに前日比+1bp。差は+17bpで前日と同じ。ReutersのNY時間観測ではドル指数106.35、前日比+0.24%。 総合とコアの前年比、月次の鈍化を分ける。景気は底堅いがGDPは上方改定ではない。米株高と金利・ドル高が同居しており、株高を金融緩和期待とは読まない。",
+          "source_ids": [
+            "bea-pce-20261223",
+            "bea-gdp-20261223",
+            "dec23-treasury",
+            "dec23-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -981,16 +980,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-21",
-        "text": "S&P500+0.66%、NASDAQ+0.52%。米2年・10年の最新同日公式値は12月17日。"
+        "date": "2026-12-23",
+        "text": "BEAの11月PCE物価は前年同月比+3.8%（10月+3.9%）、コア+3.4%。前月比は総合+0.1%、コア+0.2%、実質消費+0.3%。7〜9月期GDP第3推計は年率+4.3%で前回推計と同じ。"
       },
       "market_reaction": {
-        "date": "2026-12-21",
-        "text": "株高は確認したがPCE前の金利反応は未確認で、政策方向を株価だけから断定しない。"
+        "date": "2026-12-23",
+        "text": "米財務省CMTは2年4.86%、10年5.03%、ともに前日比+1bp。差は+17bpで前日と同じ。ReutersのNY時間観測ではドル指数106.35、前日比+0.24%。"
       },
-      "current_view": "景気耐久力と物価粘着の両方を12月23日のGDP・PCEで再評価。",
-      "japan_impact": "銀行・不動産・高PER・輸出を円と国内金利で選別。",
-      "counter_evidence": "PCE下振れと米金利低下、または上振れと株高継続。",
+      "current_view": "総合とコアの前年比、月次の鈍化を分ける。景気は底堅いがGDPは上方改定ではない。米株高と金利・ドル高が同居しており、株高を金融緩和期待とは読まない。",
+      "japan_impact": "米コア物価の粘り → 米短期金利とドルに上昇圧力 → 円換算の輸出採算には支え、高PER株には割引率が重し。銀行は国内金利と利ざやを併せて判断。",
+      "counter_evidence": "総合PCE前年比とコア前月比は鈍化。金利の日次上昇は両年限とも1bpにとどまる。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -1068,7 +1067,11 @@
         "dec18-boj-market",
         "dec20-bea-schedule",
         "dec21-us-close",
-        "dec22-us-close"
+        "dec22-us-close",
+        "bea-pce-20261223",
+        "bea-gdp-20261223",
+        "dec23-treasury",
+        "dec23-us-close"
       ]
     },
     {
@@ -1515,6 +1518,18 @@
             "house-s6088",
             "dec22-us-close"
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "title": "装置株は東京で続落、次の米国市場は反発",
+          "fact": "米23日終値はS&P500 7,378.44（+0.82%）、NASDAQ総合25,028.96（+1.14%）、ダウ50,106.46（+0.65%）、Russell2000 2,688.78（+0.44%）。",
+          "market_impact": "ReutersによるとNVIDIA+4.4%、Broadcom+2.8%、S&P500情報技術+1.35%。NASDAQ市場は2,225銘柄上昇・2,460下落。米取引所の商いは125.3億株で直近20日平均190億株を下回った。 大型半導体の買い戻しが主導した反発とみる。小型株も上昇したがS&P500に0.38ポイント劣後。成長・割安の正式指数比較ではなく、指数差は構成の違いを示すもの。 SOXは+1.75%の終値を確認。",
+          "source_ids": [
+            "dec23-us-close",
+            "dec23-nikkei",
+            "dec23-jp-close",
+            "dec23-sox-close"
+          ]
         }
       ],
       "initial_view": {
@@ -1522,16 +1537,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-21",
-        "text": "SOX-0.70%、S&P500+0.66%。日本でも東京エレクトロン、ルネサス、KOKUSAI ELECTRICが下落。"
+        "date": "2026-12-23",
+        "text": "米23日終値はS&P500 7,378.44（+0.82%）、NASDAQ総合25,028.96（+1.14%）、ダウ50,106.46（+0.65%）、Russell2000 2,688.78（+0.44%）。"
       },
       "market_reaction": {
-        "date": "2026-12-21",
-        "text": "AI長期需要を否定せず、短期の価格反応は半導体一律高から銘柄選別へ。"
+        "date": "2026-12-23",
+        "text": "ReutersによるとNVIDIA+4.4%、Broadcom+2.8%、S&P500情報技術+1.35%。NASDAQ市場は2,225銘柄上昇・2,460下落。米取引所の商いは125.3億株で直近20日平均190億株を下回った。"
       },
-      "current_view": "需要拡大の長期背景は維持するが、短期はSOXと日本電機・精密の相対回復を確認する。",
-      "japan_impact": "日本装置・材料の寄り後持続性を確認。",
-      "counter_evidence": "SOXがS&P500を上回り、日本電機・精密もTOPIXを上回る。",
+      "current_view": "大型半導体の買い戻しが主導した反発とみる。小型株も上昇したがS&P500に0.38ポイント劣後。成長・割安の正式指数比較ではなく、指数差は構成の違いを示すもの。",
+      "japan_impact": "米大型半導体の反発 → 日本の半導体装置株の売り一巡期待 → 日経寄与度の高い銘柄から反発しうるが、内需波及は別に確認。",
+      "counter_evidence": "NASDAQ市場の下落銘柄が上昇銘柄を上回り、薄商い。SOXは+1.75%だが、市場全体へ波及したとはいえない。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -1610,7 +1625,11 @@
         "dec17-us-close",
         "dec21-us-close",
         "house-s6088",
-        "dec22-us-close"
+        "dec22-us-close",
+        "dec23-us-close",
+        "dec23-nikkei",
+        "dec23-jp-close",
+        "dec23-sox-close"
       ]
     },
     {
@@ -2025,6 +2044,18 @@
             "dec22-nikkei",
             "dec22-boj-fx"
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "title": "10月議事要旨の公表と円の実反応",
+          "fact": "日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。",
+          "market_impact": "日銀公表の23日17時ドル円は161.72–73円、ユーロドル1.0683–84。日本株は日経・TOPIXともに下落したが、議事要旨の単独寄与は未確認。 過去の議論は追加利上げの条件を示すが、次回の時期や利上げ幅を決めない。23日17時観測で円高への転換は確認できない。",
+          "source_ids": [
+            "boj-minutes-20261223",
+            "boj-fx-20261223",
+            "dec23-nikkei",
+            "dec23-jp-close"
+          ]
         }
       ],
       "initial_view": {
@@ -2032,16 +2063,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-21",
-        "text": "BOJ公表17時USD/JPYは161.73-75円。日経+1.58%、TOPIX+1.70%。"
+        "date": "2026-12-23",
+        "text": "日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。"
       },
       "market_reaction": {
-        "date": "2026-12-21",
-        "text": "利上げ適用と持続的円高は同時に確認されず、日本株は広く上昇。"
+        "date": "2026-12-23",
+        "text": "日銀公表の23日17時ドル円は161.72–73円、ユーロドル1.0683–84。日本株は日経・TOPIXともに下落したが、議事要旨の単独寄与は未確認。"
       },
-      "current_view": "政策変更そのものより、円・国内金利と銀行、不動産、輸出の実反応を重視。",
-      "japan_impact": "銀行対不動産・高PER、輸出を分ける。",
-      "counter_evidence": "USD/JPYが160円台前半へ低下し、国内金利上昇と輸出株劣後が同時進行。",
+      "current_view": "過去の議論は追加利上げの条件を示すが、次回の時期や利上げ幅を決めない。23日17時観測で円高への転換は確認できない。",
+      "japan_impact": "日銀の政策金利見通し → 国内金利と円の実反応 → 銀行の利ざや期待、REIT・不動産の資金調達、輸出株の円換算利益。",
+      "counter_evidence": "議事要旨は10月分で、12月の会合結果と混同不可。円は東京17時161円台後半。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -2119,7 +2150,11 @@
         "dec18-boj-schedule",
         "dec21-boj-fx",
         "dec22-nikkei",
-        "dec22-boj-fx"
+        "dec22-boj-fx",
+        "boj-minutes-20261223",
+        "boj-fx-20261223",
+        "dec23-nikkei",
+        "dec23-jp-close"
       ]
     }
   ],
@@ -3137,88 +3172,118 @@
       "publisher": "日本銀行",
       "published_date": "2026-12-22",
       "source_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf"
+    },
+    "dec23-nikkei": {
+      "title": "日経平均日次サマリー",
+      "publisher": "Nikkei Indexes",
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
+      "published_date": "2026-12-23"
+    },
+    "dec23-jp-close": {
+      "title": "日経平均大引け・市場幅",
+      "publisher": "株探",
+      "source_url": "https://minkabu.jp/news/4691214",
+      "published_date": "2026-12-23"
+    },
+    "dec23-us-close": {
+      "title": "米23日終値と市場内部",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+      "published_date": "2026-12-23"
+    },
+    "dec23-treasury": {
+      "title": "米財務省同日CMT",
+      "publisher": "U.S. Treasury",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "published_date": "2026-12-23"
+    },
+    "dec23-sox-close": {
+      "title": "PHLX半導体指数の日足終値",
+      "publisher": "Nasdaq GIDS／Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/%5ESOX/history/",
+      "published_date": "2026-12-23"
     }
   },
   "events": [
     {
-      "id": "us-gdp-pce-20261223",
-      "event": "米GDP第3推計・11月PCE",
-      "start_at_jst": "2026-12-23T22:30:00+09:00",
-      "jst_time": "2026-12-23 22:30 JST",
-      "forecast": "未確認",
-      "previous": "未確認",
-      "focus": "成長・個人消費・インフレの同時確認",
-      "affected_markets": "米金利・ドル円・日本株",
-      "importance": "高",
-      "source_url": "https://www.bea.gov/news/schedule",
-      "source_name": "BEA",
-      "verified_on": "2026-12-21"
-    },
-    {
-      "id": "us-durable-20261223",
-      "event": "米11月耐久財受注",
-      "start_at_jst": "2026-12-23T22:30:00+09:00",
-      "jst_time": "2026-12-23 22:30 JST",
-      "forecast": "未確認",
-      "previous": "未確認",
-      "focus": "設備投資と製造業需要",
-      "affected_markets": "米金利・ドル円・機械",
-      "importance": "高",
-      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-      "source_name": "U.S. Census Bureau",
-      "verified_on": "2026-12-21"
-    },
-    {
-      "id": "us-home-sales-20261223",
-      "event": "米11月新築住宅販売",
-      "start_at_jst": "2026-12-24T00:00:00+09:00",
-      "jst_time": "2026-12-24 00:00 JST",
-      "forecast": "未確認",
-      "previous": "未確認",
-      "focus": "高金利下の住宅需要",
-      "affected_markets": "米金利・住宅関連・日本株",
+      "id": "nyse-xmas-20261224",
+      "event": "NYSEクリスマスイブ短縮・取引終了",
+      "start_at_jst": "2026-12-25T03:00:00+09:00",
+      "jst_time": "2026-12-25 03:00 JST",
+      "forecast": "確認できず（公式日程に市場予想なし）",
+      "previous": "通常終了は米東部16:00",
+      "focus": "24日13:00 ET終了。25日の米株現物は休場。薄商いで値動きが大きくなり得る。",
+      "affected_markets": "米株、先物、日本株への持ち越し",
+      "source_url": "https://www.nyse.com/trade/hours-calendars",
+      "source_name": "NYSE",
       "importance": "中",
-      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-      "source_name": "U.S. Census Bureau",
-      "verified_on": "2026-12-21"
+      "verified_on": "2026-12-24"
     },
     {
       "id": "tokyo-cpi-20261225",
-      "event": "東京都区部12月CPI",
+      "event": "東京都区部12月CPI（中旬速報）",
       "start_at_jst": "2026-12-25T08:30:00+09:00",
-      "jst_time": "2026-12-25 08:30 JST（時刻は暫定、要再確認）",
-      "forecast": "未確認",
-      "previous": "未確認",
-      "focus": "日銀利上げ後の国内物価基調",
-      "affected_markets": "円・日本国債・銀行・不動産",
-      "importance": "高",
-      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "jst_time": "2026-12-25 08:30 JST",
+      "forecast": "確認できず（公式日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "生鮮除く伸びとサービス物価。日銀追加利上げ観測への波及。",
+      "affected_markets": "円、JGB、銀行・不動産",
+      "source_url": "https://www.stat.go.jp/data/cpi/1582.html",
       "source_name": "総務省統計局",
-      "verified_on": "2026-12-21"
+      "importance": "高",
+      "verified_on": "2026-12-24"
     },
     {
-      "id": "us-advance-indicators-20261228",
-      "event": "米11月先行貿易・在庫",
-      "start_at_jst": "2026-12-28T22:30:00+09:00",
-      "jst_time": "2026-12-28 22:30 JST",
-      "forecast": "未確認",
-      "previous": "未確認",
-      "focus": "貿易と在庫のGDP寄与",
-      "affected_markets": "ドル・輸出株・景気敏感",
-      "importance": "中",
-      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-      "source_name": "U.S. Census Bureau",
-      "verified_on": "2026-12-21"
+      "id": "boj-opinion-20261228",
+      "event": "日銀12月会合「主な意見」",
+      "start_at_jst": "2026-12-28T08:50:00+09:00",
+      "jst_time": "2026-12-28 08:50 JST",
+      "forecast": "確認できず（公式日程に市場予想なし）",
+      "previous": "12月会合で政策金利を1.5%程度へ変更",
+      "focus": "追加利上げに必要な条件と委員間の温度差。",
+      "affected_markets": "円、JGB、銀行・不動産",
+      "source_url": "https://www.boj.or.jp/en/about/calendar/",
+      "source_name": "日本銀行",
+      "importance": "高",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "id": "jolts-20270105",
+      "event": "米11月JOLTS求人件数",
+      "start_at_jst": "2027-01-06T00:00:00+09:00",
+      "jst_time": "2027-01-06 00:00 JST",
+      "forecast": "確認できず（公式日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "米東部1月5日10:00。求人の伸びが雇用・賃金圧力を裏付けるか。",
+      "affected_markets": "米2年金利・ドル円・日本グロース株",
+      "source_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "source_name": "BLS",
+      "importance": "高",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "id": "ism-mfg-20270105",
+      "event": "米12月ISM製造業PMI",
+      "start_at_jst": "2027-01-06T00:00:00+09:00",
+      "jst_time": "2027-01-06 00:00 JST",
+      "forecast": "確認できず（公式日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "米東部1月5日10:00。新規受注・価格指数が景気敏感株と金利に与える影響。",
+      "affected_markets": "米金利・ドル円・日本の機械・素材",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "source_name": "ISM",
+      "importance": "高",
+      "verified_on": "2026-12-24"
     }
   ],
   "events_metadata": {
     "status": "取得済",
-    "updated_at": "2026-12-23T12:25:24+09:00",
-    "window_start": "2026-12-23",
-    "window_end": "2027-01-06",
+    "updated_at": "2026-12-24T06:51:18+09:00",
+    "window_start": "2026-12-24",
+    "window_end": "2027-01-07",
     "timezone": "Asia/Tokyo",
-    "source_policy": "公式日程で確認済みのイベントのみ。予想・前回値は未確認を推測しない",
-    "coverage_note": "12月21日時点の公式日程。市場予想・前回値を確認できない場合は未確認と表示する。",
+    "source_policy": "公式日程で時刻確認済みのみ構造化、予想・前回値は未確認を補完しない。",
+    "coverage_note": "日銀総裁の24日経団連講演は日銀カレンダーで時刻未定のため、時刻必須の表には入れず本文に記載。米雇用統計は1月8日22:30 JSTで対象窓外。 サービス業ISMは米東部1月7日10時＝日本時間1月8日0時で対象窓外。",
     "catalog_version": "1.0"
   }
 }

@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T06:55:00+09:00",
-  "report_date": "2026-12-23",
+  "updated_at": "2026-12-24T06:51:18+09:00",
+  "report_date": "2026-12-24",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-22",
+  "period_end": "2026-12-23",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-23",
+    "latest_report_date": "2026-12-24",
     "source_report_count": 11,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
@@ -405,6 +405,18 @@
           "source_ids": [
             "dec22-us-close"
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "title": "PCE公表と金利・株高の同時進行",
+          "fact": "BEAの11月PCE物価は前年同月比+3.8%（10月+3.9%）、コア+3.4%。前月比は総合+0.1%、コア+0.2%、実質消費+0.3%。7〜9月期GDP第3推計は年率+4.3%で前回推計と同じ。",
+          "market_impact": "米財務省CMTは2年4.86%、10年5.03%、ともに前日比+1bp。差は+17bpで前日と同じ。ReutersのNY時間観測ではドル指数106.35、前日比+0.24%。 総合とコアの前年比、月次の鈍化を分ける。景気は底堅いがGDPは上方改定ではない。米株高と金利・ドル高が同居しており、株高を金融緩和期待とは読まない。",
+          "source_ids": [
+            "bea-pce-20261223",
+            "bea-gdp-20261223",
+            "dec23-treasury",
+            "dec23-us-close"
+          ]
         }
       ],
       "initial_view": {
@@ -412,16 +424,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-21",
-        "text": "S&P500+0.66%、NASDAQ+0.52%。米2年・10年の最新同日公式値は12月17日。"
+        "date": "2026-12-23",
+        "text": "BEAの11月PCE物価は前年同月比+3.8%（10月+3.9%）、コア+3.4%。前月比は総合+0.1%、コア+0.2%、実質消費+0.3%。7〜9月期GDP第3推計は年率+4.3%で前回推計と同じ。"
       },
       "market_reaction": {
-        "date": "2026-12-21",
-        "text": "株高は確認したがPCE前の金利反応は未確認で、政策方向を株価だけから断定しない。"
+        "date": "2026-12-23",
+        "text": "米財務省CMTは2年4.86%、10年5.03%、ともに前日比+1bp。差は+17bpで前日と同じ。ReutersのNY時間観測ではドル指数106.35、前日比+0.24%。"
       },
-      "current_view": "景気耐久力と物価粘着の両方を12月23日のGDP・PCEで再評価。",
-      "japan_impact": "銀行・不動産・高PER・輸出を円と国内金利で選別。",
-      "counter_evidence": "PCE下振れと米金利低下、または上振れと株高継続。",
+      "current_view": "総合とコアの前年比、月次の鈍化を分ける。景気は底堅いがGDPは上方改定ではない。米株高と金利・ドル高が同居しており、株高を金融緩和期待とは読まない。",
+      "japan_impact": "米コア物価の粘り → 米短期金利とドルに上昇圧力 → 円換算の輸出採算には支え、高PER株には割引率が重し。銀行は国内金利と利ざやを併せて判断。",
+      "counter_evidence": "総合PCE前年比とコア前月比は鈍化。金利の日次上昇は両年限とも1bpにとどまる。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -499,7 +511,11 @@
         "dec18-boj-market",
         "dec20-bea-schedule",
         "dec21-us-close",
-        "dec22-us-close"
+        "dec22-us-close",
+        "bea-pce-20261223",
+        "bea-gdp-20261223",
+        "dec23-treasury",
+        "dec23-us-close"
       ]
     },
     {
@@ -946,6 +962,18 @@
             "house-s6088",
             "dec22-us-close"
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "title": "装置株は東京で続落、次の米国市場は反発",
+          "fact": "米23日終値はS&P500 7,378.44（+0.82%）、NASDAQ総合25,028.96（+1.14%）、ダウ50,106.46（+0.65%）、Russell2000 2,688.78（+0.44%）。",
+          "market_impact": "ReutersによるとNVIDIA+4.4%、Broadcom+2.8%、S&P500情報技術+1.35%。NASDAQ市場は2,225銘柄上昇・2,460下落。米取引所の商いは125.3億株で直近20日平均190億株を下回った。 大型半導体の買い戻しが主導した反発とみる。小型株も上昇したがS&P500に0.38ポイント劣後。成長・割安の正式指数比較ではなく、指数差は構成の違いを示すもの。 SOXは+1.75%の終値を確認。",
+          "source_ids": [
+            "dec23-us-close",
+            "dec23-nikkei",
+            "dec23-jp-close",
+            "dec23-sox-close"
+          ]
         }
       ],
       "initial_view": {
@@ -953,16 +981,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-21",
-        "text": "SOX-0.70%、S&P500+0.66%。日本でも東京エレクトロン、ルネサス、KOKUSAI ELECTRICが下落。"
+        "date": "2026-12-23",
+        "text": "米23日終値はS&P500 7,378.44（+0.82%）、NASDAQ総合25,028.96（+1.14%）、ダウ50,106.46（+0.65%）、Russell2000 2,688.78（+0.44%）。"
       },
       "market_reaction": {
-        "date": "2026-12-21",
-        "text": "AI長期需要を否定せず、短期の価格反応は半導体一律高から銘柄選別へ。"
+        "date": "2026-12-23",
+        "text": "ReutersによるとNVIDIA+4.4%、Broadcom+2.8%、S&P500情報技術+1.35%。NASDAQ市場は2,225銘柄上昇・2,460下落。米取引所の商いは125.3億株で直近20日平均190億株を下回った。"
       },
-      "current_view": "需要拡大の長期背景は維持するが、短期はSOXと日本電機・精密の相対回復を確認する。",
-      "japan_impact": "日本装置・材料の寄り後持続性を確認。",
-      "counter_evidence": "SOXがS&P500を上回り、日本電機・精密もTOPIXを上回る。",
+      "current_view": "大型半導体の買い戻しが主導した反発とみる。小型株も上昇したがS&P500に0.38ポイント劣後。成長・割安の正式指数比較ではなく、指数差は構成の違いを示すもの。",
+      "japan_impact": "米大型半導体の反発 → 日本の半導体装置株の売り一巡期待 → 日経寄与度の高い銘柄から反発しうるが、内需波及は別に確認。",
+      "counter_evidence": "NASDAQ市場の下落銘柄が上昇銘柄を上回り、薄商い。SOXは+1.75%だが、市場全体へ波及したとはいえない。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -1041,7 +1069,11 @@
         "dec17-us-close",
         "dec21-us-close",
         "house-s6088",
-        "dec22-us-close"
+        "dec22-us-close",
+        "dec23-us-close",
+        "dec23-nikkei",
+        "dec23-jp-close",
+        "dec23-sox-close"
       ]
     },
     {
@@ -1456,6 +1488,18 @@
             "dec22-nikkei",
             "dec22-boj-fx"
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "title": "10月議事要旨の公表と円の実反応",
+          "fact": "日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。",
+          "market_impact": "日銀公表の23日17時ドル円は161.72–73円、ユーロドル1.0683–84。日本株は日経・TOPIXともに下落したが、議事要旨の単独寄与は未確認。 過去の議論は追加利上げの条件を示すが、次回の時期や利上げ幅を決めない。23日17時観測で円高への転換は確認できない。",
+          "source_ids": [
+            "boj-minutes-20261223",
+            "boj-fx-20261223",
+            "dec23-nikkei",
+            "dec23-jp-close"
+          ]
         }
       ],
       "initial_view": {
@@ -1463,16 +1507,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-21",
-        "text": "BOJ公表17時USD/JPYは161.73-75円。日経+1.58%、TOPIX+1.70%。"
+        "date": "2026-12-23",
+        "text": "日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。"
       },
       "market_reaction": {
-        "date": "2026-12-21",
-        "text": "利上げ適用と持続的円高は同時に確認されず、日本株は広く上昇。"
+        "date": "2026-12-23",
+        "text": "日銀公表の23日17時ドル円は161.72–73円、ユーロドル1.0683–84。日本株は日経・TOPIXともに下落したが、議事要旨の単独寄与は未確認。"
       },
-      "current_view": "政策変更そのものより、円・国内金利と銀行、不動産、輸出の実反応を重視。",
-      "japan_impact": "銀行対不動産・高PER、輸出を分ける。",
-      "counter_evidence": "USD/JPYが160円台前半へ低下し、国内金利上昇と輸出株劣後が同時進行。",
+      "current_view": "過去の議論は追加利上げの条件を示すが、次回の時期や利上げ幅を決めない。23日17時観測で円高への転換は確認できない。",
+      "japan_impact": "日銀の政策金利見通し → 国内金利と円の実反応 → 銀行の利ざや期待、REIT・不動産の資金調達、輸出株の円換算利益。",
+      "counter_evidence": "議事要旨は10月分で、12月の会合結果と混同不可。円は東京17時161円台後半。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -1550,11 +1594,32 @@
         "dec18-boj-schedule",
         "dec21-boj-fx",
         "dec22-nikkei",
-        "dec22-boj-fx"
+        "dec22-boj-fx",
+        "boj-minutes-20261223",
+        "boj-fx-20261223",
+        "dec23-nikkei",
+        "dec23-jp-close"
       ]
     }
   ],
-  "scenario_change_conditions": [],
+  "scenario_change_conditions": [
+    {
+      "condition": "半導体反発の東京への伝達",
+      "meaning": "装置2社と電機・精密が相対高を維持すれば反発波及を認める。寄り天でTOPIX対比マイナスなら見送り。"
+    },
+    {
+      "condition": "市場の広がり",
+      "meaning": "TOPIX上昇と値上がり銘柄優勢が同時に続けば、指数の寄与度に依存しない反発とみる。"
+    },
+    {
+      "condition": "金利・円・日銀講演",
+      "meaning": "円高・国内金利上昇が揃うなら銀行と不動産・輸出の強弱を再評価。日銀総裁講演は予定時刻未定。"
+    },
+    {
+      "condition": "原油と休日前後の流動性",
+      "meaning": "原油安と空運の相対上昇が同時に確認できればコスト改善を検討。供給不安再燃なら無効。"
+    }
+  ],
   "sources": [
     {
       "id": "fed-apr29",
@@ -2096,6 +2161,34 @@
       "url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304"
     },
     {
+      "id": "bea-pce-20261223",
+      "title": "米11月PCE物価は前年比3.8%、コア3.4%",
+      "publisher": "BEA",
+      "published_at": "2026-12-23",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "id": "bea-gdp-20261223",
+      "title": "米7–9月GDP第3推計は年率4.3%、前回推計と同じ",
+      "publisher": "BEA",
+      "published_at": "2026-12-23",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+      "id": "dec23-treasury",
+      "title": "米財務省同日CMT",
+      "publisher": "U.S. Treasury",
+      "published_at": "2026-12-23",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve"
+    },
+    {
+      "id": "dec23-us-close",
+      "title": "米23日終値と市場内部",
+      "publisher": "Reuters",
+      "published_at": "2026-12-23",
+      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -2367,6 +2460,27 @@
       "publisher": "U.S. House Clerk",
       "published_at": "2026-12-21",
       "url": "https://clerk.house.gov/Votes/2026382"
+    },
+    {
+      "id": "dec23-nikkei",
+      "title": "日経平均日次サマリー",
+      "publisher": "Nikkei Indexes",
+      "published_at": "2026-12-23",
+      "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225"
+    },
+    {
+      "id": "dec23-jp-close",
+      "title": "日経平均大引け・市場幅",
+      "publisher": "株探",
+      "published_at": "2026-12-23",
+      "url": "https://minkabu.jp/news/4691214"
+    },
+    {
+      "id": "dec23-sox-close",
+      "title": "PHLX半導体指数の日足終値",
+      "publisher": "Nasdaq GIDS／Yahoo Finance",
+      "published_at": "2026-12-23",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
     },
     {
       "id": "boj-apr28",
@@ -2738,6 +2852,20 @@
       "publisher": "日本銀行",
       "published_at": "2026-12-22",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf"
+    },
+    {
+      "id": "boj-minutes-20261223",
+      "title": "日銀、10月29・30日会合の議事要旨を公表",
+      "publisher": "日本銀行",
+      "published_at": "2026-12-23",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf"
+    },
+    {
+      "id": "boj-fx-20261223",
+      "title": "日銀公表、23日17時のドル円は161.72–73円",
+      "publisher": "日本銀行",
+      "published_at": "2026-12-23",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf"
     }
   ]
 }

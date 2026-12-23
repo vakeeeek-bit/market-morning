@@ -1,200 +1,203 @@
 {
-  "report_date": "2026-12-23",
-  "target_market_date": "2026-12-22",
-  "updated_at": "2026-12-23T06:55:00+09:00",
+  "report_date": "2026-12-24",
+  "target_market_date": "2026-12-23",
+  "updated_at": "2026-12-24T06:51:18+09:00",
   "publication_mode": "verified_news",
   "coverage_status": "partial",
-  "coverage_note": "一次資料を実読できた5件のみ。ニュース全件・企業開示全件を網羅したとは扱わない。",
-  "collected_at": "2026-12-23T06:55:00+09:00",
+  "coverage_note": "発表元の一次資料を実読した5件のみ。記事単位の価格反応の寄与は未確認。ニュース全件や企業開示全件を網羅したとは扱わない。",
+  "collected_at": "2026-12-24T06:51:18+09:00",
   "edition": "live",
   "articles": [
     {
-      "id": "nikkei-20261222",
-      "title": "日経平均61,013.60円、0.69%安",
-      "published_date": "2026-12-22",
-      "publisher": "Nikkei Indexes",
-      "source_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261222&idx=nk225",
-      "fact": "日経平均は425.16円安の61,013.60円。",
-      "analysis": "TOPIXとの分岐を併用して市場内部を評価。",
-      "limitations": "日経225だけを日本市場全体Breadthとしない。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-23T06:55:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261222&idx=nk225",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "公式本文または表を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "jpx-20261222",
-      "title": "TOPIX3,921.51、0.30%高",
-      "published_date": "2026-12-22",
-      "publisher": "JPX",
-      "source_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
-      "fact": "TOPIXは11.82ポイント高の3,921.51。",
-      "analysis": "日経平均を0.99ポイント上回る。",
-      "limitations": "17業種全量は未取得。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-23T06:55:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.jpx.co.jp/markets/indices/realvalues/",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "公式本文または表を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "boj-fx-20261222",
-      "title": "日銀公表17時ドル円161.52-54円",
-      "published_date": "2026-12-22",
-      "publisher": "日本銀行",
-      "source_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf",
-      "fact": "12月22日17時のUSD/JPYは161.52-54円、EUR/USDは1.0685-87。",
-      "analysis": "米GDP・PCE前の公式スポット水準として確認。",
-      "limitations": "日足終値ではない。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-23T06:55:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "公式本文または表を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "house-s6088-20261221",
-      "title": "米下院が輸出管理法案S.6088を可決",
-      "published_date": "2026-12-21",
-      "publisher": "U.S. House Clerk",
-      "source_url": "https://clerk.house.gov/Votes/2026382",
-      "fact": "米下院はS.6088を331対0で可決。",
-      "analysis": "高度な集積回路の輸出管理強化を巡る法案進展。",
-      "limitations": "大統領署名・施行規則は未確認。",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verified_at": "2026-12-23T06:55:00+09:00",
-      "source_type": "primary",
-      "verification_url": "https://clerk.house.gov/Votes/2026382",
-      "verification_status": "PASS",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "公式本文または表を実読。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
-        }
-      }
-    },
-    {
-      "id": "bea-calendar-20261223",
-      "title": "米GDP・PCEは12月23日公表予定",
+      "id": "nikkei-20261223",
+      "title": "日経平均は60,196.63円、1.34%安",
       "published_date": "2026-12-23",
-      "publisher": "BEA",
-      "source_url": "https://www.bea.gov/news/schedule",
-      "fact": "GDP第3推計と11月Personal Income and Outlaysは12月23日8:30 ET予定。",
-      "analysis": "22:30 JSTの金利・為替・日本株監視イベント。",
-      "limitations": "予想値は未確認。",
+      "publisher": "Nikkei Indexes",
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
+      "fact": "23日の日経平均終値は60,196.63円。前日比816.97円安（1.34%）。日経225の76銘柄が上昇、147銘柄が下落、2銘柄が変わらず。",
+      "analysis": "日経225の騰落数と東証プライム全体を区別して市場の広がりを読む。",
+      "limitations": "15:30 JSTは取引終了時刻。発行元ページの掲載時刻は未確認。",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-23T06:55:00+09:00",
+      "verified_at": "2026-12-24T06:51:18+09:00",
       "source_type": "primary",
-      "verification_url": "https://www.bea.gov/news/schedule",
+      "verification_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
       "verification_status": "PASS",
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "公式本文または表を実読。"
+          "evidence": "公式本文または原表を実読。"
         },
         "facts_verified": {
           "status": "PASS",
-          "evidence": "数値・対象日・公表日を照合。"
+          "evidence": "見出し・値・単位と一次資料を照合。"
         },
         "chronology": {
           "status": "PASS",
-          "evidence": "発表・市場日・確認日を分離。"
+          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
         },
         "fact_analysis_separation": {
           "status": "PASS",
-          "evidence": "事実と分析を別欄に記載。"
+          "evidence": "事実と解釈を異なるフィールドに記録。"
         },
         "limitations": {
           "status": "PASS",
-          "evidence": "因果・網羅性の限界を明示。"
+          "evidence": "時系列・市場反応と因果の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "boj-minutes-20261223",
+      "title": "日銀、10月29・30日会合の議事要旨を公表",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T08:50:00+09:00",
+      "publisher": "日本銀行",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "fact": "日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。",
+      "analysis": "12月会合の決定と分け、次の利上げ時期を断定しない。",
+      "limitations": "資料の公表は23日8:50 JST。新規の政策決定ではない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-24T06:51:18+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "公式本文または原表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "見出し・値・単位と一次資料を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と解釈を異なるフィールドに記録。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "時系列・市場反応と因果の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "boj-fx-20261223",
+      "title": "日銀公表、23日17時のドル円は161.72–73円",
+      "published_date": "2026-12-23",
+      "publisher": "日本銀行",
+      "source_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
+      "fact": "日銀の23日17:00 JSTスポット気配はドル円161.72–73円、ユーロドル1.0683–84。",
+      "analysis": "円高転換はこの観測だけでは確認できない。米PCE公表後の観測とは区別する。",
+      "limitations": "17:00 JSTは観測時刻であり、PDF掲載時刻やNY終値ではない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-24T06:51:18+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "公式本文または原表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "見出し・値・単位と一次資料を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と解釈を異なるフィールドに記録。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "時系列・市場反応と因果の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "bea-pce-20261223",
+      "title": "米11月PCE物価は前年比3.8%、コア3.4%",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T22:30:00+09:00",
+      "publisher": "BEA",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "fact": "11月PCE物価は前年比+3.8%、コア+3.4%。前月比は総合+0.1%、コア+0.2%。実質個人消費は前月比+0.3%。",
+      "analysis": "総合前年比の鈍化と高いコア前年比は両立する。米金利・為替反応を株価とは別に監視。",
+      "limitations": "23日8:30 ET（22:30 JST）公表。GDPや他指標も同時刻で、反応の単独寄与は特定しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-24T06:51:18+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "公式本文または原表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "見出し・値・単位と一次資料を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と解釈を異なるフィールドに記録。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "時系列・市場反応と因果の限界を明示。"
+        }
+      }
+    },
+    {
+      "id": "bea-gdp-20261223",
+      "title": "米7–9月GDP第3推計は年率4.3%、前回推計と同じ",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T22:30:00+09:00",
+      "publisher": "BEA",
+      "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "fact": "7–9月実質GDP第3推計は前期比年率+4.3%。第2推計+4.3%から据え置き。民間国内最終需要の伸びは5.8%から5.5%へ下方改定。",
+      "analysis": "成長水準は高いが、速報比ではなく直前推計比でサプライズを評価する。",
+      "limitations": "23日8:30 ET（22:30 JST）公表。四半期の年率と前年比を混同しない。",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verified_at": "2026-12-24T06:51:18+09:00",
+      "source_type": "primary",
+      "verification_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "verification_status": "PASS",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "公式本文または原表を実読。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "見出し・値・単位と一次資料を照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "事実と解釈を異なるフィールドに記録。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "時系列・市場反応と因果の限界を明示。"
         }
       }
     }

@@ -16,6 +16,44 @@ test('current contract metadata cannot certify a different historical date', () 
   assert.equal(futuresDefined(row), false);
   row.instrument.market_date='2026-10-08'; assert.ok(futuresDefined(row));
 });
+test('market card updates whether the glossary or price loads first, and clears missing historical data', () => {
+  const source = fs.readFileSync('index.html', 'utf8');
+  const fn = name => {
+    const start = source.indexOf('function ' + name + '(');
+    return source.slice(start, source.indexOf('\nfunction ', start + 1));
+  };
+  const field = (textContent = '') => ({textContent, dataset: {}, style: {}});
+  const label = {...field('TOPIX参考（1306 ETF）'), matches: selector => selector === '.market-name'};
+  const fields = {'.market-name': label, '.market-price': field('確認中'), '.market-change': field()};
+  const card = {
+    querySelector: selector => fields[selector],
+    appendChild: node => {fields['.' + node.className] = node;},
+  };
+  const glossaryByLabel = new Map([['TOPIX', {}]]);
+  const context = {
+    glossaryByLabel, NodeFilter: {SHOW_TEXT: 4},
+    document: {
+      querySelectorAll: () => [card], createElement: () => field(),
+      createTreeWalker: () => ({nextNode: () => false}),
+    },
+    formatPrice: (_name, value) => String(value),
+    validChange: market => market.change_pct ?? null,
+  };
+  vm.runInNewContext(fn('annotateGlossary') + fn('updateMarketCard'), context);
+  const name = 'TOPIX参考（1306 ETF）';
+  const quote = {price: 409.5, change_pct: -0.68, market_date: '2026-12-23'};
+  context.updateMarketCard(name, quote);
+  assert.equal(fields['.market-price'].textContent, '409.5');
+  context.annotateGlossary(label);
+  label.textContent = 'TOPIXⓘ参考（1306 ETF）';
+  context.updateMarketCard(name, {...quote, price: 410});
+  assert.equal(fields['.market-price'].textContent, '410');
+  assert.equal(label.textContent, 'TOPIXⓘ参考（1306 ETF）');
+  assert.equal(fields['.market-basis'].textContent.includes('2026-12-23'), true);
+  context.updateMarketCard(name, undefined);
+  assert.equal(fields['.market-price'].textContent, '確認できず');
+  assert.match(fields['.market-basis'].textContent, /選択した日/);
+});
 class Element {
   constructor(tag) {this.tag=tag;this.children=[];this.textContent='';}
   append(...nodes) {this.children.push(...nodes);}

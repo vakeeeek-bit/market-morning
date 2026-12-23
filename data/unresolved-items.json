@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T06:55:00+09:00",
-  "source_report_date": "2026-12-23",
+  "updated_at": "2026-12-24T06:51:18+09:00",
+  "source_report_date": "2026-12-24",
   "items": [
     {
       "id": "contracts",
@@ -991,12 +991,30 @@
     },
     {
       "id": "canonical-docs-20261222",
-      "status": "open",
-      "reason": "Google Drive完全名検索でProject正本4文書を取得できず。",
-      "impact": "会話内Project Instructionsと現行mainを適用。正本との完全照合は未完了。",
-      "next_action": "次回も完全名検索し、取得時に差分監査。",
-      "first_seen": "2026-12-22",
-      "last_checked": "2026-12-22T06:55:00+09:00"
+      "missing": "Project Instructions原本・v2仕様書3点。",
+      "impact": "優先順位の照合未完了。依頼文と現行mainの作業仕様を使用。旧版で代用しない。",
+      "last_checked_at": "2026-12-24T06:51:18+09:00",
+      "next_action": "Project添付の現行版を再照合。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "接続済みDrive・保存ファイル題名検索",
+          "result": "Drive該当なし、保存ファイルに旧版のみ。",
+          "source_urls": [
+            "https://drive.google.com/",
+            "https://chatgpt.com/library"
+          ],
+          "checked_at": "2026-12-24T06:51:18+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report",
+        "japan_stocks"
+      ],
+      "excluded_claims": [
+        "正本4点の確認完了"
+      ],
+      "excluded_from_publication": true
     },
     {
       "id": "jp-sector-stock-20261221",
@@ -1067,6 +1085,99 @@
       "excluded_claims": [
         "全17業種ランキング",
         "個別株資金流入ランキング"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "sox-close-close-20261223",
+      "missing": "ICE DXYの同日確定終値。SOX・NDXは公表履歴の取引途中値を除外。",
+      "impact": "定義を揃えた騰落を掲載せず、米大型株の確認済み価格反応で代替。",
+      "last_checked_at": "2026-12-24T06:51:18+09:00",
+      "next_action": "Nasdaq確定日次行／ICE日足を確認。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "提供元表示時点比較と代替報道",
+          "result": "Nasdaq表頭は途中値。SOX・NDXはGIDSの日足最終行と前日値を照合。DXYはReutersのNY観測のみ。",
+          "source_urls": [
+            "https://indexes.nasdaq.com/index/overview/SOX",
+            "https://beta.indexes.nasdaq.com/Index/History/SOX",
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+            "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/"
+          ],
+          "checked_at": "2026-12-24T06:51:18+09:00"
+        }
+      ],
+      "affected_components": [
+        "ai_report",
+        "market",
+        "japan_stocks"
+      ],
+      "excluded_claims": [
+        "DXY確定日足"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "japan-sector-stock-full-20261223",
+      "missing": "日本個別全34銘柄の取引値種別・一次価格照合、プライム全体とETFの区分。",
+      "impact": "個別売買代金・出来高急増・業種内ランキングを削除して、確認済み指数と17業種連動ETFを独立掲載。",
+      "last_checked_at": "2026-12-24T06:51:18+09:00",
+      "next_action": "JPX対象日原表、Yahoo株式終値（配当調整なし）を銘柄別に照合。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "公式指数・市場概況・保存ETF比較",
+          "result": "現物指数と指数連動ETF値を切り分けた。23日17 ETFの取得日は一致、個別全量は未照合。",
+          "source_urls": [
+            "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
+            "https://minkabu.jp/news/4691214",
+            "https://s.kabutan.jp/news/n202612230860/"
+          ],
+          "checked_at": "2026-12-24T06:51:18+09:00"
+        }
+      ],
+      "affected_components": [
+        "japan_stocks"
+      ],
+      "excluded_claims": [
+        "個別順位と全銘柄の網羅性"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "cross-asset-20261223",
+      "missing": "米11業種ETF、商品限月、暗号資産同時点の終値、輸送障害の解消。",
+      "impact": "EIAの12月18日終了週の米商業原油在庫（SPR除く）は4億2,330万バレル、前週比約80万バレル増（公表表の丸め）。 限月不明値は非掲載。",
+      "last_checked_at": "2026-12-24T06:51:18+09:00",
+      "next_action": "取引所清算値、輸送当局情報、暗号のUTC日足を確認。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "価格報道と取得メタデータ比較",
+          "result": "原油指標・限月・時刻の定義は未照合。暗号は観測値のみ。",
+          "source_urls": [
+            "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+            "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+          ],
+          "checked_at": "2026-12-24T06:51:18+09:00"
+        },
+        {
+          "method": "EIA原表照合",
+          "result": "EIAの12月18日終了週の米商業原油在庫（SPR除く）は4億2,330万バレル、前週比約80万バレル増（公表表の丸め）。",
+          "source_urls": [
+            "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+          ],
+          "checked_at": "2026-12-24T06:51:18+09:00"
+        }
+      ],
+      "affected_components": [
+        "market",
+        "ai_report"
+      ],
+      "excluded_claims": [
+        "限月不明の商品先物値、地政学上の輸送障害解消、株高が全資産に広がったとの断定"
       ],
       "excluded_from_publication": true
     }

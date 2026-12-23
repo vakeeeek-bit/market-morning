@@ -2218,6 +2218,8 @@ function findGlossaryMatch(text) {
 
 function annotateGlossary(root) {
   if (!root || root.dataset.glossaryAnnotated === 'true' || !glossaryByLabel.size) return;
+  // The help button is presentation; preserve the card's lookup label.
+  if (root.matches('.market-name')) root.dataset.marketLabel = root.textContent.trim();
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const nodes = [];
   while (walker.nextNode()) nodes.push(walker.currentNode);
@@ -3158,7 +3160,7 @@ function updateMarketCard(
   market
 ) {
 
-  if (!market) return;
+  market ??= {status: '確認できず', display_note: '選択した日の観測値は確認できず'};
 
   const marketUnavailable =
     market.price === null ||
@@ -3181,7 +3183,7 @@ function updateMarketCard(
     if (!nameElement) return;
 
     if (
-      nameElement.textContent.trim()
+      (nameElement.dataset.marketLabel ?? nameElement.textContent.trim())
       !== name
     ) {
       return;

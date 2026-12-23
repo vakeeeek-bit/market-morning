@@ -1147,10 +1147,10 @@
     },
     {
       "id": "cross-asset-20261223",
-      "missing": "米11業種ETFと商品限月、在庫、暗号資産同時点の終値。",
-      "impact": "不確かな価格を非掲載。原油は定性的な監視材料のみ。",
+      "missing": "米11業種ETF、商品限月、暗号資産同時点の終値、輸送障害の解消。",
+      "impact": "EIAの12月18日終了週の米商業原油在庫（SPR除く）は4億2,330万バレル、前週比約80万バレル増（公表表の丸め）。 限月不明値は非掲載。",
       "last_checked_at": "2026-12-24T06:51:18+09:00",
-      "next_action": "取引所清算値・EIA・UTC日足の同時点を再取得。",
+      "next_action": "取引所清算値、輸送当局情報、暗号のUTC日足を確認。",
       "status": "QUALIFIED",
       "attempts": [
         {
@@ -1162,6 +1162,14 @@
             "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
           ],
           "checked_at": "2026-12-24T06:51:18+09:00"
+        },
+        {
+          "method": "EIA原表照合",
+          "result": "EIAの12月18日終了週の米商業原油在庫（SPR除く）は4億2,330万バレル、前週比約80万バレル増（公表表の丸め）。",
+          "source_urls": [
+            "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+          ],
+          "checked_at": "2026-12-24T06:51:18+09:00"
         }
       ],
       "affected_components": [
@@ -1169,7 +1177,7 @@
         "ai_report"
       ],
       "excluded_claims": [
-        "商品値・在庫推定、株高が全資産に広がったとの断定"
+        "限月不明の商品先物値、地政学上の輸送障害解消、株高が全資産に広がったとの断定"
       ],
       "excluded_from_publication": true
     }

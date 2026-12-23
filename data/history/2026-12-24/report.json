@@ -215,9 +215,10 @@
       ]
     },
     "sanctions": {
-      "fact": "中東情勢と原油反落の報道は照合したが、海上輸送障害の新規実績や原油先物限月・在庫は照合未了。確定値や単独原因を掲載しない。",
+      "fact": "中東情勢による供給不安の後退と23日米時間の原油反落が報じられた。現地の供給能力回復や輸送障害の解消は未確認。EIAの12月18日終了週の米商業原油在庫（SPR除く）は4億2,330万バレル、前週比約80万バレル増（公表表の丸め）。 原油の反応には在庫・ドル・休日前の薄商いも関係しうる。",
       "source_urls": [
-        "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd"
+        "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm",
+        "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
       ]
     }
   },
@@ -426,8 +427,12 @@
     },
     {
       "asset": "商品",
-      "view": "米原油反落の報道あり。正確な限月・清算値・在庫量は未照合につき非掲載。空運・鉱業の評価は24日東京で確認。",
-      "status": "限定・確定値非掲載"
+      "view": "EIAの12月18日終了週の米商業原油在庫（SPR除く）は4億2,330万バレル、前週比約80万バレル増（公表表の丸め）。 23日米時間の原油反落は報道で確認。限月未照合のため先物価格は非掲載。在庫増だけを反落の原因にしない。24日東京で空運対鉱業の反応を確認。",
+      "status": "限定・確定値非掲載",
+      "source_urls": [
+        "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm",
+        "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+      ]
     },
     {
       "asset": "暗号資産",
@@ -505,7 +510,7 @@
     "missing": [
       "米11業種ETF全量",
       "DXYは時点観測のみ。日足欄から除外",
-      "商品限月・在庫、暗号資産の日足基準、未照合の日本個別ランキング",
+      "商品限月、暗号資産の日足基準、未照合の日本個別ランキング",
       "Project Instructions原本と指定のv2正本3点（添付・Drive・保存ファイルで確認不能）"
     ],
     "differences": [
@@ -514,7 +519,7 @@
     "excluded": [
       "米11業種ETF全量",
       "DXYは時点観測のみ。日足欄から除外",
-      "商品限月・在庫、暗号資産の日足基準、未照合の日本個別ランキング"
+      "商品限月、暗号資産の日足基準、未照合の日本個別ランキング"
     ],
     "cautions": [
       "東京23日引けと米23日引けは別時点。後者の日本現物の反応は24日寄り以降。",

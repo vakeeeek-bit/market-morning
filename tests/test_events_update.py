@@ -38,6 +38,14 @@ class EventUpdateTests(unittest.TestCase):
         self.assertTrue(any(item["forecast"] == "未確認" for item in report["events"]))
         self.assertEqual("取得済", report["events_metadata"]["status"])
 
+    def test_includes_evening_on_the_last_jst_calendar_date(self):
+        base = dict(self.catalog["events"][0])
+        base.pop("end_at_jst", None)
+        on_end = dict(base, id="end", start_at_jst="2026-11-02T22:30:00+09:00")
+        after = dict(base, id="after", start_at_jst="2026-11-03T00:00:00+09:00")
+        selected = select_events({"window_days": 14, "events": [on_end, after]}, self.now)
+        self.assertEqual([event["id"] for event in selected], ["end"])
+
 
 if __name__ == "__main__":
     unittest.main()

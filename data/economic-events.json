@@ -514,17 +514,19 @@
     },
     {
       "id": "tokyo-cpi-20261225",
-      "event": "東京都区部12月CPI",
+      "event": "東京都区部12月CPI（中旬速報）",
       "start_at_jst": "2026-12-25T08:30:00+09:00",
-      "jst_time": "2026-12-25 08:30 JST（時刻は暫定、要再確認）",
-      "forecast": "未確認",
-      "previous": "未確認",
-      "focus": "日銀利上げ後の国内物価基調",
-      "affected_markets": "円・日本国債・銀行・不動産",
-      "importance": "高",
-      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "jst_time": "2026-12-25 08:30 JST",
+      "forecast": "Mace News調査中央値：総合+3.1%、生鮮除く+3.1%、生鮮・エネ除く+2.6%（前年比、公式予測ではない）",
+      "previous": "11月：総合+2.8%、生鮮除く+2.9%、生鮮・エネ除く+2.5%（前年同月比・都の中旬速報）",
+      "focus": "生鮮除く指数とサービス価格。追加利上げの見方が変わるか。 前回値と予想は右の資料を参照。生鮮除く中央値は調査元によって異なる。",
+      "affected_markets": "円・JGB・銀行・不動産",
+      "source_url": "https://www.stat.go.jp/english/data/cpi/1582.html",
       "source_name": "総務省統計局",
-      "verified_on": "2026-12-21"
+      "importance": "高",
+      "verified_on": "2026-12-25",
+      "forecast_source_url": "https://macenews.com/category/economy/data/cpi/",
+      "previous_source_url": "https://www.toukei.metro.tokyo.lg.jp/bukka/2026/bk26b1data.htm"
     },
     {
       "id": "us-advance-indicators-20261228",
@@ -538,7 +540,77 @@
       "importance": "中",
       "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
       "source_name": "U.S. Census Bureau",
-      "verified_on": "2026-12-21"
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "boj-opinion-20261228",
+      "event": "日銀12月会合「主な意見」",
+      "start_at_jst": "2026-12-28T08:50:00+09:00",
+      "jst_time": "2026-12-28 08:50 JST",
+      "forecast": "未確認（主催者日程に市場予想なし）",
+      "previous": "直近政策金利1.5%程度",
+      "focus": "追加引き締めについて委員の条件や温度差。",
+      "affected_markets": "円・JGB・銀行・REIT",
+      "source_url": "https://www.boj.or.jp/en/about/calendar",
+      "source_name": "日本銀行",
+      "importance": "高",
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "ism-mfg-20270105",
+      "event": "米12月ISM製造業PMI",
+      "start_at_jst": "2027-01-06T00:00:00+09:00",
+      "jst_time": "2027-01-06 00:00 JST",
+      "forecast": "未確認（主催者日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "米東部5日10時。新規受注と支払価格。",
+      "affected_markets": "米金利・円・機械・素材",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "source_name": "ISM",
+      "importance": "高",
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "jolts-20270105",
+      "event": "米11月JOLTS求人",
+      "start_at_jst": "2027-01-06T00:00:00+09:00",
+      "jst_time": "2027-01-06 00:00 JST",
+      "forecast": "未確認（主催者日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "米東部5日10時。求人と離職で労働需給を確認。",
+      "affected_markets": "米2年・円・日本グロース",
+      "source_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "source_name": "BLS",
+      "importance": "中",
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "ism-services-20270107",
+      "event": "米12月ISMサービス業PMI",
+      "start_at_jst": "2027-01-08T00:00:00+09:00",
+      "jst_time": "2027-01-08 00:00 JST",
+      "forecast": "未確認（主催者日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "米東部7日10時。雇用と価格。",
+      "affected_markets": "米金利・円・日本の成長株",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "source_name": "ISM",
+      "importance": "高",
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "us-payrolls-20270108",
+      "event": "米12月雇用統計",
+      "start_at_jst": "2027-01-08T22:30:00+09:00",
+      "jst_time": "2027-01-08 22:30 JST",
+      "forecast": "未確認（主催者日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "米東部8日8:30。雇用・失業・賃金を併読。",
+      "affected_markets": "米短期金利・円・日本株",
+      "source_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "source_name": "BLS",
+      "importance": "高",
+      "verified_on": "2026-12-25"
     }
   ]
 }

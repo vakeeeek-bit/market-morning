@@ -35,7 +35,7 @@ def parse_jst(value: str) -> datetime:
 
 def select_events(catalog: dict, now: datetime) -> list[dict]:
     window_days = int(catalog.get("window_days", 14))
-    end = now + timedelta(days=window_days)
+    end_date = (now + timedelta(days=window_days)).date()
     selected = []
     seen = set()
     for raw in catalog.get("events", []):
@@ -47,7 +47,7 @@ def select_events(catalog: dict, now: datetime) -> list[dict]:
         seen.add(raw["id"])
         start = parse_jst(raw["start_at_jst"])
         end_at = parse_jst(raw.get("end_at_jst", raw["start_at_jst"]))
-        if end_at < now or start > end:
+        if end_at < now or start.date() > end_date:
             continue
         item = dict(raw)
         item["forecast"] = item.get("forecast") or "未確認"

@@ -56,11 +56,17 @@ jobs:
       - name: Normalize Japan content collection states
         run: python scripts/normalize_japan_content.py
 
+      - name: Identify same-day reviewed market snapshots
+        id: editorial
+        run: python scripts/preserve_reviewed_market.py
+
       - name: Update market data
+        if: steps.editorial.outputs.world != 'true'
         run: |
           python scripts/update_market.py
 
       - name: Update optional Japan market enrichment
+        if: steps.editorial.outputs.japan != 'true'
         continue-on-error: true
         run: python scripts/update_japan_market.py
 
@@ -69,6 +75,7 @@ jobs:
           python scripts/validate_data.py --scope market
 
       - name: Record successful market update
+        if: steps.editorial.outputs.world != 'true'
         run: |
           python - <<'PY'
           import json

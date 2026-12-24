@@ -63,6 +63,17 @@ class Element {
   replaceChildren(...nodes) {this.children=nodes;}
   querySelector(selector) {return this.children.find(x=>selector==='.publication-asof' && x.className==='publication-asof') || null;}
 }
+test('price ranking labels the TOPIX reference as a 1306 ETF', () => {
+  const source = fs.readFileSync('index.html', 'utf8');
+  const start = source.indexOf('function getPriceCandidates(');
+  const end = source.indexOf('\nfunction updatePriceRanking(', start);
+  const context = {validChange: market => market?.change_pct ?? null};
+  vm.runInNewContext(source.slice(start, end), context);
+  const ranked = context.getPriceCandidates({topix: {change_pct: 0.83}});
+  assert.equal(ranked.length, 1);
+  assert.equal(ranked[0].name, 'TOPIX参考（1306 ETF）');
+  assert.equal(ranked[0].change, 0.83);
+});
 test('formal report quality fields display limitations instead of false none', () => {
   const source=fs.readFileSync('index.html','utf8');
   const start=source.indexOf('function renderQuality(');

@@ -3300,6 +3300,20 @@
       "verified_on": "2026-12-25"
     },
     {
+      "id": "us-advance-indicators-20261228",
+      "event": "米11月先行貿易・在庫",
+      "start_at_jst": "2026-12-28T22:30:00+09:00",
+      "jst_time": "2026-12-28 22:30 JST",
+      "forecast": "未確認",
+      "previous": "未確認",
+      "focus": "貿易と在庫のGDP寄与",
+      "affected_markets": "ドル・輸出株・景気敏感",
+      "importance": "中",
+      "source_url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "source_name": "U.S. Census Bureau",
+      "verified_on": "2026-12-25"
+    },
+    {
       "id": "ism-mfg-20270105",
       "event": "米12月ISM製造業PMI",
       "start_at_jst": "2027-01-06T00:00:00+09:00",
@@ -3340,30 +3354,16 @@
       "source_name": "ISM",
       "importance": "高",
       "verified_on": "2026-12-25"
-    },
-    {
-      "id": "us-payrolls-20270108",
-      "event": "米12月雇用統計",
-      "start_at_jst": "2027-01-08T22:30:00+09:00",
-      "jst_time": "2027-01-08 22:30 JST",
-      "forecast": "未確認（主催者日程に市場予想なし）",
-      "previous": "未照合",
-      "focus": "米東部8日8:30。雇用・失業・賃金を併読。",
-      "affected_markets": "米短期金利・円・日本株",
-      "source_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
-      "source_name": "BLS",
-      "importance": "高",
-      "verified_on": "2026-12-25"
     }
   ],
   "events_metadata": {
     "status": "取得済",
-    "updated_at": "2026-12-25T06:45:27+09:00",
+    "updated_at": "2026-12-25T06:55:00+09:00",
     "window_start": "2026-12-25",
     "window_end": "2027-01-08",
     "timezone": "Asia/Tokyo",
-    "source_policy": "発表元の公式日程。日時、前回値と予想の確認状況を別表示。",
-    "coverage_note": "25日の米現物株は休場。米CPIは1月13日、GDPとPCE次回は1月28日で対象窓外。",
+    "source_policy": "公式日程で確認済みのイベントのみ。予想・前回値は未確認を推測しない",
+    "coverage_note": "12月21日時点の公式日程。市場予想・前回値を確認できない場合は未確認と表示する。",
     "catalog_version": "1.0"
   }
 }

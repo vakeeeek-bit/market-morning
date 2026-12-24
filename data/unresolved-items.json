@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T06:51:18+09:00",
-  "source_report_date": "2026-12-24",
+  "updated_at": "2026-12-25T06:45:27+09:00",
+  "source_report_date": "2026-12-25",
   "items": [
     {
       "id": "contracts",
@@ -991,10 +991,10 @@
     },
     {
       "id": "canonical-docs-20261222",
-      "missing": "Project Instructions原本・v2仕様書3点。",
-      "impact": "優先順位の照合未完了。依頼文と現行mainの作業仕様を使用。旧版で代用しない。",
-      "last_checked_at": "2026-12-24T06:51:18+09:00",
-      "next_action": "Project添付の現行版を再照合。",
+      "missing": "Project Instructions原本・v2仕様書3点",
+      "impact": "旧版で置き換えず、依頼文と現行mainの運用基準で公開部分を再監査。",
+      "last_checked_at": "2026-12-25T06:45:27+09:00",
+      "next_action": "Project添付の正本と版を再照合。",
       "status": "QUALIFIED",
       "attempts": [
         {
@@ -1005,6 +1005,15 @@
             "https://chatgpt.com/library"
           ],
           "checked_at": "2026-12-24T06:51:18+09:00"
+        },
+        {
+          "method": "Driveと保存ファイル題名の照合",
+          "result": "指定版は取得不能。",
+          "source_urls": [
+            "https://drive.google.com/",
+            "https://chatgpt.com/library"
+          ],
+          "checked_at": "2026-12-25T06:45:27+09:00"
         }
       ],
       "affected_components": [
@@ -1178,6 +1187,63 @@
       ],
       "excluded_claims": [
         "限月不明の商品先物値、地政学上の輸送障害解消、株高が全資産に広がったとの断定"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "cross-asset-20261224",
+      "missing": "DXY確定終値、米11業種ETF・商品限月・暗号資産日足の統一",
+      "impact": "DXYは報道の時点観測とし、商品先物・暗号日足は非掲載。",
+      "last_checked_at": "2026-12-25T06:45:27+09:00",
+      "next_action": "ICE確定終値、取引所別の清算値、暗号時点を照合。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "提供元と代替日足・報道の比較",
+          "result": "DXYは別時刻の表示が混在。その他は定義が揃わない。",
+          "source_urls": [
+            "https://finance.yahoo.com/quote/DX-Y.NYB/history/?frequency=1d",
+            "https://jp.investing.com/indices/usdollar-historical-data",
+            "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+            "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
+          ],
+          "checked_at": "2026-12-25T06:45:27+09:00"
+        }
+      ],
+      "affected_components": [
+        "market",
+        "ai_report"
+      ],
+      "excluded_claims": [
+        "限月不明先物値、異時点比較での一律リスクオン"
+      ],
+      "excluded_from_publication": true
+    },
+    {
+      "id": "japan-sector-stock-full-20261224",
+      "missing": "日本個別価格全量と正式企業開示・協業条件の照合",
+      "impact": "指数と業種ETFは採用、個別順位と未発表の契約は除外。",
+      "last_checked_at": "2026-12-25T06:45:27+09:00",
+      "next_action": "JPX原表とTDnet、会社IRで発表日時と終値を別に照合。",
+      "status": "QUALIFIED",
+      "attempts": [
+        {
+          "method": "TDnet・企業発表と市況報道を横断",
+          "result": "協業は関係者報道、正式発表・条件は確認できず。",
+          "source_urls": [
+            "https://www.release.tdnet.info/inbs/I_main_00.html",
+            "https://finance.yahoo.co.jp/news/detail/1a63d0d7ce3cbb43e7970690c3fd9dcb67f60923",
+            "https://minkabu.jp/news/4692146"
+          ],
+          "checked_at": "2026-12-25T06:45:27+09:00"
+        }
+      ],
+      "affected_components": [
+        "japan_stocks",
+        "news"
+      ],
+      "excluded_claims": [
+        "日産とトヨタの合意や資本提携、個別順位の網羅性"
       ],
       "excluded_from_publication": true
     }

@@ -1,203 +1,201 @@
 {
-  "report_date": "2026-12-24",
-  "target_market_date": "2026-12-23",
-  "updated_at": "2026-12-24T06:51:18+09:00",
+  "report_date": "2026-12-25",
+  "target_market_date": "2026-12-24",
+  "updated_at": "2026-12-25T06:45:27+09:00",
   "publication_mode": "verified_news",
   "coverage_status": "partial",
-  "coverage_note": "発表元の一次資料を実読した5件のみ。記事単位の価格反応の寄与は未確認。ニュース全件や企業開示全件を網羅したとは扱わない。",
-  "collected_at": "2026-12-24T06:51:18+09:00",
+  "coverage_note": "一次発表元の本文・表を確認した5件のみ。相場寄与の推定や全件網羅を示さない。",
+  "collected_at": "2026-12-25T06:45:27+09:00",
   "edition": "live",
   "articles": [
     {
-      "id": "nikkei-20261223",
-      "title": "日経平均は60,196.63円、1.34%安",
-      "published_date": "2026-12-23",
+      "id": "nikkei-20261224",
+      "title": "日経平均は60,615.39円、0.70%高",
       "publisher": "Nikkei Indexes",
-      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
-      "fact": "23日の日経平均終値は60,196.63円。前日比816.97円安（1.34%）。日経225の76銘柄が上昇、147銘柄が下落、2銘柄が変わらず。",
-      "analysis": "日経225の騰落数と東証プライム全体を区別して市場の広がりを読む。",
-      "limitations": "15:30 JSTは取引終了時刻。発行元ページの掲載時刻は未確認。",
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=annually%3B",
+      "verification_url": "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=annually%3B",
+      "fact": "24日の終値は60,615.39円。高値61,036.02円、安値60,390.58円。前日終値は60,196.63円。",
+      "analysis": "寄り後の高値と終値を比較して、反発の持続を評価する。",
+      "limitations": "指数終値は東京15:30。原表の掲載分単位は未確認。",
+      "published_date": "2026-12-24",
+      "verified_at": "2026-12-25T06:45:27+09:00",
+      "source_type": "primary",
+      "verification_status": "PASS",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-24T06:51:18+09:00",
-      "source_type": "primary",
-      "verification_url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12232026&idx=nk225",
-      "verification_status": "PASS",
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "公式本文または原表を実読。"
+          "evidence": "発表元の本文または数値原表を確認。"
         },
         "facts_verified": {
           "status": "PASS",
-          "evidence": "見出し・値・単位と一次資料を照合。"
+          "evidence": "発表内容・単位・数字を照合。"
         },
         "chronology": {
           "status": "PASS",
-          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+          "evidence": "指数終値は東京15:30。原表の掲載分単位は未確認。"
         },
         "fact_analysis_separation": {
           "status": "PASS",
-          "evidence": "事実と解釈を異なるフィールドに記録。"
+          "evidence": "記事内の事実と分析を別フィールドで掲載。"
         },
         "limitations": {
           "status": "PASS",
-          "evidence": "時系列・市場反応と因果の限界を明示。"
+          "evidence": "適用範囲・時刻・未確認の相場反応を明示。"
         }
       }
     },
     {
-      "id": "boj-minutes-20261223",
-      "title": "日銀、10月29・30日会合の議事要旨を公表",
-      "published_date": "2026-12-23",
-      "published_at": "2026-12-23T08:50:00+09:00",
+      "id": "boj-ueda-20261224",
+      "title": "日銀総裁、経団連講演でAIと政策運営を説明",
       "publisher": "日本銀行",
-      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-      "fact": "日銀は23日8:50に10月29〜30日会合の議事要旨を公表。見通しが実現すれば政策金利を引き上げ緩和度合いを調整する方針を共有。これは12月会合の決定とは別。",
-      "analysis": "12月会合の決定と分け、次の利上げ時期を断定しない。",
-      "limitations": "資料の公表は23日8:50 JST。新規の政策決定ではない。",
+      "source_url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf",
+      "verification_url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf",
+      "fact": "植田総裁はAIによる生産性向上には組織や業務再編が重要と説明し、景気・物価見通しが実現すれば追加利上げで緩和度合いを調整すると述べた。",
+      "analysis": "技術による生産性効果と、政策変更の時期を別にみる。",
+      "limitations": "24日講演。公表時刻は未確認。新たな金融政策決定ではない。",
+      "published_date": "2026-12-24",
+      "verified_at": "2026-12-25T06:45:27+09:00",
+      "source_type": "primary",
+      "verification_status": "PASS",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-24T06:51:18+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-      "verification_status": "PASS",
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "公式本文または原表を実読。"
+          "evidence": "発表元の本文または数値原表を確認。"
         },
         "facts_verified": {
           "status": "PASS",
-          "evidence": "見出し・値・単位と一次資料を照合。"
+          "evidence": "発表内容・単位・数字を照合。"
         },
         "chronology": {
           "status": "PASS",
-          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+          "evidence": "24日講演。公表時刻は未確認。新たな金融政策決定ではない。"
         },
         "fact_analysis_separation": {
           "status": "PASS",
-          "evidence": "事実と解釈を異なるフィールドに記録。"
+          "evidence": "記事内の事実と分析を別フィールドで掲載。"
         },
         "limitations": {
           "status": "PASS",
-          "evidence": "時系列・市場反応と因果の限界を明示。"
+          "evidence": "適用範囲・時刻・未確認の相場反応を明示。"
         }
       }
     },
     {
-      "id": "boj-fx-20261223",
-      "title": "日銀公表、23日17時のドル円は161.72–73円",
-      "published_date": "2026-12-23",
+      "id": "boj-fx-20261224",
+      "title": "24日17時のドル円は161.91–93円",
       "publisher": "日本銀行",
-      "source_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
-      "fact": "日銀の23日17:00 JSTスポット気配はドル円161.72–73円、ユーロドル1.0683–84。",
-      "analysis": "円高転換はこの観測だけでは確認できない。米PCE公表後の観測とは区別する。",
-      "limitations": "17:00 JSTは観測時刻であり、PDF掲載時刻やNY終値ではない。",
+      "source_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
+      "verification_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
+      "fact": "東京17時のドル円は161.91–93円、ユーロドルは1.0686–88。日銀の同日ドル円観測レンジは161.72–161.94円。",
+      "analysis": "円の変動を銀行・輸出株の相対値と併せて確認する。",
+      "limitations": "17時は観測時刻で、資料掲載時刻・NY終値ではない。",
+      "published_date": "2026-12-24",
+      "verified_at": "2026-12-25T06:45:27+09:00",
+      "source_type": "primary",
+      "verification_status": "PASS",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-24T06:51:18+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
-      "verification_status": "PASS",
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "公式本文または原表を実読。"
+          "evidence": "発表元の本文または数値原表を確認。"
         },
         "facts_verified": {
           "status": "PASS",
-          "evidence": "見出し・値・単位と一次資料を照合。"
+          "evidence": "発表内容・単位・数字を照合。"
         },
         "chronology": {
           "status": "PASS",
-          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+          "evidence": "17時は観測時刻で、資料掲載時刻・NY終値ではない。"
         },
         "fact_analysis_separation": {
           "status": "PASS",
-          "evidence": "事実と解釈を異なるフィールドに記録。"
+          "evidence": "記事内の事実と分析を別フィールドで掲載。"
         },
         "limitations": {
           "status": "PASS",
-          "evidence": "時系列・市場反応と因果の限界を明示。"
+          "evidence": "適用範囲・時刻・未確認の相場反応を明示。"
         }
       }
     },
     {
-      "id": "bea-pce-20261223",
-      "title": "米11月PCE物価は前年比3.8%、コア3.4%",
-      "published_date": "2026-12-23",
-      "published_at": "2026-12-23T22:30:00+09:00",
-      "publisher": "BEA",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "fact": "11月PCE物価は前年比+3.8%、コア+3.4%。前月比は総合+0.1%、コア+0.2%。実質個人消費は前月比+0.3%。",
-      "analysis": "総合前年比の鈍化と高いコア前年比は両立する。米金利・為替反応を株価とは別に監視。",
-      "limitations": "23日8:30 ET（22:30 JST）公表。GDPや他指標も同時刻で、反応の単独寄与は特定しない。",
+      "id": "mofcom-truce-20261224",
+      "title": "中国商務部、米中の措置を2027年7月10日まで延長と発表",
+      "publisher": "中国商務部",
+      "source_url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
+      "verification_url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
+      "fact": "24日13:00中国時間に、クアラルンプール協議の関連措置期限を2027年1月10日から7月10日まで延長する合意を公表。この発表は延長合意で、品目別の適用・執行は別に確認する。",
+      "analysis": "期限延長と別件の半導体輸出管理を区別。",
+      "limitations": "13:00中国時間は14:00 JST。品目別の執行や相場反応の単独因果は未確認。",
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "verified_at": "2026-12-25T06:45:27+09:00",
+      "source_type": "primary",
+      "verification_status": "PASS",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-24T06:51:18+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "verification_status": "PASS",
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "公式本文または原表を実読。"
+          "evidence": "発表元の本文または数値原表を確認。"
         },
         "facts_verified": {
           "status": "PASS",
-          "evidence": "見出し・値・単位と一次資料を照合。"
+          "evidence": "発表内容・単位・数字を照合。"
         },
         "chronology": {
           "status": "PASS",
-          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+          "evidence": "13:00中国時間は14:00 JST。品目別の執行や相場反応の単独因果は未確認。"
         },
         "fact_analysis_separation": {
           "status": "PASS",
-          "evidence": "事実と解釈を異なるフィールドに記録。"
+          "evidence": "記事内の事実と分析を別フィールドで掲載。"
         },
         "limitations": {
           "status": "PASS",
-          "evidence": "時系列・市場反応と因果の限界を明示。"
+          "evidence": "適用範囲・時刻・未確認の相場反応を明示。"
         }
       }
     },
     {
-      "id": "bea-gdp-20261223",
-      "title": "米7–9月GDP第3推計は年率4.3%、前回推計と同じ",
-      "published_date": "2026-12-23",
-      "published_at": "2026-12-23T22:30:00+09:00",
-      "publisher": "BEA",
-      "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-      "fact": "7–9月実質GDP第3推計は前期比年率+4.3%。第2推計+4.3%から据え置き。民間国内最終需要の伸びは5.8%から5.5%へ下方改定。",
-      "analysis": "成長水準は高いが、速報比ではなく直前推計比でサプライズを評価する。",
-      "limitations": "23日8:30 ET（22:30 JST）公表。四半期の年率と前年比を混同しない。",
+      "id": "ust-cmt-20261224",
+      "title": "米財務省24日CMTは2年4.85%、10年5.04%",
+      "publisher": "米財務省",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "verification_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "fact": "12月24日の米財務省CMTは2年4.85%、10年5.04%。同日10年−2年は+19bp。23日の同差は+17bp。",
+      "analysis": "短期と長期で前日差の方向が異なる。",
+      "limitations": "24日米国基準。CMTは補間利回りで、場中の取引実績ではない。配信表の公表分単位は非掲載。",
+      "published_date": "2026-12-24",
+      "verified_at": "2026-12-25T06:45:27+09:00",
+      "source_type": "primary",
+      "verification_status": "PASS",
       "market_reaction_status": "unverified",
       "market_reaction": "未確認",
-      "verified_at": "2026-12-24T06:51:18+09:00",
-      "source_type": "primary",
-      "verification_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-      "verification_status": "PASS",
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "公式本文または原表を実読。"
+          "evidence": "発表元の本文または数値原表を確認。"
         },
         "facts_verified": {
           "status": "PASS",
-          "evidence": "見出し・値・単位と一次資料を照合。"
+          "evidence": "発表内容・単位・数字を照合。"
         },
         "chronology": {
           "status": "PASS",
-          "evidence": "資料公表日、対象市場日・観測時刻、確認時刻を区別。"
+          "evidence": "24日米国基準。CMTは補間利回りで、場中の取引実績ではない。配信表の公表分単位は非掲載。"
         },
         "fact_analysis_separation": {
           "status": "PASS",
-          "evidence": "事実と解釈を異なるフィールドに記録。"
+          "evidence": "記事内の事実と分析を別フィールドで掲載。"
         },
         "limitations": {
           "status": "PASS",
-          "evidence": "時系列・市場反応と因果の限界を明示。"
+          "evidence": "適用範囲・時刻・未確認の相場反応を明示。"
         }
       }
     }

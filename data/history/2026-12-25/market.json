@@ -1,0 +1,332 @@
+{
+  "updated_at": "2026-12-25 06:45:27",
+  "timezone": "Asia/Tokyo",
+  "source": "Nikkei Indexes、AP、Nasdaq GIDS、Cboe、米財務省CMT、日本銀行、株探・松井証券。確認済み観測を採用。",
+  "notes": {
+    "basis": "日本と米国の24日現地終値（米国短縮）。為替は日銀東京17時気配中値。",
+    "topix": "世界市場のカードは1306 ETF。現物指数3,925.33とは別。",
+    "sox": "取引中の値を排除し、短縮後の日足終値9,743.25を採用。",
+    "vix": "Cboe現物。23日確定終値15.68を採用。",
+    "us2y": "米財務省公表CMT。",
+    "us10y": "米財務省公表CMT。市場報道の場中利回りとは別。",
+    "us_2s10s": "同日CMT、5.04−4.85＝+19bp（前日+17bp）。",
+    "us_sectors": "米11業種ETFの同日全量は非掲載。分析の業種指数と混同しない。"
+  },
+  "markets": {
+    "sp500": {
+      "name": "S&P500",
+      "ticker": "^GSPC",
+      "price": 7430.93,
+      "previous": 7378.44,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "display_note": "12/24 米短縮取引の日足終値（現金株は13:00 EST）。AP値（Reutersの終値は7,430.92、騰落率は同じ）",
+      "value_kind": "daily_close"
+    },
+    "dow": {
+      "name": "NYダウ",
+      "ticker": "^DJI",
+      "price": 50539.15,
+      "previous": 50106.46,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "display_note": "12/24 米短縮取引の日足終値（現金株は13:00 EST）",
+      "value_kind": "daily_close"
+    },
+    "nasdaq": {
+      "name": "NASDAQ総合",
+      "ticker": "^IXIC",
+      "price": 25187.15,
+      "previous": 25028.96,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "display_note": "12/24 米短縮取引の日足終値（現金株は13:00 EST）",
+      "value_kind": "daily_close"
+    },
+    "russell2000": {
+      "name": "Russell2000",
+      "ticker": "^RUT",
+      "price": 2701.4,
+      "previous": 2688.78,
+      "change": 12.62,
+      "change_pct": 0.47,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "display_note": "12/24 米短縮取引の日足終値（現金株は13:00 EST）",
+      "value_kind": "daily_close"
+    },
+    "nasdaq100": {
+      "name": "NASDAQ100",
+      "ticker": "^NDX",
+      "price": 28003.51,
+      "previous": 27865.04,
+      "change": 138.47,
+      "change_pct": 0.5,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://au.finance.yahoo.com/quote/%255ENDX/history/",
+      "display_note": "12/24 米短縮取引の日足終値（現金株は13:00 EST）・Nasdaq GIDS 終値行",
+      "value_kind": "daily_close"
+    },
+    "sox": {
+      "name": "PHLX半導体株指数（SOX）",
+      "ticker": "^SOX",
+      "price": 9743.25,
+      "previous": 9831.26,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/%5ESOX/history/?frequency=1d",
+      "display_note": "12/24 米短縮取引の日足終値（現金株は13:00 EST）・Nasdaq GIDS 終値行。前日はNasdaq公式履歴（丸め差0.01）",
+      "value_kind": "daily_close"
+    },
+    "vix": {
+      "name": "VIX",
+      "ticker": "^VIX",
+      "price": 14.82,
+      "previous": 15.68,
+      "change": -0.86,
+      "change_pct": -5.48,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://www.cboe.com/data/quotes/_vix/options",
+      "display_note": "12/24 13:15 ETのCboe現物VIX。23日確定終値15.68（速報値15.86は不採用）",
+      "value_kind": "daily_close"
+    },
+    "nikkei225": {
+      "name": "日経225",
+      "ticker": "^N225",
+      "price": 60615.39,
+      "previous": 60196.63,
+      "change": 418.76,
+      "change_pct": 0.7,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=annually%3B",
+      "display_note": "12/24 東証15:30 現物指数終値",
+      "value_kind": "daily_close"
+    },
+    "topix": {
+      "name": "TOPIX参考（1306 ETF）",
+      "ticker": "1306.T",
+      "price": 412.9,
+      "previous": 409.5,
+      "change": 3.4,
+      "change_pct": 0.83,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://finance.matsui.co.jp/stock/1306/index",
+      "display_note": "12/24 東証15:30 1306 ETF終値。現物TOPIXは3,925.33、+0.66%",
+      "value_kind": "daily_close"
+    },
+    "us2y": {
+      "name": "米2年債利回り",
+      "ticker": "UST:CMT2",
+      "price": 4.85,
+      "previous": 4.86,
+      "change": -0.01,
+      "change_pct": -0.21,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "display_note": "12/24 米財務省CMT公表値、前日差-1bp",
+      "value_kind": "treasury_cmt"
+    },
+    "us10y": {
+      "name": "米10年債利回り",
+      "ticker": "UST:CMT10",
+      "price": 5.04,
+      "previous": 5.03,
+      "change": 0.01,
+      "change_pct": 0.2,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "display_note": "12/24 米財務省CMT公表値、前日差+1bp",
+      "value_kind": "treasury_cmt"
+    },
+    "usdjpy": {
+      "name": "USD/JPY（日銀17時・中値）",
+      "ticker": "BOJ:USDJPY17",
+      "price": 161.92,
+      "previous": 161.725,
+      "change": 0.195,
+      "change_pct": 0.12,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
+      "display_note": "12/24 日銀17:00 JST スポット161.91–93円の気配中値（日足終値ではない）",
+      "value_kind": "treasury_cmt",
+      "basis_time": "2026-12-24T17:00:00+09:00"
+    },
+    "eurusd": {
+      "name": "EUR/USD（日銀17時・中値）",
+      "ticker": "BOJ:EURUSD17",
+      "price": 1.0687,
+      "previous": 1.06835,
+      "change": 0.00035,
+      "change_pct": 0.03,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
+      "display_note": "12/24 日銀17:00 JST スポット1.0686–88の気配中値（日足終値ではない）",
+      "value_kind": "spot_observation",
+      "basis_time": "2026-12-24T17:00:00+09:00"
+    },
+    "dxy": {
+      "name": "DXY",
+      "ticker": "DX-Y.NYB",
+      "market_date": "2026-12-24",
+      "status": "確認できず",
+      "display_note": "Reutersの米時間観測106.07。配信元間で日足終値が一致しないため、日足は非掲載。",
+      "observation_status": "not_verified"
+    },
+    "gold": {
+      "name": "Gold",
+      "ticker": "GC=F",
+      "market_date": "2026-12-24",
+      "status": "確認できず",
+      "display_note": "限月・清算値の定義が照合できず非掲載。",
+      "observation_status": "not_verified"
+    },
+    "silver": {
+      "name": "Silver",
+      "ticker": "SI=F",
+      "market_date": "2026-12-24",
+      "status": "確認できず",
+      "display_note": "限月・清算値の定義が照合できず非掲載。",
+      "observation_status": "not_verified"
+    },
+    "wti": {
+      "name": "WTI",
+      "ticker": "CL=F",
+      "market_date": "2026-12-24",
+      "status": "確認できず",
+      "display_note": "限月・清算値の定義が照合できず非掲載。",
+      "observation_status": "not_verified"
+    },
+    "brent": {
+      "name": "Brent",
+      "ticker": "BZ=F",
+      "market_date": "2026-12-24",
+      "status": "確認できず",
+      "display_note": "限月・清算値の定義が照合できず非掲載。",
+      "observation_status": "not_verified"
+    },
+    "btc": {
+      "name": "BTC",
+      "ticker": "BTC-USD",
+      "market_date": "2026-12-24",
+      "status": "確認できず",
+      "display_note": "同時点での確定日足を照合できず非掲載。",
+      "observation_status": "not_verified"
+    },
+    "eth": {
+      "name": "ETH",
+      "ticker": "ETH-USD",
+      "market_date": "2026-12-24",
+      "status": "確認できず",
+      "display_note": "同時点での確定日足を照合できず非掲載。",
+      "observation_status": "not_verified"
+    }
+  },
+  "derived": {
+    "us_2s10s": {
+      "name": "米2年-10年スプレッド",
+      "value_pct_point": 0.19,
+      "value_bp": 19,
+      "previous_pct_point": 0.17,
+      "previous_bp": 17,
+      "change_bp": 2,
+      "curve": "順イールド",
+      "status": "計算成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "formula": "米10年CMT − 米2年CMT",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve"
+    }
+  },
+  "data_quality": {
+    "total": 32,
+    "success_count": 13,
+    "failed_count": 19,
+    "success_rate_pct": 40.63,
+    "failed_keys": [
+      "dxy",
+      "sector_xlc",
+      "sector_xly",
+      "sector_xlp",
+      "sector_xle",
+      "sector_xlf",
+      "sector_xlv",
+      "sector_xli",
+      "sector_xlb",
+      "sector_xlre",
+      "sector_xlk",
+      "sector_xlu",
+      "gold",
+      "silver",
+      "copper",
+      "wti",
+      "brent",
+      "btc",
+      "eth"
+    ],
+    "publication_status": "QUALIFIED",
+    "retrieval_attempts": [
+      {
+        "method": "提供元・取引所・報道の観測時点を照合",
+        "result": "短縮終値と取引中値を分離",
+        "checked_at": "2026-12-25T06:45:27+09:00"
+      },
+      {
+        "method": "旧保存値・代替日足の比較",
+        "result": "DXY終値・先物限月・ETF全量を未確定として除外",
+        "checked_at": "2026-12-25T06:45:27+09:00"
+      }
+    ],
+    "limitations": [
+      "DXYは時点観測のみ、VIXは確定値、米金利は同一米財務省CMT。",
+      "市場全量でなく確認範囲。銅は今回掲載対象外。"
+    ]
+  },
+  "official_japan_index_reference": {
+    "topix": {
+      "name": "TOPIX（現物指数）",
+      "ticker": "TOPIX",
+      "price": 3925.33,
+      "previous": 3899.59,
+      "change": 25.74,
+      "change_pct": 0.66,
+      "status": "取得成功",
+      "market_date": "2026-12-24",
+      "previous_market_date": "2026-12-23",
+      "source_url": "https://www.jpx.co.jp/english/markets/indices/realvalues/",
+      "value_kind": "daily_close"
+    }
+  }
+}

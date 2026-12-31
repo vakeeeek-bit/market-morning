@@ -58,9 +58,12 @@ def select_events(catalog: dict, now: datetime) -> list[dict]:
 
 def update_report(report: dict, catalog: dict, now: datetime) -> dict:
     events = select_events(catalog, now)
+    # An empty rolling window can simply mean the saved calendar ran out.
+    through = (now + timedelta(days=int(catalog.get("window_days", 14)))).date().isoformat()
+    empty_status = "該当材料なし" if catalog.get("reviewed_through", "") >= through else "未調査"
     report["events"] = events
     report["events_metadata"] = {
-        "status": "取得済" if events else "該当材料なし",
+        "status": "取得済" if events else empty_status,
         "updated_at": now.isoformat(timespec="seconds"),
         "window_start": now.date().isoformat(),
         "window_end": (now + timedelta(days=int(catalog.get("window_days", 14)))).date().isoformat(),

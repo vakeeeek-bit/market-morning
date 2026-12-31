@@ -144,3 +144,40 @@ test('an audit newer than the published report remains visible',async()=>{
  assert.equal(context.validChange({change_pct:null}),null);
  assert.equal(context.validChange({change_pct:0}),0);
  });
+
+const obs = require('../assets/market-observation');
+const sessions = require('../data/trading-calendar.json');
+test('independent closures and shortened sessions in local time', () => {
+  const check=(venue, time)=>obs.session(sessions,venue,new Date(time));
+  const day='2026-12-31T09:10:00+09:00';
+  assert.equal(check('JPX',day).closed,true);
+  assert.equal(check('JPX',day).expected,'2026-12-30');
+  assert.equal(check('NYSE',day).closed,false);
+  assert.equal(check('NYSE',day).expected,'2026-12-30');
+  assert.equal(check('NYSE','2026-12-24T18:01:00Z').expected,'2026-12-24');
+  assert.equal(check('JPX','2027-01-04T06:29:00Z').expected,'2026-12-30');
+  assert.equal(check('JPX','2027-01-04T06:30:00Z').expected,'2027-01-04');
+  assert.equal(check('NYSE','2027-01-04T00:00:00Z').expected,'2026-12-31');
+  assert.equal(check('NYSE','2027-07-05T22:00:00Z').expected,'2027-07-02');
+  assert.equal(check('JPX','2028-01-04T00:00:00Z'),null);
+});
+test('fixed denominators separate received, usable, fresh and retained observations',()=>{
+  const row={status:'取得成功',price:100,market_date:'2026-12-30'};
+  const data={markets:{sp500:row,nasdaq:{...row,market_date:'2026-12-29'},
+    dow:{...row,status:'取得不能・前回値維持'},gold:row,btc:row}};
+  const c=obs.coverage(data,sessions,new Date('2026-12-31T09:10:00+09:00'));
+  assert.deepEqual([c.core.total,c.core.received,c.core.fresh],[10,2,1]);
+  assert.deepEqual([c.optional.total,c.optional.received,c.optional.visible],[22,2,1]);
+  assert.equal(c.optional.rows.find(r=>r.name==='btc').expected,null);
+});
+test('research results preserve the distinction between no evidence and a negative finding',()=>{
+  assert.deepEqual(['未調査','該当材料なし','十分調査したが取得不能','取得済',undefined].map(obs.researchState),
+    ['調査未実施','調査済み・該当なし','取得不能','取得済み','調査記録を確認できず']);
+});
+test('both page scripts parse and expose independent publication state',()=>{
+  for(const name of ['index.html','japan-stocks.html']){
+    const page=fs.readFileSync(name,'utf8');
+    assert.equal(page.match(/id="edition-summary"/g).length,1);
+    for(const match of page.matchAll(/<script>([\s\S]+?)<\/script>/g))new vm.Script(match[1]);
+  }
+});

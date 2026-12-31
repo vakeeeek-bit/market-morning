@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:43:21+09:00",
+  "updated_at": "2026-12-31T09:13:11+09:00",
   "latest": "2026-12-25",
   "dates": [
     "2026-08-28",
@@ -110,7 +110,8 @@
     "2026-12-25",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "entries": [
     {
@@ -403,7 +404,7 @@
     },
     {
       "date": "2026-09-21",
-      "status": "empty",
+      "status": "japan_market_only",
       "has_report": false,
       "has_market": false,
       "has_japan_stocks": true,
@@ -511,7 +512,7 @@
     },
     {
       "date": "2026-09-30",
-      "status": "empty",
+      "status": "partial",
       "has_report": false,
       "has_market": false,
       "has_japan_stocks": false,
@@ -643,7 +644,7 @@
     },
     {
       "date": "2026-10-11",
-      "status": "empty",
+      "status": "news_only",
       "has_report": false,
       "has_market": false,
       "has_japan_stocks": false,
@@ -1039,7 +1040,7 @@
     },
     {
       "date": "2026-11-21",
-      "status": "empty",
+      "status": "japan_market_only",
       "has_report": false,
       "has_market": false,
       "has_japan_stocks": false,
@@ -1111,7 +1112,7 @@
     },
     {
       "date": "2026-11-28",
-      "status": "empty",
+      "status": "japan_market_only",
       "has_report": false,
       "has_market": false,
       "has_japan_stocks": false,
@@ -1183,7 +1184,7 @@
     },
     {
       "date": "2026-12-05",
-      "status": "empty",
+      "status": "japan_market_only",
       "has_report": false,
       "has_market": false,
       "has_japan_stocks": false,
@@ -1255,7 +1256,7 @@
     },
     {
       "date": "2026-12-12",
-      "status": "empty",
+      "status": "japan_market_only",
       "has_report": false,
       "has_market": false,
       "has_japan_stocks": false,
@@ -1419,6 +1420,18 @@
       "has_research_evidence": false,
       "report_type": null,
       "has_news": false,
+      "has_candidate": false
+    },
+    {
+      "date": "2026-12-31",
+      "status": "news_only",
+      "has_report": false,
+      "has_market": false,
+      "has_japan_stocks": false,
+      "has_japan_market": false,
+      "has_research_evidence": false,
+      "report_type": null,
+      "has_news": true,
       "has_candidate": false
     }
   ]

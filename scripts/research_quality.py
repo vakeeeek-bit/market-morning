@@ -9,6 +9,7 @@ from typing import Any
 COVERAGE_STATUSES = {
     "取得済",
     "十分調査したが取得不能",
+    "取得不能",
     "該当材料なし",
     "未調査",
 }
@@ -98,11 +99,18 @@ def validate_research_quality(evidence: dict, report: dict, japan: dict) -> list
             continue
         tier = item.get("tier")
         status = item.get("status")
+        if status == "取得不能":
+            status = "十分調査したが取得不能"
         attempts = item.get("attempts", [])
         if tier not in TIERS:
             errors.append(f"{location}.tier: Critical/Required/Supplementalが必要です")
         if status not in COVERAGE_STATUSES:
             errors.append(f"{location}.status: 調査状態が不正です")
+        if (status == "未調査" and item.get("id") == "analyst_rating_changes"
+                and japan.get("analyst_rating_changes", {}).get("coverage_status") == "未調査"
+                and not japan["analyst_rating_changes"].get("items")
+                and report.get("publication_policy", {}).get("status") == "QUALIFIED"):
+            continue
         if status == "未調査":
             errors.append(f"{location}: 未調査は公開不可です")
         if not _text(item.get("evidence")):

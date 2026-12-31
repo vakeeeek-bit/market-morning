@@ -175,6 +175,8 @@ body {
   .score-card:first-child { grid-column: 1 / -1; }
   .axis-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
+#edition-summary {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:4px 14px;margin:10px 0 14px;padding:12px 14px;background:#f1f5f9;border-left:3px solid #0f766e;border-radius:6px;color:#172b42;font-size:12px;font-weight:650;line-height:1.65;text-align:left;overflow-wrap:anywhere}
+#edition-summary .calendar-note {grid-column:1/-1;color:#46586a;font-weight:500}
 </style>
 </head>
 <body>
@@ -194,6 +196,7 @@ body {
       <button class="history-button" id="latest-day" type="button">最新</button>
     </div>
     <div class="history-mode" id="history-mode">最新データを表示中</div>
+  <div id="edition-summary" aria-live="polite">各版の公開状況を確認中…</div>
   </header>
 
   <nav class="mobile-section-nav" aria-label="日本株レポート内の移動">
@@ -275,6 +278,7 @@ body {
   </section>
   <div class="footer">Market Morning ｜ Personal Macro Dashboard</div>
 </main>
+<script src="/assets/market-observation.js"></script>
 <script>
 const text = (value, fallback = '確認できず') => value === null || value === undefined || value === '' ? fallback : String(value);
 let selectedHistoryDate = null;
@@ -469,7 +473,7 @@ function renderGroup(holder, title, stories, icon, id) {
   heading.className = 'section-title';
   heading.textContent = `${icon} ${title}（${stories.length}件）`;
   section.appendChild(heading);
-  if (!stories.length) appendText(section, 'empty', '該当するニュースはありません');
+  if (!stories.length) appendText(section, 'empty', 'この区分の掲載は0件です');
   stories.forEach(item => section.appendChild(renderStory(item)));
   holder.appendChild(section);
 }
@@ -482,7 +486,7 @@ function renderQuality(quality) {
     return;
   }
   const alignment = quality.date_alignment || {};
-  const normal = alignment.aligned !== false && quality.sector_available === quality.sector_total && quality.stock_available === quality.stock_total;
+  const normal = alignment.aligned === true && quality.sector_available === quality.sector_total && quality.stock_available === quality.stock_total;
   appendText(holder, 'summary-main', normal ? '日本株の取得状態：正常（総合分析の品質とは別）' : `日本株の取得状態：要確認（${text(quality.overall, '一部未取得')}）`);
   appendText(detail, 'market-note', `対象日：${text(alignment.expected_market_date)}｜業種 ${text(quality.sector_available)}/${text(quality.sector_total)}｜監視銘柄 ${text(quality.stock_available)}/${text(quality.stock_total)}`);
   [['未取得', quality.missing], ['注意事項', quality.cautions]].forEach(([label, values]) => {
@@ -509,7 +513,7 @@ function renderRatingChanges(rating) {
     fact: item.fact || (item.target_price ? `目標株価：${item.target_price}` : item.note),
     analysis: item.analysis || item.note
   })));
-  if (!items.length) appendText(holder, 'empty', `掲載0件｜調査状態：${text(rating.coverage_status)}`);
+  if (!items.length) appendText(holder, 'empty', `掲載0件｜調査状態：${MarketObservation.researchState(rating.coverage_status)}`);
   const details = document.createElement('details'); details.className = 'disclosure';
   const summary = document.createElement('summary'); summary.textContent = '調査範囲と取得条件';
   const body = document.createElement('div'); body.className = 'disclosure-body';
@@ -642,7 +646,7 @@ function renderJapanMarket(data) {
   const dates = data.data_quality?.date_alignment || {};
   const dateSummary = dates.aligned
     ? `市場日：${text(data.market_date)}`
-    : `日付：セクター ${text(dates.sector_market_date)}／銘柄 ${text(dates.stock_market_date)}／朝レポート ${text(dates.expected_market_date)}`;
+    : `日付：セクター ${text(dates.sector_market_date)}／銘柄 ${text(dates.stock_market_date)}／取得対象 ${text(dates.expected_market_date)}`;
   document.getElementById('japan-market-scope').textContent = `${text(data.scope)}｜${dateSummary}｜区分：${text(data.data_phase)}｜更新：${text(data.updated_at)}`;
   if (dates.aligned === false) {
     renderScoreboard({}, {
@@ -688,6 +692,11 @@ function renderJapanMarket(data) {
   }, 10);
   const review = data.scenario_review || {}; const reviewHolder = document.getElementById('scenario-review'); reviewHolder.replaceChildren();
   appendText(reviewHolder, 'summary-main', `判定：${text(review.status, '更新待ち')}`); appendText(reviewHolder, 'market-note', `実績日：${text(data.market_date)}。直近保存レポートとの比較であり、前営業日のシナリオが保存されていない場合は「昨日」の検証ではありません。`); appendText(reviewHolder, 'market-note', text(review.note, '大引け後に更新します'));
+  if (review.status === '判定対象外' || !review.checks?.length) {
+    appendText(reviewHolder, 'market-note', `参照した朝版：${review.source_report_date || '記録なし'} ｜ ${review.revision || '条件を確認できず'}`);
+    renderQuality(data.data_quality);
+    return;
+  }
   const reviewGrid = document.createElement('div'); reviewGrid.className = 'insight-grid';
   appendText(reviewHolder, 'market-note', `以下は${text(data.market_date)}の保存実績の検証です。当日版の新規材料は上の確認済みニュース・個別株欄を参照してください。`);
   [['保存時点の想定条件', review.previous_condition || review.previous_view], ['実際に起きた条件', review.condition_result || 'この履歴では記録なし'], ['市場の反応', review.market_reaction || review.market_result], ['想定とのズレ', review.unexpected_gap || 'この履歴では記録なし'], ['なぜ違ったか', review.gap_reason || 'この履歴では記録なし'], ['保存時点での修正', review.revision], ['保存時点の確認点', Array.isArray(review.today_watch) ? review.today_watch.join(' / ') : review.today_watch]].forEach(([label, value]) => {
@@ -718,7 +727,12 @@ async function loadJapanMarket() {
   }
 }
 
+let editionRequest = 0;
 async function load() {
+  const request = ++editionRequest;
+  document.getElementById('rating-changes').replaceChildren();
+  document.getElementById('individual-news-review').textContent = '';
+  document.getElementById('story-sections').replaceChildren();
   try {
     updateHistoryControls();
     document.getElementById('report-date').textContent = 'データを読み込み中...';
@@ -731,6 +745,7 @@ async function load() {
     }
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
+    if (request !== editionRequest) return;
     document.getElementById('report-date').textContent = `公開日 ${text(data.report_date)}｜市場基準 ${text(data.target_market_date)}`;
     const holder = document.getElementById('story-sections');
     holder.replaceChildren();
@@ -741,18 +756,32 @@ async function load() {
     ];
     const storyCount = groups.reduce((sum, group) => sum + group[1].length, 0);
     const review = data.japan_quick_view?.individual_news_review || {};
+    if (review.status === 'partial' && !storyCount) {
+      const prefix = selectedHistoryDate ? '/data/history/' + selectedHistoryDate : '/data';
+      try {
+        const audit = await fetch(prefix + '/research-evidence.json').then(r => r.json());
+        if (audit.report_date === data.report_date) review.research_status =
+          audit.research_coverage?.items?.find(x => x.id === 'company_disclosures')?.status;
+      } catch { /* No evidence does not mean there were no announcements. */ }
+      if (request !== editionRequest) return;
+    }
     renderRatingChanges(data.analyst_rating_changes);
-    document.getElementById('individual-news-review').textContent = review.status === 'reviewed'
-      ? `確認済み：${text(review.scope || review.source)}｜掲載 ${storyCount}件`
-      : '個別企業の開示確認状況を確認できません';
+    const status = storyCount ? '取得済み' : review.status === 'reviewed'
+      ? '調査済み・該当なし' : MarketObservation.researchState(review.research_status || review.status);
+    document.getElementById('individual-news-review').textContent =
+      `${text(data.report_date)}版 ｜ ${status} ｜ 掲載 ${storyCount}件`;
     if (!storyCount) {
-      appendText(holder, 'empty', '確認範囲内に掲載基準を満たす重要な個別株ニュースはありません');
+      appendText(holder, 'empty', text(review.scope || review.source) || '調査範囲は記録されていません');
     } else {
       groups.filter(([, stories]) => stories.length).forEach(group => renderGroup(holder, ...group));
     }
   } catch (error) {
-    document.getElementById('report-date').textContent = '日本株詳細データを読み込めませんでした';
-    document.getElementById('story-sections').textContent = `読み込みエラー：${error.message}`;
+    if (request !== editionRequest) return;
+    const note = selectedHistoryDate ? '選択日の日本株分析は未保存・読込不可' : '日本株分析を取得できませんでした';
+    document.getElementById('report-date').textContent = note;
+    document.getElementById('rating-changes').textContent = note;
+    document.getElementById('individual-news-review').textContent = note;
+    document.getElementById('story-sections').textContent = note;
   } finally {
     window.dispatchEvent(new Event('publication-data-loaded'));
   }

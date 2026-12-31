@@ -2,6 +2,7 @@
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse
+import re
 import argparse
 import copy
 import json
@@ -63,6 +64,8 @@ def validate(news):
             errors.append("updated_at must match report_date for live editions")
     except (KeyError, ValueError, TypeError):
         return ["invalid report_date or updated_at"]
+    if news.get("edition", "live") not in {"live", "retrospective"}:
+        errors.append("unknown news edition")
     if news.get("publication_mode") != "verified_news":
         errors.append("publication_mode must be verified_news")
     if news.get("coverage_status") != "partial":
@@ -81,9 +84,10 @@ def validate(news):
         for key in ("id", "title", "fact", "analysis", "limitations", "publisher"):
             if not isinstance(article.get(key), str) or not article[key].strip():
                 errors.append(f"{prefix}: {key} required")
-        if article.get("id") in ids:
+        if isinstance(article.get("id"), str) and article["id"] in ids:
             errors.append(f"{prefix}: duplicate id")
-        ids.add(article.get("id"))
+        if isinstance(article.get("id"), str):
+            ids.add(article["id"])
         if article.get("verification_status") != "PASS":
             errors.append(f"{prefix}: article verification must PASS")
         if article.get("source_type") != "primary":
@@ -102,7 +106,7 @@ def validate(news):
         evidence = article.get("verification", {})
         for check in CHECKS:
             entry = evidence.get(check, {}) if isinstance(evidence, dict) else {}
-            if entry.get("status") != "PASS" or not isinstance(entry.get("evidence"), str) or not entry["evidence"].strip():
+            if not isinstance(entry, dict) or entry.get("status") != "PASS" or not isinstance(entry.get("evidence"), str) or not entry["evidence"].strip():
                 errors.append(f"{prefix}: evidence required for {check}")
         if article.get("market_reaction_status") != "unverified" or article.get("market_reaction") != "未確認":
             errors.append(f"{prefix}: this fact-only feed must not assert market reaction")
@@ -119,10 +123,16 @@ def partition_verified_articles(news):
     if not isinstance(articles, list):
         return [], [], ["articles must be a list"]
     accepted, rejected, feed_errors = [], [], set()
+    seen = set()
     for article in articles:
-        candidate = copy.deepcopy(news)
+        candidate = dict(news)
         candidate["articles"] = [article]
-        errors = validate(candidate)
+        try:
+            errors = validate(candidate)
+        except (ValueError, TypeError, AttributeError):
+            errors = ["articles[0]: malformed metadata"]
+        if isinstance(article, dict) and isinstance(article.get("id"), str) and article["id"] in seen:
+            errors.append("articles[0]: duplicate id")
         item_errors = [error for error in errors if error.startswith("articles[0]")]
         feed_errors.update(error for error in errors if not error.startswith("articles[0]"))
         if item_errors:
@@ -132,6 +142,7 @@ def partition_verified_articles(news):
             })
         else:
             accepted.append(article)
+            seen.add(article["id"])
     return accepted, rejected, sorted(feed_errors)
 
 
@@ -150,6 +161,29 @@ def sanitized_feed(news):
             + f"。検証不合格{len(rejected)}件を除外し、確認済み{len(accepted)}件のみ掲載。"
         )
     return result, []
+
+
+def display_for_feed(feed, source, root, current):
+    """Keep editorial labels only for the exact articles they describe."""
+    candidate = source / "news-display.json"
+    saved = root / "data/news-display.json"
+    path = candidate if candidate.is_file() else saved
+    try:
+        config = json.loads(path.read_text()).get("items", {})
+    except (OSError, ValueError, AttributeError):
+        config = {}
+    items = {}
+    for article in feed["articles"]:
+        key = article["id"]
+        meta = config.get(key) if isinstance(config, dict) else None
+        if path == saved and article not in current["articles"]:
+            meta = None
+        if validate_display_config({"articles": [article]}, {"items": {key: meta}}):
+            domestic = article["publisher"] in {"日本銀行", "総務省統計局", "日本取引所グループ", "東京証券取引所"} or re.search(
+                r"[（(]\d{3}[0-9A-Z][）)]", article["title"])
+            meta = {"primary_page": "japan" if domestic else "world", "priority": 50}
+        items[key] = meta
+    return {"updated_at": feed["updated_at"], "items": items}
 
 
 def validate_collection(root):

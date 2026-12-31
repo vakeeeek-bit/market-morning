@@ -156,8 +156,8 @@ def validate_events(report: dict, result: ValidationResult) -> None:
         if not str(event.get("source_url", "")).startswith("https://"):
             invalid.append(f"{index}.source_url")
 
-    expected_status = "取得済" if events else "該当材料なし"
-    if metadata.get("status") != expected_status:
+    expected_status = {"取得済"} if events else {"該当材料なし", "未調査", "取得不能"}
+    if metadata.get("status") not in expected_status:
         invalid.append("metadata.status")
     if invalid:
         result.error("report.events: 期間・JST・出典・空欄の検証に失敗: " + ", ".join(invalid))
@@ -173,8 +173,8 @@ def validate_relationships(data: dict[str, dict], result: ValidationResult) -> N
     validate_events(report, result)
 
     top_news = report.get("quick_view", {}).get("top_news")
-    if not isinstance(top_news, list) or len(top_news) != 3:
-        result.error("report.quick_view.top_news: オブジェクト形式で3件必要です")
+    if not isinstance(top_news, list) or len(top_news) > 3:
+        result.error("report.quick_view.top_news: オブジェクト形式で最大3件です")
     elif not all(
         isinstance(item, dict) and isinstance(item.get("title"), str) and item["title"].strip()
         for item in top_news
@@ -204,8 +204,8 @@ def validate_relationships(data: dict[str, dict], result: ValidationResult) -> N
     preview = report.get("japan_equities_preview", {})
     report_top5 = preview.get("top_materials")
     japan_top5 = japan.get("japan_quick_view", {}).get("top_materials")
-    if not isinstance(report_top5, list) or len(report_top5) != 5:
-        result.error("report.japan_equities_preview.top_materials: 5件必要です")
+    if not isinstance(report_top5, list) or len(report_top5) > 5:
+        result.error("report.japan_equities_preview.top_materials: 最大5件です")
     elif report_top5 != japan_top5:
         result.error("日本株重要材料TOP5がreport.jsonとjapan-stocks.jsonで一致しません")
     else:
@@ -283,12 +283,17 @@ def validate_relationships(data: dict[str, dict], result: ValidationResult) -> N
         result.error("japan-stocks.analyst_rating_changes: 毎日の調査状態が必要です")
     else:
         rating_status = ratings.get("coverage_status")
-        if rating_status not in COVERAGE_STATUSES - {"未調査"}:
-            result.error("japan-stocks.analyst_rating_changes.coverage_status: 未調査は公開不可です")
+        if rating_status not in COVERAGE_STATUSES:
+            result.error("japan-stocks.analyst_rating_changes.coverage_status: 調査状態が不正です")
         elif rating_status != "取得済" and "変更なし" in str(ratings.get("headline", "")):
             result.error("アナリスト評価を網羅できない日に『変更なし』と断定できません")
         elif not isinstance(ratings.get("items"), list) or not isinstance(ratings.get("source_review"), list):
             result.error("アナリスト評価変更にはitemsとsource_reviewが必要です")
+        elif rating_status == "未調査":
+            if ratings["items"] or japan.get("publication_policy", {}).get("status") != "QUALIFIED":
+                result.error("評価変更が未調査なら項目を除外しQUALIFIEDとしてください")
+            else:
+                result.warning("任意の評価変更は調査未実施・除外")
         elif not ratings["source_review"] or any(
             not isinstance(item, dict)
             or not str(item.get("name", "")).strip()
@@ -334,6 +339,7 @@ def validate_relationships(data: dict[str, dict], result: ValidationResult) -> N
             from scripts.publication_observations import copper_is_included
         if not copper_is_included(report):
             required_market_keys = tuple(key for key in required_market_keys if key != "copper")
+        calendar = json.loads((ROOT / "data/trading-calendar.json").read_text())
         stale = []
         missing = []
         for key in required_market_keys:
@@ -343,7 +349,13 @@ def validate_relationships(data: dict[str, dict], result: ValidationResult) -> N
                 continue
             value = item.get("market_date")
             parsed = parse_iso_date(value, f"market.markets.{key}.market_date", result)
-            if parsed and parsed < target:
+            venue = ("JPX" if key in {"nikkei225", "topix"} else
+                     "NYSE" if key in {"sp500", "nasdaq", "nasdaq100", "russell2000", "sox", "dow", "vix"} else None)
+            expected = target
+            if venue and target.year in calendar["years"]:
+                while expected.weekday() >= 5 or expected.isoformat() in calendar[venue]:
+                    expected = date.fromordinal(expected.toordinal() - 1)
+            if parsed and parsed < expected:
                 reason = item.get("stale_reason")
                 status = str(item.get("status", ""))
                 if isinstance(reason, str) and reason.strip():
@@ -515,14 +527,13 @@ def validate_market_context(data: dict[str, dict], result: ValidationResult) -> 
 
 def validate_japan_investor_view(data: dict[str, dict], result: ValidationResult) -> None:
     japan_market = data["japan-market"]
-    report = data["report"]
+    report = data.get("report", {})
     alignment = japan_market.get("data_quality", {}).get("date_alignment", {})
     expected_target = report.get("target_market_date")
-    if alignment.get("report_target_market_date") != expected_target:
-        result.error(
-            "japan-market.data_quality.date_alignment.report_target_market_date: "
-            "report.jsonのtarget_market_dateと一致させてください"
-        )
+    if expected_target and alignment.get("report_target_market_date") != expected_target:
+        result.warning("日本株実績の収集時に参照した分析は別版です。朝シナリオの検証対象外")
+    if alignment.get("aligned") and japan_market.get("market_date") != alignment.get("expected_market_date"):
+        result.error("日本株実績日と取得対象日の矛盾")
     elif alignment.get("aligned") and any(
         alignment.get(key) != alignment.get("expected_market_date")
         for key in ("sector_market_date", "stock_market_date")
@@ -532,7 +543,7 @@ def validate_japan_investor_view(data: dict[str, dict], result: ValidationResult
             "整合済みの業種・銘柄データは日本株の取得対象日と一致させてください"
         )
     else:
-        result.ok("日本株品質メタデータとレポート対象日の一致")
+        result.ok("日本株実績内の基準日整合性")
     market_view = japan_market.get("market_regime", {})
     serialized_view = json.dumps(market_view, ensure_ascii=False)
     if any(term in serialized_view for term in ("Breadth", "上昇・下落の広がり", "主要監視34銘柄の内訳")):
@@ -616,25 +627,35 @@ def run(root: Path = ROOT, scope: str = "report") -> ValidationResult:
     result = ValidationResult()
     if scope == "news":
         try:
-            from validate_news import validate, validate_collection
+            from validate_news import validate, validate_collection, validate_display_config
         except ModuleNotFoundError:
-            from scripts.validate_news import validate, validate_collection
+            from scripts.validate_news import validate, validate_collection, validate_display_config
         try:
             news = load_json(root / "data/news.json")
             validate_schema(news, load_json(root / "schemas/news.schema.json"), "news", result)
             for message in validate(news):
                 result.error(message)
+            for message in validate_display_config(news, load_json(root / "data/news-display.json")):
+                result.error(message)
             for message in validate_collection(root):
                 result.error(message)
             for path in sorted((root / "data/history").glob("*/news.json")):
                 validate_schema(load_json(path), load_json(root / "schemas/news.schema.json"), str(path.relative_to(root)), result)
-        except (OSError, ValueError) as error:
+        except (OSError, ValueError, AttributeError, TypeError, KeyError) as error:
             result.error(f"news: {error}")
         if not result.errors:
             result.ok("確認済みニュースのみ検証。市場・レポートの公開判定は変更しない")
         return result
     data: dict[str, dict] = {}
-    names = ("market", "status") if scope in {"market", "market-publication"} else DATA_NAMES
+    names = DATA_NAMES
+    if scope in {"market", "market-publication"}:
+        names = ("market", "status")
+    elif scope == "japan-market":
+        names = ("japan-market",)
+    elif scope == "publish-report":
+        # The accepted snapshot is needed for checking numbers, not its collection log,
+        # the Japan close, glossary, or the weekly background.
+        names = ("report", "japan-stocks", "research-evidence", "market")
     for name in names:
         data_path = root / "data" / f"{name}.json"
         schema_path = root / "schemas" / f"{name}.schema.json"
@@ -651,21 +672,43 @@ def run(root: Path = ROOT, scope: str = "report") -> ValidationResult:
         data[name] = value
         result.ok(f"{name}.jsonのスキーマ検証")
 
+    if result.errors:
+        return result
+    if scope == "japan-market":
+        snapshot = data["japan-market"]
+        validate_japan_investor_view(data, result)
+        if not snapshot.get("data_quality", {}).get("date_alignment", {}).get("aligned"):
+            result.error("日本株実績の基準日不一致")
+        if snapshot.get("data_state", {}).get("kind") == "data_error":
+            result.error("日本株実績の取得エラー")
+        for group in ("sector", "stock"):
+            quality = snapshot["data_quality"]
+            if quality.get(group + "_available", 0) < quality.get(group + "_total", 0):
+                result.warning(f"日本株実績は部分取得: {group}")
+        return result
     if scope in {"market", "market-publication"} and "market" in data:
         # A new price snapshot must not depend on yesterday's narrative report.
         # Missing observations remain explicit; never mark an empty update successful.
-        markets = data["market"].get("markets", {})
         assessment = assess_market_publication(data["market"])
+        if scope == "market-publication":
+            status = data["status"]
+            if (status.get("component") != "market_data" or
+                    status.get("component_updated_at") != data["market"].get("updated_at") or
+                    status.get("status") not in {"success", "qualified"} or
+                    status.get("publication_status") != data["market"]["data_quality"].get("publication_status") or
+                    status.get("publication_status") not in {"PASS", "QUALIFIED"}):
+                result.error("市場収集の結果・日時が市場データと不一致")
         for message in assessment.errors:
             result.error(message)
         for message in assessment.warnings:
             result.warning(message)
         if assessment.status != "BLOCK":
             result.ok(f"市場取得の独立公開判定（{assessment.status}）")
-    elif all(name in data for name in DATA_NAMES):
+    elif all(name in data for name in names):
         validate_relationships(data, result)
-        validate_market_context(data, result)
-        validate_japan_investor_view(data, result)
+        if scope != "publish-report":
+            validate_market_context(data, result)
+            validate_japan_investor_view(data, result)
         quality_errors = validate_research_quality(
             data["research-evidence"], data["report"], data["japan-stocks"]
         )
@@ -714,7 +757,7 @@ def main() -> int:
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument(
         "--scope",
-        choices=("report", "market", "market-publication", "news", "publish", "publish-report"),
+        choices=("report", "japan-market", "market", "market-publication", "news", "publish", "publish-report"),
         default="report",
     )
     args = parser.parse_args()

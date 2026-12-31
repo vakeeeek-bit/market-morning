@@ -451,6 +451,16 @@ def build_morning_summary(regime, drivers, sector_quality):
 
 
 def enrich_investor_view(result, market, report):
+    # Cached prices retain their trading dates. Only the analysis reference
+    # follows the edition used to rebuild the scenario review below.
+    quality = result.get("data_quality", {})
+    alignment = quality.get("date_alignment")
+    if isinstance(alignment, dict) and report:
+        target = report.get("target_market_date") or report.get("report_date")
+        if target:
+            result["data_quality"] = {
+                **quality, "date_alignment": {**alignment, "report_target_market_date": target}
+            }
     sector_rows = result.get("sector_ranking", [])
     stock_rows = [row for group in result.get("sector_stock_ranking", []) for row in group.get("stocks", [])]
     internals = result.get("market_internals", {})

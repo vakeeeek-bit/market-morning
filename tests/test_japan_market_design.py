@@ -199,6 +199,20 @@ class JapanMarketDesignTests(unittest.TestCase):
         self.assertEqual("2026-09-23は秋分の日で休場。2026-09-18の前営業日データを表示", refreshed["data_state"]["message"])
         self.assertEqual(snapshot["sector_quality"], refreshed["sector_quality"])
 
+    def test_holiday_refresh_tracks_new_report_without_redating_observations(self):
+        sys.modules.setdefault("yfinance", types.SimpleNamespace(download=None))
+        module = importlib.import_module("scripts.update_japan_market")
+        alignment = {"sector_market_date": "2026-12-30", "report_target_market_date": "2026-12-24"}
+        original = {"market_date": "2026-12-30", "data_quality": {"date_alignment": alignment}}
+        now = datetime(2026, 12, 31, 12, tzinfo=ZoneInfo("Asia/Tokyo"))
+        report = {"report_date": "2026-12-31", "target_market_date": "2026-12-30"}
+        refreshed = module.refresh_closed_day_snapshot(original, now, {}, report)
+        actual = refreshed["data_quality"]["date_alignment"]
+        self.assertEqual("2026-12-30", actual["report_target_market_date"])
+        self.assertEqual("2026-12-30", actual["sector_market_date"])
+        self.assertEqual("2026-12-24", alignment["report_target_market_date"])
+        self.assertEqual("休場・検証保留", refreshed["scenario_review"]["status"])
+
     def test_expected_jpx_date_uses_last_completed_cash_session(self):
         sys.modules.setdefault("yfinance", types.SimpleNamespace(download=None))
         module = importlib.import_module("scripts.update_japan_market")

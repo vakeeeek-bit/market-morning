@@ -1,182 +1,178 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-25",
-  "target_market_date": "2026-12-24",
-  "updated_at": "2026-12-25T06:45:27+09:00",
-  "scope_note": "日米24日現物、短縮の時点、Cboe、米CMT、日銀FX、講演、中国商務部発表。企業報道から正式決定を推定せず、地政学上の供給障害解消・限月・暗号の未確認値を外した。",
+  "report_date": "2026-12-31",
+  "target_market_date": "2026-12-30",
+  "updated_at": "2026-12-31T12:46:19+09:00",
+  "scope_note": "12月31日昼の遅延公開。対象は日米12月30日。東証現物は休場。朝の定刻配信および28〜30日版の事後作成には含めない。 公開前にProject Instructions・レポート仕様書v2・Webサイト仕様書v2・運用ルールv2を照合。",
   "research_coverage": {
     "status": "QUALIFIED",
     "directions": [
       {
         "id": "fixed_universe",
         "status": "QUALIFIED",
-        "evidence": "日米指数、VIX・米CMT・日銀為替確認。DXYはNY時点観測のみ。"
+        "evidence": "米指数・VIX、東京現物、米国債・為替の各日付を照合。"
       },
       {
         "id": "cross_news",
         "status": "QUALIFIED",
-        "evidence": "貿易延長、日銀、消費者物価日程、企業開示と中東・原油を横断。企業の契約と供給復旧は未確認。"
+        "evidence": "FOMC、日銀、対中規制、原油と企業決算を照合。"
       },
       {
         "id": "reverse_from_anomalies",
         "status": "PASS",
-        "evidence": "日経の高値差、28業種高、SOXの逆行、市場幅・VIXと金利差を追跡。"
+        "evidence": "25業種上昇と銘柄数拮抗の違い、米株安と金利低下を検討。"
       },
       {
         "id": "previous_day_change",
         "status": "PASS",
-        "evidence": "24日版の装置株買い戻しから業種への波及を東京引けで答え合わせ。"
+        "evidence": "25日発行分と比較。28〜30日分を遡及生成しない。"
       }
     ],
     "items": [
       {
         "id": "fixed_market_universe",
-        "label": "日米指数・VIX・金利・為替",
+        "label": "日米の指数・金利・為替",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "短縮取引の確定行、同日CMT、日銀17時を区別。",
+        "evidence": "米日足と報道を照合。金利とDXYは29日基準。",
         "attempts": [
           {
-            "method": "日付と一次資料・終値報道を照合",
-            "result": "短縮取引の確定行、同日CMT、日銀17時を区別。",
+            "method": "日足照合",
+            "result": "日米30日株式と29日金利を分離。",
             "source_urls": [
-              "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=annually%3B",
-              "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
-              "https://au.finance.yahoo.com/quote/%255ENDX/history/",
-              "https://finance.yahoo.com/quote/%5ESOX/history/?frequency=1d",
-              "https://www.cboe.com/data/quotes/_vix/options",
-              "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
-              "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf"
+              "https://github.com/vakeeeek-bit/market-morning/blob/9c5aa9ca13938e3ecafa3808f610fbbfb111ea58/data/market.json",
+              "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+              "https://www.newsweekjapan.jp/articles/-/344777?display=b",
+              "https://fred.stlouisfed.org/series/DGS2",
+              "https://fred.stlouisfed.org/series/DGS10"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           }
         ],
         "publication_use": "selected"
       },
       {
         "id": "policy_macro",
-        "label": "日銀・米中貿易と公式公表日程",
+        "label": "政策と経済指標",
         "tier": "Critical",
         "status": "取得済",
-        "evidence": "中国側時刻、延期、実施手続き、半導体規制別件。講演と政策決定を分離。",
+        "evidence": "会合と公表を分離し、年初の米統計を再照合。",
         "attempts": [
           {
-            "method": "日付と一次資料・終値報道を照合",
-            "result": "中国側時刻、延期、実施手続き、半導体規制別件。講演と政策決定を分離。",
+            "method": "公式文書と日程確認",
+            "result": "米国の政策見通し、日銀の意見、米1月日程。",
             "source_urls": [
-              "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
-              "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf",
-              "https://clerk.house.gov/Votes/2026382",
-              "https://www.stat.go.jp/english/data/cpi/1582.html",
-              "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+              "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+              "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+              "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+              "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+              "https://www.jpx.co.jp/news/2040/20261230-01.html"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           }
         ],
         "publication_use": "selected"
       },
       {
         "id": "japan_enrichment",
-        "label": "東証指数・市場幅と業種反応",
+        "label": "東証の業種と騰落",
         "tier": "Required",
         "status": "取得済",
-        "evidence": "日経、TOPIX、33業種と17ETFのカバレッジを分離。",
+        "evidence": "東証33業種のうち25業種が上昇。海運と情報・通信が強く、ガラス・土石と精密機器は下落。プライムの上昇748、下落739、横ばい61という銘柄数の分布とは差がある。業種指数は構成銘柄を均等に数えないためだ。",
         "attempts": [
           {
-            "method": "日付と一次資料・終値報道を照合",
-            "result": "日経、TOPIX、33業種と17ETFのカバレッジを分離。",
+            "method": "市況2社と実績照合",
+            "result": "30日のTOPIX-17連動ETFは取得16本のうち13本が上昇。情報通信・サービスが+2.36%、自動車・輸送機が+1.60%に対し、銀行は−0.39%、機械は−0.47%。小売は未取得。東証33業種やプライム全銘柄とは母集団が異なる。",
             "source_urls": [
-              "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=annually%3B",
-              "https://s.kabutan.jp/news/n202612240866/",
-              "https://www.iwaicosmo.co.jp/investment/market/",
-              "https://finance.matsui.co.jp/stock/1306/index"
+              "https://s.kabutan.jp/news/n202612300870/",
+              "https://www.newsweekjapan.jp/articles/-/344777?display=b",
+              "https://github.com/vakeeeek-bit/market-morning/blob/9c5aa9ca13938e3ecafa3808f610fbbfb111ea58/data/japan-market.json"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           }
         ],
         "publication_use": "selected"
       },
       {
         "id": "analyst_rating_changes",
-        "label": "日本株のアナリスト変更",
+        "label": "証券会社の原文",
         "tier": "Required",
-        "status": "十分調査したが取得不能",
-        "evidence": "TDnet・市況の公開範囲を確認したが時刻・レポート原文の全量なし。",
-        "impact_if_unavailable": "変更の有無を断定せず掲載なし。",
+        "status": "取得不能",
+        "evidence": "公開日報のみで投資判断の変更理由は確定できない。",
+        "impact_if_unavailable": "公開日報のみで投資判断の変更理由は確定できない。",
         "attempts": [
           {
-            "method": "公式発表・対象系列の調査",
-            "result": "TDnet・市況の公開範囲を確認したが時刻・レポート原文の全量なし。",
+            "method": "最上位継続の一覧",
+            "result": "目標株価の修正と投資判断は異なる。",
             "source_urls": [
-              "https://www.release.tdnet.info/inbs/I_main_00.html"
+              "https://s.kabutan.jp/news/n202612300921/"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           },
           {
-            "method": "代替配信と報道の照合",
-            "result": "変更の有無を断定せず掲載なし。",
+            "method": "目標株価増額の一覧",
+            "result": "証券会社レポート原文を照合できず。",
             "source_urls": [
-              "https://minkabu.jp/news/4692146"
+              "https://s.kabutan.jp/news/n202612300922/"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           }
         ],
         "publication_use": "excluded"
       },
       {
         "id": "company_disclosures",
-        "label": "日本株個別の公表時刻と価格反応",
+        "label": "29日大引け後決算と翌日反応",
         "tier": "Required",
-        "status": "十分調査したが取得不能",
-        "evidence": "日産等の情報は関係者報道、開示なし。",
-        "impact_if_unavailable": "契約・資本提携を決定扱いしない。",
+        "status": "取得済",
+        "evidence": "2935の決算資料、同時開示と翌日の終値。",
         "attempts": [
           {
-            "method": "公式発表・対象系列の調査",
-            "result": "日産等の情報は関係者報道、開示なし。",
+            "method": "決算短信と時刻",
+            "result": "29日15時50分。修正なし。",
             "source_urls": [
-              "https://www.release.tdnet.info/inbs/I_main_00.html"
+              "https://f.irbank.net/pdf/20261229/140120261229504773.pdf",
+              "https://irbank.net/2935/140120261229504773"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           },
           {
-            "method": "代替配信と報道の照合",
-            "result": "契約・資本提携を決定扱いしない。",
+            "method": "大引け報道",
+            "result": "30日に上昇。優待材料も併存。",
             "source_urls": [
-              "https://finance.yahoo.co.jp/news/detail/1a63d0d7ce3cbb43e7970690c3fd9dcb67f60923",
-              "https://minkabu.jp/news/4692146"
+              "https://s.kabutan.jp/news/n202612300867/"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           }
         ],
-        "publication_use": "excluded"
+        "publication_use": "selected"
       },
       {
         "id": "cross_asset_observations",
-        "label": "DXY確定値・米業種ETF全量・商品限月・暗号価格",
+        "label": "30日の全資産同時比較",
         "tier": "Critical",
-        "status": "十分調査したが取得不能",
-        "evidence": "NY観測・配信元の日足候補が混在。原油清算値の限月を確認できず。",
-        "impact_if_unavailable": "数値欄から除外し、比較の前提に使わない。",
+        "status": "取得不能",
+        "evidence": "同時点の米国債・ドル指数・暗号資産の終値、商品先物条件を欠き、全資産の一斉売りと判定しない。",
+        "impact_if_unavailable": "同時点の米国債・ドル指数・暗号資産の終値、商品先物条件を欠き、全資産の一斉売りと判定しない。",
         "attempts": [
           {
-            "method": "公式発表・対象系列の調査",
-            "result": "NY観測・配信元の日足候補が混在。原油清算値の限月を確認できず。",
+            "method": "保存済み日足とFRED",
+            "result": "米金利、暗号とDXYは29日まで。",
             "source_urls": [
-              "https://finance.yahoo.com/quote/DX-Y.NYB/history/?frequency=1d",
-              "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+              "https://github.com/vakeeeek-bit/market-morning/blob/9c5aa9ca13938e3ecafa3808f610fbbfb111ea58/data/market.json",
+              "https://fred.stlouisfed.org/series/DGS2",
+              "https://fred.stlouisfed.org/series/DGS10"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           },
           {
-            "method": "代替配信と報道の照合",
-            "result": "数値欄から除外し、比較の前提に使わない。",
+            "method": "市況と先物報道",
+            "result": "米金利と原油の方向を確認。個別限月の採用条件は揃わない。",
             "source_urls": [
-              "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-              "https://jp.investing.com/indices/usdollar-historical-data",
-              "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
+              "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+              "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           }
         ],
         "publication_use": "excluded"
@@ -187,284 +183,173 @@
     "status": "PASS",
     "materials": [
       {
-        "headline": "東京の反発は装置株以外にも広がった",
+        "headline": "大納会は海運・情報通信が先行、銘柄数では拮抗",
         "fact": {
-          "text": "24日終値は日経平均60,615.39円（+418.76円、+0.70%）、TOPIX 3,925.33（+25.74、+0.66%）。日経は9:06の61,036.02円から終値まで420.63円押し戻された。",
+          "text": "日経平均は61,060.46円（+0.50%）、TOPIXは3,981.45（+0.63%）。プライム売買代金は約6兆130億円、売買高は概算19億4,667万株。",
           "source_urls": [
-            "https://www.jpx.co.jp/english/markets/indices/realvalues/",
-            "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=annually%3B",
-            "https://s.kabutan.jp/news/n202612240866/",
-            "https://www.iwaicosmo.co.jp/investment/market/",
-            "https://advance.quote.nomura.co.jp/meigara/nomura2/qsearch.exe?F=users%2Fnomura%2Ftse"
+            "https://www.newsweekjapan.jp/articles/-/344777?display=b",
+            "https://s.kabutan.jp/news/n202612300870/",
+            "https://github.com/vakeeeek-bit/market-morning/blob/9c5aa9ca13938e3ecafa3808f610fbbfb111ea58/data/japan-market.json"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "東証33業種は28業種上昇、5業種下落。鉄鋼・ガラス土石・金属製品・銀行が上位、輸送用機器などは安い。プライムは大引け報告で上昇1,281／下落232／横ばい36、上昇約83%。速報集計には小差がある。",
+          "text": "日経平均は日中の安値圏から持ち直した。TOPIXが日経を0.13ポイント上回り、トヨタやNECも上昇。",
           "assets_checked": [
             "日経平均",
             "TOPIX",
-            "東証プライム"
+            "業種ETF"
           ]
         },
         "market_internals": {
-          "text": "東証33業種は28業種上昇、5業種下落。鉄鋼・ガラス土石・金属製品・銀行が上位、輸送用機器などは安い。プライムは大引け報告で上昇1,281／下落232／横ばい36、上昇約83%。速報集計には小差がある。"
+          "text": "東証33業種のうち25業種が上昇。海運と情報・通信が強く、ガラス・土石と精密機器は下落。プライムの上昇748、下落739、横ばい61という銘柄数の分布とは差がある。業種指数は構成銘柄を均等に数えないためだ。"
         },
         "market_pricing": {
           "status": "partially_priced",
-          "note": "24日東京引けまでの反応。米24日13:00 ET引けと25日CPIは未反映。"
+          "note": "東京30日に観測。米議事要旨の前であり、その反応ではない。"
         },
         "interpretation": {
-          "text": "米23日引けの半導体反発と、米中休戦延長の報道が24日の支援材料候補。装置株だけでなく銀行・素材にも広がった。ただし東京の概算売買代金は5兆4,833億円、朝高の半分ほどを失って引けた。",
-          "evidence": "東証33業種は28業種上昇、5業種下落。鉄鋼・ガラス土石・金属製品・銀行が上位、輸送用機器などは安い。プライムは大引け報告で上昇1,281／下落232／横ばい36、上昇約83%。速報集計には小差がある。",
-          "uncertainty": "引けは朝の高値を下回り、売買代金も低い。25日朝に指数が高くても、業種幅が細れば持続の確認にはならない。",
+          "text": "24日の反発は個別銘柄にも広がった。30日は上昇業種が多くても、上げた銘柄と下げた銘柄の差は9。大型株を保有した場合と多くの銘柄に分散した場合で手応えが違う相場だ。",
+          "evidence": "東証33業種のうち25業種が上昇。海運と情報・通信が強く、ガラス・土石と精密機器は下落。プライムの上昇748、下落739、横ばい61という銘柄数の分布とは差がある。業種指数は構成銘柄を均等に数えないためだ。",
+          "uncertainty": "海運だけに買いが集中したわけではなく、複数の内需業種も上昇。",
           "confidence": "supported"
         },
         "japan_transmission": {
-          "economic_channel": "米テックの下落一服・貿易不安の緩和→装置株の買い戻し、銀行・素材への広がり→TOPIXも上昇。25日は物色の持続を別に判定。",
+          "economic_channel": "大発会で主力株が売られたときに中小型株が支えられるかが焦点。業種数に加え、プライム全体で値上がりが過半に戻るかを確認する。",
           "intermediate_reactions": [
-            "東証33業種は28業種上昇、5業種下落。鉄鋼・ガラス土石・金属製品・銀行が上位、輸送用機器などは安い。プライムは大引け報告で上昇1,281／下落232／横ばい36、上昇約83%。速報集計には小差がある。"
+            "日経平均は日中の安値圏から持ち直した。TOPIXが日経を0.13ポイント上回り、トヨタやNECも上昇。",
+            "東証33業種のうち25業種が上昇。海運と情報・通信が強く、ガラス・土石と精密機器は下落。プライムの上昇748、下落739、横ばい61という銘柄数の分布とは差がある。業種指数は構成銘柄を均等に数えないためだ。"
           ],
           "affected_sectors": [
-            "電機・精密",
-            "銀行",
-            "鉄鋼・金属製品"
+            "海運",
+            "情報通信",
+            "自動車"
           ],
-          "pricing_in_japan": "24日東京引けまでの反応。米24日13:00 ET引けと25日CPIは未反映。",
-          "assessment": "米23日引けの半導体反発と、米中休戦延長の報道が24日の支援材料候補。装置株だけでなく銀行・素材にも広がった。ただし東京の概算売買代金は5兆4,833億円、朝高の半分ほどを失って引けた。"
+          "pricing_in_japan": "東京30日に観測。米議事要旨の前であり、その反応ではない。",
+          "assessment": "24日の反発は個別銘柄にも広がった。30日は上昇業種が多くても、上げた銘柄と下げた銘柄の差は9。大型株を保有した場合と多くの銘柄に分散した場合で手応えが違う相場だ。"
         },
         "counter_evidence": [
-          "引けは朝の高値を下回り、売買代金も低い。25日朝に指数が高くても、業種幅が細れば持続の確認にはならない。"
+          "海運だけに買いが集中したわけではなく、複数の内需業種も上昇。"
         ],
         "change_conditions": [
-          "TOPIXが3,925.33を上回るだけでなく、プライム上昇超過、銀行・鉄鋼と電機の相対力が続くか。"
+          "1月4日の前引けと大引けで、値上がりがプライム全体の過半を占め、電機・精密の参考ETFがTOPIX連動ETFを上回れば、買いの広がりを再評価する。"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "24日東京引けまでの反応。米24日13:00 ET引けと25日CPIは未反映。"
+        "conflict_resolution": "東京30日に観測。米議事要旨の前であり、その反応ではない。 海運だけに買いが集中したわけではなく、複数の内需業種も上昇。"
       },
       {
-        "headline": "米国は株高でもSOX反落、米株休場で25日は国内材料主導",
+        "headline": "米小型株は大型株より弱く、半導体にも売り",
         "fact": {
-          "text": "米24日は13:00 ETの短縮取引。S&P500 7,430.93（+0.71%、AP値）、ダウ50,539.15（+0.86%）、NASDAQ総合25,187.15（+0.63%）、Russell2000 2,701.40（+0.47%）。25日のNYSE現物は休場。",
+          "text": "S&P500は−0.84%、NASDAQ総合は−0.83%、ダウは−0.98%。Russell 2000は−1.53%、SOXは−1.49%。",
           "source_urls": [
-            "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
-            "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
-            "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
-            "https://finance.yahoo.com/quote/%5ESOX/history/?frequency=1d",
-            "https://www.nyse.com/trade/hours-calendars"
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+            "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+            "https://github.com/vakeeeek-bit/market-morning/blob/9c5aa9ca13938e3ecafa3808f610fbbfb111ea58/data/market.json",
+            "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
           ],
           "verification_status": "PASS"
         },
         "observed_market_reaction": {
-          "text": "SOXは9,743.25（-0.90%）。NVIDIA上昇、AMD・Broadcom下落。NASDAQ市場は上昇3,144、下落1,446、ただし新高値47対新安値110。S&P業種では通信サービスが+1.2%で首位（Reuters）。",
+          "text": "VIXは16.82へ8.17%上昇。直近の米株高と半導体安の併存から、今回は主要指数全体の下落に変わった。",
           "assets_checked": [
-            "NASDAQ総合",
             "SOX",
-            "S&P500",
-            "Russell2000"
-          ]
-        },
-        "market_internals": {
-          "text": "SOXは9,743.25（-0.90%）。NVIDIA上昇、AMD・Broadcom下落。NASDAQ市場は上昇3,144、下落1,446、ただし新高値47対新安値110。S&P業種では通信サービスが+1.2%で首位（Reuters）。"
-        },
-        "market_pricing": {
-          "status": "unpriced",
-          "note": "米24日引けは東京24日引け後。東京25日寄り以降に確認。"
-        },
-        "interpretation": {
-          "text": "金利低下や半導体全面高で説明できる株高ではない。米小型株は上昇したが大型株に劣後。短縮取引の出来高104.2億株と通常日を含む平均186億株は時間が異なり、単純比較で需給を断定できない。",
-          "evidence": "SOXは9,743.25（-0.90%）。NVIDIA上昇、AMD・Broadcom下落。NASDAQ市場は上昇3,144、下落1,446、ただし新高値47対新安値110。S&P業種では通信サービスが+1.2%で首位（Reuters）。",
-          "uncertainty": "NASDAQ銘柄数は上昇優勢だが新安値も多い。休場前の一日だけでは傾向の継続を判断できない。",
-          "confidence": "supported"
-        },
-        "japan_transmission": {
-          "economic_channel": "米半導体劣後→国内装置株の相対評価を抑制。25日は新しい米現物終値がないため、東京CPI、円・国内金利、銀行・電機の相対力を先に見る。",
-          "intermediate_reactions": [
-            "SOXは9,743.25（-0.90%）。NVIDIA上昇、AMD・Broadcom下落。NASDAQ市場は上昇3,144、下落1,446、ただし新高値47対新安値110。S&P業種では通信サービスが+1.2%で首位（Reuters）。"
-          ],
-          "affected_sectors": [
-            "電機・精密",
-            "半導体装置",
-            "情報通信"
-          ],
-          "pricing_in_japan": "米24日引けは東京24日引け後。東京25日寄り以降に確認。",
-          "assessment": "金利低下や半導体全面高で説明できる株高ではない。米小型株は上昇したが大型株に劣後。短縮取引の出来高104.2億株と通常日を含む平均186億株は時間が異なり、単純比較で需給を断定できない。"
-        },
-        "counter_evidence": [
-          "NASDAQ銘柄数は上昇優勢だが新安値も多い。休場前の一日だけでは傾向の継続を判断できない。"
-        ],
-        "change_conditions": [
-          "日本の電機・精密がTOPIX比プラスを維持し、装置株の上昇が広がればSOX安の波及を弱く見る。"
-        ],
-        "chronology_check": "PASS",
-        "conflict_resolution": "米24日引けは東京24日引け後。東京25日寄り以降に確認。"
-      },
-      {
-        "headline": "米中の休戦は半年延長、半導体の輸出管理とは別",
-        "fact": {
-          "text": "中国商務部は24日13:00中国時間（14:00 JST）、関税等に関わる既存の経済・貿易取り決めの関連措置について、2027年1月10日から7月10日へ延長する合意を公表。品目別の適用や細則はこの発表だけでは確認できない。",
-          "source_urls": [
-            "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
-            "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
-            "https://clerk.house.gov/Votes/2026382",
-            "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
-          ],
-          "verification_status": "PASS"
-        },
-        "observed_market_reaction": {
-          "text": "24日東京は朝9:06の時点で既に日中高値を付けた。米側発表の報道は東京寄り前、中国側発表は午後。24日米終値はS&P上昇、SOX下落。",
-          "assets_checked": [
-            "日経平均",
-            "SOX",
-            "S&P500"
-          ]
-        },
-        "market_internals": {
-          "text": "24日東京は朝9:06の時点で既に日中高値を付けた。米側発表の報道は東京寄り前、中国側発表は午後。24日米終値はS&P上昇、SOX下落。"
-        },
-        "market_pricing": {
-          "status": "partially_priced",
-          "note": "東京の朝高を中国側14:00公表の反応とはしない。米側23日報道と中国24日確認は別。"
-        },
-        "interpretation": {
-          "text": "延長で関税・供給網の急変懸念が和らぐ可能性はあるが、別の半導体法案の署名方針報道は施行確認ではない。レアアースの追加制限も実施済みと扱わない。",
-          "evidence": "24日東京は朝9:06の時点で既に日中高値を付けた。米側発表の報道は東京寄り前、中国側発表は午後。24日米終値はS&P上昇、SOX下落。",
-          "uncertainty": "SOXはマイナス。関連措置の範囲・署名・発効・中国の正式措置が未確定なら装置株の収益改善は推定しない。",
-          "confidence": "supported"
-        },
-        "japan_transmission": {
-          "economic_channel": "関税期限後ずれ→中国向け出荷・採算の不確実性緩和→機械・商社・素材。ただし先端装置と磁石・電子部材は許可・調達を別に見る。",
-          "intermediate_reactions": [
-            "24日東京は朝9:06の時点で既に日中高値を付けた。米側発表の報道は東京寄り前、中国側発表は午後。24日米終値はS&P上昇、SOX下落。"
-          ],
-          "affected_sectors": [
-            "機械",
-            "商社",
-            "半導体装置",
-            "電子部材"
-          ],
-          "pricing_in_japan": "東京の朝高を中国側14:00公表の反応とはしない。米側23日報道と中国24日確認は別。",
-          "assessment": "延長で関税・供給網の急変懸念が和らぐ可能性はあるが、別の半導体法案の署名方針報道は施行確認ではない。レアアースの追加制限も実施済みと扱わない。"
-        },
-        "counter_evidence": [
-          "SOXはマイナス。関連措置の範囲・署名・発効・中国の正式措置が未確定なら装置株の収益改善は推定しない。"
-        ],
-        "change_conditions": [
-          "両国の実施通知、法案の署名と発効、品目別の許可条件・企業受注説明が出た時点で見直す。"
-        ],
-        "chronology_check": "PASS",
-        "conflict_resolution": "東京の朝高を中国側14:00公表の反応とはしない。米側23日報道と中国24日確認は別。"
-      },
-      {
-        "headline": "植田総裁は条件付きの利上げ方針、今日は都区部CPI",
-        "fact": {
-          "text": "植田総裁は24日の経団連講演でAIの生産性向上の可能性と実現時期の不確実性を指摘し、見通しが実現すれば引き続き政策金利を引き上げ緩和度合いを調整すると説明。25日8:30 JSTは都区部CPIの公表予定。",
-          "source_urls": [
-            "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf",
-            "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
-            "https://www.stat.go.jp/english/data/cpi/1582.html",
-            "https://www.iwaicosmo.co.jp/investment/market/"
-          ],
-          "verification_status": "PASS"
-        },
-        "observed_market_reaction": {
-          "text": "日本の銀行業指数は24日の上昇上位。日銀公表17:00 JSTのドル円161.91–93円、23日同時点161.72–73円。講演だけで円高になったとはいえず、独立した寄与は未確認。",
-          "assets_checked": [
-            "USD/JPY",
-            "銀行業",
-            "TOPIX"
-          ]
-        },
-        "market_internals": {
-          "text": "日本の銀行業指数は24日の上昇上位。日銀公表17:00 JSTのドル円161.91–93円、23日同時点161.72–73円。講演だけで円高になったとはいえず、独立した寄与は未確認。"
-        },
-        "market_pricing": {
-          "status": "unknown",
-          "note": "講演実施は24日。25日CPIはレポート基準時点では未公表。"
-        },
-        "interpretation": {
-          "text": "追加利上げの条件を確認したが、新たな政策決定や日時の約束ではない。国内物価の驚きが金利と円を同方向に動かすかが焦点。",
-          "evidence": "日本の銀行業指数は24日の上昇上位。日銀公表17:00 JSTのドル円161.91–93円、23日同時点161.72–73円。講演だけで円高になったとはいえず、独立した寄与は未確認。",
-          "uncertainty": "円は24日夕方に前日より弱い。銀行株上昇だけで金融政策の織り込み強化を断定できない。",
-          "confidence": "supported"
-        },
-        "japan_transmission": {
-          "economic_channel": "都区部CPI→追加利上げ見通し→JGB利回りと円→銀行の利ざや期待、不動産の資金コスト、輸出株の円換算。",
-          "intermediate_reactions": [
-            "日本の銀行業指数は24日の上昇上位。日銀公表17:00 JSTのドル円161.91–93円、23日同時点161.72–73円。講演だけで円高になったとはいえず、独立した寄与は未確認。"
-          ],
-          "affected_sectors": [
-            "銀行",
-            "不動産・REIT",
-            "輸出"
-          ],
-          "pricing_in_japan": "講演実施は24日。25日CPIはレポート基準時点では未公表。",
-          "assessment": "追加利上げの条件を確認したが、新たな政策決定や日時の約束ではない。国内物価の驚きが金利と円を同方向に動かすかが焦点。"
-        },
-        "counter_evidence": [
-          "円は24日夕方に前日より弱い。銀行株上昇だけで金融政策の織り込み強化を断定できない。"
-        ],
-        "change_conditions": [
-          "CPI公表後に円が強まり、国内金利と銀行／不動産の相対差も同時に動くか。材料後に反応が続かなければ評価を保留。"
-        ],
-        "chronology_check": "PASS",
-        "conflict_resolution": "講演実施は24日。25日CPIはレポート基準時点では未公表。"
-      },
-      {
-        "headline": "米2年は低下、10年は上昇、ドル全面高とはいえない",
-        "fact": {
-          "text": "米財務省CMTの24日は2年4.85%（-1bp）、10年5.04%（+1bp）。同日差は+19bp、前日+17bpから2bp拡大。日銀17時ドル円は161.91–93円。",
-          "source_urls": [
-            "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
-            "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
-            "https://www.cboe.com/data/quotes/_vix/options",
-            "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
-          ],
-          "verification_status": "PASS"
-        },
-        "observed_market_reaction": {
-          "text": "NYSE短縮取引でVIX現物のCboe値は14.82、前日確定15.68から低下。Reutersの米時間DXY観測は106.07。DXYの確定日足と同時刻の対円は未確認。",
-          "assets_checked": [
-            "米2年CMT",
-            "米10年CMT",
-            "USD/JPY",
+            "Russell 2000",
             "VIX"
           ]
         },
         "market_internals": {
-          "text": "NYSE短縮取引でVIX現物のCboe値は14.82、前日確定15.68から低下。Reutersの米時間DXY観測は106.07。DXYの確定日足と同時刻の対円は未確認。"
+          "text": "米11業種の参考ETFは全て下落。素材が−1.70%、公益が−1.35%、生活必需品も−1.28%。ヘルスケアは−0.56%で相対的に底堅いが、守りの業種全体への資金移動とは読めない。"
         },
         "market_pricing": {
-          "status": "unpriced",
-          "note": "米金利24日CMTは同一日。東京17時FXを米金利公表後の反応と扱わない。"
+          "status": "unknown",
+          "note": "米国の引けは日本時間31日6時。日本の現物は年明けまで反応を観測できない。"
         },
         "interpretation": {
-          "text": "長期の割引率が下がった日ではない。東京17時のドル円上昇と、別時刻・通貨構成のDXY低下は矛盾しない。米国の株高とVIX低下だけで金利懸念の後退を断定しない。",
-          "evidence": "NYSE短縮取引でVIX現物のCboe値は14.82、前日確定15.68から低下。Reutersの米時間DXY観測は106.07。DXYの確定日足と同時刻の対円は未確認。",
-          "uncertainty": "米短期と長期が逆方向。短縮日で薄商い。指数・債券・為替は公表時刻も別。",
+          "text": "AI投資への懸念や対中規制の不確実性は半導体の重荷になり得る。一方で公益や素材も下げており、特定の規制だけでなく年末に株式の持ち高を抑える動きとも整合する。",
+          "evidence": "米11業種の参考ETFは全て下落。素材が−1.70%、公益が−1.35%、生活必需品も−1.28%。ヘルスケアは−0.56%で相対的に底堅いが、守りの業種全体への資金移動とは読めない。",
+          "uncertainty": "米国は年末の薄商い。ヘルスケアに加え大型テックの一部も底堅く、継続的な売りかは不明。",
           "confidence": "supported"
         },
         "japan_transmission": {
-          "economic_channel": "米10年金利の高止まり→日本の高PER株・REITに評価上の重し。円安継続なら輸出採算を支える可能性があるが、国内金利と業種の実反応を優先。",
+          "economic_channel": "米半導体への投資意欲が落ちると、国内の検査装置や製造装置の受注期待が低下する。ドル円の円安が続いても、輸出採算の改善と受注減の影響は別に評価したい。",
           "intermediate_reactions": [
-            "NYSE短縮取引でVIX現物のCboe値は14.82、前日確定15.68から低下。Reutersの米時間DXY観測は106.07。DXYの確定日足と同時刻の対円は未確認。"
+            "VIXは16.82へ8.17%上昇。直近の米株高と半導体安の併存から、今回は主要指数全体の下落に変わった。",
+            "米11業種の参考ETFは全て下落。素材が−1.70%、公益が−1.35%、生活必需品も−1.28%。ヘルスケアは−0.56%で相対的に底堅いが、守りの業種全体への資金移動とは読めない。"
           ],
           "affected_sectors": [
-            "グロース",
-            "銀行",
-            "不動産"
+            "半導体製造装置",
+            "電機・精密",
+            "機械"
           ],
-          "pricing_in_japan": "米金利24日CMTは同一日。東京17時FXを米金利公表後の反応と扱わない。",
-          "assessment": "長期の割引率が下がった日ではない。東京17時のドル円上昇と、別時刻・通貨構成のDXY低下は矛盾しない。米国の株高とVIX低下だけで金利懸念の後退を断定しない。"
+          "pricing_in_japan": "米国の引けは日本時間31日6時。日本の現物は年明けまで反応を観測できない。",
+          "assessment": "AI投資への懸念や対中規制の不確実性は半導体の重荷になり得る。一方で公益や素材も下げており、特定の規制だけでなく年末に株式の持ち高を抑える動きとも整合する。"
         },
         "counter_evidence": [
-          "米短期と長期が逆方向。短縮日で薄商い。指数・債券・為替は公表時刻も別。"
+          "米国は年末の薄商い。ヘルスケアに加え大型テックの一部も底堅く、継続的な売りかは不明。"
         ],
         "change_conditions": [
-          "米再開後に10年が5.03%を下回り、日本の高PER株がTOPIXを上回れば割引率懸念を弱める。25日は円・国内金利で暫定判断。"
+          "31日の米株取引で、SOXとRussell 2000の騰落率がともにS&P500を上回るか。"
         ],
         "chronology_check": "PASS",
-        "conflict_resolution": "米金利24日CMTは同一日。東京17時FXを米金利公表後の反応と扱わない。"
+        "conflict_resolution": "米国の引けは日本時間31日6時。日本の現物は年明けまで反応を観測できない。 米国は年末の薄商い。ヘルスケアに加え大型テックの一部も底堅く、継続的な売りかは不明。"
+      },
+      {
+        "headline": "FRBは追加利上げを視野に、債券は買われる",
+        "fact": {
+          "text": "12月8〜9日の会合では、政策金利の目標範囲を0.25ポイント引き上げて4.00〜4.25%とすることで全委員が一致した。30日公表の議事要旨によると、ほぼ全参加者が自身の基本見通しの下で追加利上げが適切になる可能性が高いとみていた。",
+          "source_urls": [
+            "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+            "https://fred.stlouisfed.org/series/DGS2",
+            "https://fred.stlouisfed.org/series/DGS10"
+          ],
+          "verification_status": "PASS"
+        },
+        "observed_market_reaction": {
+          "text": "議事要旨公表後に米国債の主要年限の利回りは低下。米国株は下落して引けた。",
+          "assets_checked": [
+            "米2年",
+            "米10年",
+            "米国株",
+            "ドル円"
+          ]
+        },
+        "market_internals": {
+          "text": "FREDの同日比較は29日まで。米2年4.85%（横ばい）、10年5.07%（前日比+3bp）、長短差は+22bp。30日の議事要旨公表後は主要年限の利回り低下が報じられた。29日の数値から公表後の変化幅は計算しない。"
+        },
+        "market_pricing": {
+          "status": "unknown",
+          "note": "会合は米8〜9日。30日に公表された議事要旨は日本株引け後の情報。政策見通しと市場価格が示す確率は別。"
+        },
+        "interpretation": {
+          "text": "12月の利上げはすでに決まっていた。新しい情報は追加引き締めを想定する参加者の多さだ。それでも債券が売られなかったことから、株安を利上げ予想の高まりだけに帰すのは難しい。",
+          "evidence": "FREDの同日比較は29日まで。米2年4.85%（横ばい）、10年5.07%（前日比+3bp）、長短差は+22bp。30日の議事要旨公表後は主要年限の利回り低下が報じられた。29日の数値から公表後の変化幅は計算しない。",
+          "uncertainty": "原油下落によるインフレ懸念の後退や安全資産需要でも債券買いは起こり得る。次回の利上げ確率は未確認。",
+          "confidence": "supported"
+        },
+        "japan_transmission": {
+          "economic_channel": "米2年金利が上がれば成長株の将来利益の評価は下がりやすい。円安が伴えば自動車には通貨換算上の支えとなるが、円高ならこの支えも弱まる。",
+          "intermediate_reactions": [
+            "議事要旨公表後に米国債の主要年限の利回りは低下。米国株は下落して引けた。",
+            "FREDの同日比較は29日まで。米2年4.85%（横ばい）、10年5.07%（前日比+3bp）、長短差は+22bp。30日の議事要旨公表後は主要年限の利回り低下が報じられた。29日の数値から公表後の変化幅は計算しない。"
+          ],
+          "affected_sectors": [
+            "成長株",
+            "自動車",
+            "銀行"
+          ],
+          "pricing_in_japan": "会合は米8〜9日。30日に公表された議事要旨は日本株引け後の情報。政策見通しと市場価格が示す確率は別。",
+          "assessment": "12月の利上げはすでに決まっていた。新しい情報は追加引き締めを想定する参加者の多さだ。それでも債券が売られなかったことから、株安を利上げ予想の高まりだけに帰すのは難しい。"
+        },
+        "counter_evidence": [
+          "原油下落によるインフレ懸念の後退や安全資産需要でも債券買いは起こり得る。次回の利上げ確率は未確認。"
+        ],
+        "change_conditions": [
+          "1月の雇用・物価発表を受け米2年が上昇し、SOXが相対安を続ければ金利面の警戒を強める。"
+        ],
+        "chronology_check": "PASS",
+        "conflict_resolution": "会合は米8〜9日。30日に公表された議事要旨は日本株引け後の情報。政策見通しと市場価格が示す確率は別。 原油下落によるインフレ懸念の後退や安全資産需要でも債券買いは起こり得る。次回の利上げ確率は未確認。"
       }
     ],
     "template_degradation_audit": {
@@ -475,56 +360,38 @@
       "conflicting_materials_compared": true,
       "transmission_explained": true,
       "observable_change_conditions": true,
-      "comparison_note": "24日版の東京寄り後の電機と市場全体の広がりを東証実績から確認。東京引け後のSOX反落と次のCPIを分離。"
+      "comparison_note": "前回の12月25日版では、24日にプライムの約83%が上昇し、半導体以外への広がりを評価した。米国は主要指数が上がり半導体が逆行安だった。30日は日経平均とTOPIXが続伸しても、値上がりは748÷1,548で約48%。24日に比べ、指数上昇に参加した銘柄の割合が低下した。米国では半導体だけでなく小型株も大型株に劣後し、米11業種ETFがすべて下落した。"
     }
   },
   "counter_evidence_audit": {
     "status": "PASS",
     "conclusions": [
       {
-        "conclusion": "東京の反発は装置株以外にも広がった",
+        "conclusion": "大納会は海運・情報通信が先行、銘柄数では拮抗",
         "checks": [
-          "東証33業種は28業種上昇、5業種下落。鉄鋼・ガラス土石・金属製品・銀行が上位、輸送用機器などは安い。プライムは大引け報告で上昇1,281／下落232／横ばい36、上昇約83%。速報集計には小差がある。",
-          "引けは朝の高値を下回り、売買代金も低い。25日朝に指数が高くても、業種幅が細れば持続の確認にはならない。"
+          "東証33業種のうち25業種が上昇。海運と情報・通信が強く、ガラス・土石と精密機器は下落。プライムの上昇748、下落739、横ばい61という銘柄数の分布とは差がある。業種指数は構成銘柄を均等に数えないためだ。",
+          "海運だけに買いが集中したわけではなく、複数の内需業種も上昇。"
         ],
-        "weighing": "米23日引けの半導体反発と、米中休戦延長の報道が24日の支援材料候補。装置株だけでなく銀行・素材にも広がった。ただし東京の概算売買代金は5兆4,833億円、朝高の半分ほどを失って引けた。",
-        "uncertainty": "TOPIXが3,925.33を上回るだけでなく、プライム上昇超過、銀行・鉄鋼と電機の相対力が続くか。"
+        "weighing": "24日の反発は個別銘柄にも広がった。30日は上昇業種が多くても、上げた銘柄と下げた銘柄の差は9。大型株を保有した場合と多くの銘柄に分散した場合で手応えが違う相場だ。",
+        "uncertainty": "海運だけに買いが集中したわけではなく、複数の内需業種も上昇。"
       },
       {
-        "conclusion": "米国は株高でもSOX反落、米株休場で25日は国内材料主導",
+        "conclusion": "米小型株は大型株より弱く、半導体にも売り",
         "checks": [
-          "SOXは9,743.25（-0.90%）。NVIDIA上昇、AMD・Broadcom下落。NASDAQ市場は上昇3,144、下落1,446、ただし新高値47対新安値110。S&P業種では通信サービスが+1.2%で首位（Reuters）。",
-          "NASDAQ銘柄数は上昇優勢だが新安値も多い。休場前の一日だけでは傾向の継続を判断できない。"
+          "米11業種の参考ETFは全て下落。素材が−1.70%、公益が−1.35%、生活必需品も−1.28%。ヘルスケアは−0.56%で相対的に底堅いが、守りの業種全体への資金移動とは読めない。",
+          "米国は年末の薄商い。ヘルスケアに加え大型テックの一部も底堅く、継続的な売りかは不明。"
         ],
-        "weighing": "金利低下や半導体全面高で説明できる株高ではない。米小型株は上昇したが大型株に劣後。短縮取引の出来高104.2億株と通常日を含む平均186億株は時間が異なり、単純比較で需給を断定できない。",
-        "uncertainty": "日本の電機・精密がTOPIX比プラスを維持し、装置株の上昇が広がればSOX安の波及を弱く見る。"
+        "weighing": "AI投資への懸念や対中規制の不確実性は半導体の重荷になり得る。一方で公益や素材も下げており、特定の規制だけでなく年末に株式の持ち高を抑える動きとも整合する。",
+        "uncertainty": "米国は年末の薄商い。ヘルスケアに加え大型テックの一部も底堅く、継続的な売りかは不明。"
       },
       {
-        "conclusion": "米中の休戦は半年延長、半導体の輸出管理とは別",
+        "conclusion": "FRBは追加利上げを視野に、債券は買われる",
         "checks": [
-          "24日東京は朝9:06の時点で既に日中高値を付けた。米側発表の報道は東京寄り前、中国側発表は午後。24日米終値はS&P上昇、SOX下落。",
-          "SOXはマイナス。関連措置の範囲・署名・発効・中国の正式措置が未確定なら装置株の収益改善は推定しない。"
+          "FREDの同日比較は29日まで。米2年4.85%（横ばい）、10年5.07%（前日比+3bp）、長短差は+22bp。30日の議事要旨公表後は主要年限の利回り低下が報じられた。29日の数値から公表後の変化幅は計算しない。",
+          "原油下落によるインフレ懸念の後退や安全資産需要でも債券買いは起こり得る。次回の利上げ確率は未確認。"
         ],
-        "weighing": "延長で関税・供給網の急変懸念が和らぐ可能性はあるが、別の半導体法案の署名方針報道は施行確認ではない。レアアースの追加制限も実施済みと扱わない。",
-        "uncertainty": "両国の実施通知、法案の署名と発効、品目別の許可条件・企業受注説明が出た時点で見直す。"
-      },
-      {
-        "conclusion": "植田総裁は条件付きの利上げ方針、今日は都区部CPI",
-        "checks": [
-          "日本の銀行業指数は24日の上昇上位。日銀公表17:00 JSTのドル円161.91–93円、23日同時点161.72–73円。講演だけで円高になったとはいえず、独立した寄与は未確認。",
-          "円は24日夕方に前日より弱い。銀行株上昇だけで金融政策の織り込み強化を断定できない。"
-        ],
-        "weighing": "追加利上げの条件を確認したが、新たな政策決定や日時の約束ではない。国内物価の驚きが金利と円を同方向に動かすかが焦点。",
-        "uncertainty": "CPI公表後に円が強まり、国内金利と銀行／不動産の相対差も同時に動くか。材料後に反応が続かなければ評価を保留。"
-      },
-      {
-        "conclusion": "米2年は低下、10年は上昇、ドル全面高とはいえない",
-        "checks": [
-          "NYSE短縮取引でVIX現物のCboe値は14.82、前日確定15.68から低下。Reutersの米時間DXY観測は106.07。DXYの確定日足と同時刻の対円は未確認。",
-          "米短期と長期が逆方向。短縮日で薄商い。指数・債券・為替は公表時刻も別。"
-        ],
-        "weighing": "長期の割引率が下がった日ではない。東京17時のドル円上昇と、別時刻・通貨構成のDXY低下は矛盾しない。米国の株高とVIX低下だけで金利懸念の後退を断定しない。",
-        "uncertainty": "米再開後に10年が5.03%を下回り、日本の高PER株がTOPIXを上回れば割引率懸念を弱める。25日は円・国内金利で暫定判断。"
+        "weighing": "12月の利上げはすでに決まっていた。新しい情報は追加引き締めを想定する参加者の多さだ。それでも債券が売られなかったことから、株安を利上げ予想の高まりだけに帰すのは難しい。",
+        "uncertainty": "原油下落によるインフレ懸念の後退や安全資産需要でも債券買いは起こり得る。次回の利上げ確率は未確認。"
       }
     ]
   },
@@ -539,52 +406,47 @@
     ],
     "relationships": [
       {
-        "combination": "株とCMTとVIX",
-        "explanation": "主要米指数に対して米10年上昇・VIX低下・半導体安が並存。単一の金利要因や市場全体への波及を断定しない。",
+        "combination": "米株・金利・ドル円",
+        "explanation": "FREDの同日比較は29日まで。米2年4.85%（横ばい）、10年5.07%（前日比+3bp）、長短差は+22bp。30日の議事要旨公表後は主要年限の利回り低下が報じられた。29日の数値から公表後の変化幅は計算しない。30日の日足はドル円162.736円、ユーロドル1.0629。Reutersの米時間の観測ではドル指数上昇と対円のドル下落が同時に起きた。通貨の組み合わせと観測時刻が異なるため、ドル全面高や、輸出株への一律の追い風は想定しない。",
         "unresolved": false
       },
       {
-        "combination": "ドル指数・円・原油と暗号",
-        "explanation": "日銀17時円とNY時間DXYは別時点。商品と暗号は観測の方向のみ、同時刻の決済値は不明。",
+        "combination": "商品と暗号資産",
+        "explanation": "米原油在庫増加と原油安が併存。BTC・ETHと同日の方向を比べられない。",
         "unresolved": true,
-        "uncertainty": "供給回復や限月別価格、UTC日足、指数の終値定義を確認できず。"
+        "uncertainty": "米金利・DXY・BTC・ETHの保存日足は29日まで。米30日の同時点比較は不可。商品先物の限月・値種別・基準時刻が未照合。銅は任意掲載の対象外。"
       }
     ]
   },
   "previous_day_change": {
     "status": "PASS",
-    "prior_view": "東京半導体売りと米23日反発。日本の騰落幅の改善を監視。",
+    "prior_view": "前回の12月25日版では、24日にプライムの約83%が上昇し、半導体以外への広がりを評価した。米国は主要指数が上がり半導体が逆行安だった。",
     "new_events": [
-      "24日終値は日経平均60,615.39円（+418.76円、+0.70%）、TOPIX 3,925.33（+25.74、+0.66%）。日経は9:06の61,036.02円から終値まで420.63円押し戻された。",
-      "米24日は13:00 ETの短縮取引。S&P500 7,430.93（+0.71%、AP値）、ダウ50,539.15（+0.86%）、NASDAQ総合25,187.15（+0.63%）、Russell2000 2,701.40（+0.47%）。25日のNYSE現物は休場。",
-      "中国商務部は24日13:00中国時間（14:00 JST）、関税等に関わる既存の経済・貿易取り決めの関連措置について、2027年1月10日から7月10日へ延長する合意を公表。品目別の適用や細則はこの発表だけでは確認できない。",
-      "植田総裁は24日の経団連講演でAIの生産性向上の可能性と実現時期の不確実性を指摘し、見通しが実現すれば引き続き政策金利を引き上げ緩和度合いを調整すると説明。25日8:30 JSTは都区部CPIの公表予定。"
+      "大納会は海運・情報通信が先行、銘柄数では拮抗",
+      "米小型株は大型株より弱く、半導体にも売り",
+      "FRBは追加利上げを視野に、債券は買われる"
     ],
     "changed": [
-      "東京は両指数安から幅広い反発。日経朝高は失速。",
-      "米国は半導体主導の反発から、主要指数高・半導体安へ。",
-      "米中の休戦延長を中国商務部が確認。"
+      "30日は日経平均とTOPIXが続伸しても、値上がりは748÷1,548で約48%。24日に比べ、指数上昇に参加した銘柄の割合が低下した。",
+      "米国では半導体だけでなく小型株も大型株に劣後し、米11業種ETFがすべて下落した。"
     ],
     "unchanged": [
-      "輸出管理法案を施行済み扱いしない。",
-      "薄商いと米長期金利の高止まりで反発の持続は要検証。"
+      "米半導体の相対的な弱さが続く。円安だけを根拠に日本の装置株の上昇を見込むには、受注と規制の確認が要る。"
     ],
-    "japan_revision": "25日は米現物休場で都区部CPI、同時刻の円と金利、TOPIX幅を先に比べる。"
+    "japan_revision": "1月4日の前引けと大引けで、値上がりがプライム全体の過半を占め、電機・精密の参考ETFがTOPIX連動ETFを上回れば、買いの広がりを再評価する。"
   },
   "source_quality": {
     "status": "PASS",
     "checks": [
-      "日経・Cboe・米財務省・日銀・中国商務部原文を確認。TOPIXと米終値は市況・提供元を明示。",
-      "発表予定の都区部CPIは数値を掲載しない。法案可決・発効、企業報道・正式決定を分離。",
-      "JPXの12月24日大引けTOPIXを確認。都区部CPIは統計局の公表日時と東京都の前回値、Mace Newsの市場予想を区別。"
+      "FRB本文と公表日時、日銀意見、JPX日程、決算短信、BLSとISMの公式日程を実読。",
+      "米株はReuters・AP、東京はReuters・株探を日足と照合。アナリスト原文未確認分は除外。"
     ]
   },
   "data_integrity": {
     "status": "QUALIFIED",
     "checks": [
-      "現物・ETF・東京17時・米国短縮・CMTを分離。24日の市場値と25日公表予定を混同しない。",
-      "VIXの前日確定値15.68を採用、SOX当日は取引中値を外す。",
-      "DXY終値の不一致、商品の定義・個別全量の欠測は除外した。"
+      "30日現物・ETFの母集団を分離。748+739+61=1548。",
+      "米金利差は29日同士。米30日14時の公表は東京引け後。先物価格は採用しない。"
     ]
   },
   "quality_gates": {
@@ -600,115 +462,153 @@
   },
   "publication_decision": {
     "status": "QUALIFIED",
-    "decided_at": "2026-12-25T06:45:27+09:00",
-    "summary": "正本と一部同日系列を確認できないためQUALIFIED。観測・政策の段階・値種別を区別し、未確認の系列に依存する判断を除外。",
+    "decided_at": "2026-12-31T12:46:19+09:00",
+    "summary": "12月31日昼の遅延公開。対象は日米12月30日。東証現物は休場。朝の定刻配信および28〜30日版の事後作成には含めない。",
     "components": {
       "ai_report": {
         "status": "QUALIFIED",
-        "reason": "正本・未確認項目を除外して本文を監査",
-        "updated_at": "2026-12-25T06:45:27+09:00"
+        "reason": "終値基準を示し、未確認先物等を除外。",
+        "updated_at": "2026-12-31T12:46:19+09:00"
       },
       "japan_stocks": {
         "status": "QUALIFIED",
-        "reason": "現物指数と同日17業種ETFを公開、個別順位除外",
-        "updated_at": "2026-12-25T06:45:27+09:00"
+        "reason": "日本株は小売ETFが未取得。企業開示は1社の確認に限定し、アナリスト原文は取得不能。",
+        "updated_at": "2026-12-31T12:46:19+09:00"
       },
       "market": {
-        "status": "QUALIFIED",
-        "reason": "短縮取引の確定値・CMT・東京17時に限定",
-        "updated_at": "2026-12-25T06:45:27+09:00"
+        "status": "PASS",
+        "reason": "世界市場の収集判定。鮮度と価格掲載条件は別。",
+        "updated_at": "2026-12-31T12:45:08+09:00"
       },
       "news": {
         "status": "PASS",
-        "reason": "発表元を読んだ5本",
-        "updated_at": "2026-12-25T06:45:27+09:00"
+        "reason": "既公開の確認済み記事2件。",
+        "updated_at": "2026-12-31T09:11:29+09:00"
       }
     },
     "unresolved_items": [
       {
-        "id": "canonical-docs-20261222",
-        "missing": "Project Instructions原本・v2仕様書3点",
-        "impact": "旧版で置き換えず、依頼文と現行mainの運用基準で公開部分を再監査。",
-        "last_checked_at": "2026-12-25T06:45:27+09:00",
-        "next_action": "Project添付の正本と版を再照合。",
+        "id": "cross-asset-20261230",
+        "missing": "米金利・DXY・BTC・ETHの保存日足は29日まで。米30日の同時点比較は不可。",
+        "impact": "同日内の価格変化の比較を除外。",
+        "last_checked_at": "2026-12-31T12:46:19+09:00",
+        "next_action": "各日付の確定値と先物条件を再照合。",
         "status": "QUALIFIED",
         "attempts": [
           {
-            "method": "Driveと保存ファイル題名の照合",
-            "result": "指定版は取得不能。",
+            "method": "保存済み日足とFRED",
+            "result": "米金利、暗号とDXYは29日まで。",
             "source_urls": [
-              "https://drive.google.com/",
-              "https://chatgpt.com/library"
+              "https://github.com/vakeeeek-bit/market-morning/blob/9c5aa9ca13938e3ecafa3808f610fbbfb111ea58/data/market.json",
+              "https://fred.stlouisfed.org/series/DGS2",
+              "https://fred.stlouisfed.org/series/DGS10"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
+          },
+          {
+            "method": "市況と先物報道",
+            "result": "米金利と原油の方向を確認。個別限月の採用条件は揃わない。",
+            "source_urls": [
+              "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+              "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            ],
+            "checked_at": "2026-12-31T12:46:19+09:00"
           }
         ],
         "affected_components": [
           "ai_report",
-          "japan_stocks"
+          "market"
         ],
         "excluded_claims": [
-          "正本4点の確認完了"
+          "米金利・暗号の同時売買"
         ],
         "excluded_from_publication": true
       },
       {
-        "id": "cross-asset-20261224",
-        "missing": "DXY確定終値、米11業種ETF・商品限月・暗号資産日足の統一",
-        "impact": "DXYは報道の時点観測とし、商品先物・暗号日足は非掲載。",
-        "last_checked_at": "2026-12-25T06:45:27+09:00",
-        "next_action": "ICE確定終値、取引所別の清算値、暗号時点を照合。",
+        "id": "japan-retail-20261230",
+        "missing": "小売ETFの30日分",
+        "impact": "16業種内の相対比較に限定。",
+        "last_checked_at": "2026-12-31T12:46:19+09:00",
+        "next_action": "1630.Tの30日終値と出来高を再照合。",
         "status": "QUALIFIED",
         "attempts": [
           {
-            "method": "提供元と代替日足・報道の比較",
-            "result": "DXYは別時刻の表示が混在。その他は定義が揃わない。",
+            "method": "業種ETF照合",
+            "result": "小売のみ30日分を取得できず。",
             "source_urls": [
-              "https://finance.yahoo.com/quote/DX-Y.NYB/history/?frequency=1d",
-              "https://jp.investing.com/indices/usdollar-historical-data",
-              "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-              "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
+              "https://github.com/vakeeeek-bit/market-morning/blob/9c5aa9ca13938e3ecafa3808f610fbbfb111ea58/data/japan-market.json"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
-          }
-        ],
-        "affected_components": [
-          "market",
-          "ai_report"
-        ],
-        "excluded_claims": [
-          "限月不明先物値、異時点比較での一律リスクオン"
-        ],
-        "excluded_from_publication": true
-      },
-      {
-        "id": "japan-sector-stock-full-20261224",
-        "missing": "日本個別価格全量と正式企業開示・協業条件の照合",
-        "impact": "指数と業種ETFは採用、個別順位と未発表の契約は除外。",
-        "last_checked_at": "2026-12-25T06:45:27+09:00",
-        "next_action": "JPX原表とTDnet、会社IRで発表日時と終値を別に照合。",
-        "status": "QUALIFIED",
-        "attempts": [
+            "checked_at": "2026-12-31T12:46:19+09:00"
+          },
           {
-            "method": "TDnet・企業発表と市況報道を横断",
-            "result": "協業は関係者報道、正式発表・条件は確認できず。",
+            "method": "外部時系列照合",
+            "result": "同じ条件の30日終値を確認できず。",
             "source_urls": [
-              "https://www.release.tdnet.info/inbs/I_main_00.html",
-              "https://finance.yahoo.co.jp/news/detail/1a63d0d7ce3cbb43e7970690c3fd9dcb67f60923",
-              "https://minkabu.jp/news/4692146"
+              "https://finance.matsui.co.jp/stock/1630/index",
+              "https://jp.investing.com/etfs/next-funds-topix-17-retail-trade-historical-data"
             ],
-            "checked_at": "2026-12-25T06:45:27+09:00"
+            "checked_at": "2026-12-31T12:46:19+09:00"
           }
         ],
         "affected_components": [
           "japan_stocks",
-          "news"
+          "japan_market"
         ],
         "excluded_claims": [
-          "日産とトヨタの合意や資本提携、個別順位の網羅性"
+          "17業種全体の順位"
+        ],
+        "excluded_from_publication": true
+      },
+      {
+        "id": "coverage",
+        "missing": "全開示・アナリスト原文・通商制裁の網羅性",
+        "impact": "個別決算1社に限定し、格付け変更件数を除外。",
+        "last_checked_at": "2026-12-31T12:46:19+09:00",
+        "next_action": "次回も開示原文・発表時刻と評価変更を照合。",
+        "status": "QUALIFIED",
+        "attempts": [
+          {
+            "method": "最上位継続の一覧",
+            "result": "目標株価の修正と投資判断は異なる。",
+            "source_urls": [
+              "https://s.kabutan.jp/news/n202612300921/"
+            ],
+            "checked_at": "2026-12-31T12:46:19+09:00"
+          },
+          {
+            "method": "目標株価増額の一覧",
+            "result": "証券会社レポート原文を照合できず。",
+            "source_urls": [
+              "https://s.kabutan.jp/news/n202612300922/"
+            ],
+            "checked_at": "2026-12-31T12:46:19+09:00"
+          },
+          {
+            "method": "個別開示の調査",
+            "result": "1社の決算のみ採用。",
+            "source_urls": [
+              "https://f.irbank.net/pdf/20261229/140120261229504773.pdf",
+              "https://irbank.net/2935/140120261229504773"
+            ],
+            "checked_at": "2026-12-31T12:46:19+09:00"
+          }
+        ],
+        "affected_components": [
+          "japan_stocks",
+          "ai_report"
+        ],
+        "excluded_claims": [
+          "全件網羅、評価変更なし"
         ],
         "excluded_from_publication": true
       }
-    ]
+    ],
+    "resolved_item_ids": [
+      "project_docs",
+      "canonical-docs-unavailable",
+      "canonical-documents",
+      "canonical-docs-20261222"
+    ],
+    "resolution_note": "当日のProject Instructionsおよび添付資料の本文で正本3点のv2を確認。過去日の欠測と網羅性の課題は保持。"
   }
 }

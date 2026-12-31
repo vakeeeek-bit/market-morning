@@ -363,9 +363,10 @@ def scenario_review(report, sector_rows, market_date, ready=True, blocked_reason
             watched.append(mapped)
     valid = [row for row in sector_rows if row.get("status") == "取得成功"]
     ranked = sorted(valid, key=lambda row: row["change_pct"], reverse=True)
+    observed = {row["name"] for row in ranked}
     top = {row["name"] for row in ranked[:3]}
     bottom = {row["name"] for row in ranked[-3:]}
-    checks = [{"sector": name, "result": "上位3" if name in top else "下位3" if name in bottom else "中位"} for name in watched]
+    checks = [{"sector": name, "result": "取得不能" if name not in observed else "上位3" if name in top else "下位3" if name in bottom else "中位"} for name in watched]
     result = {
         "market_date": market_date,
         "title": "昨日のシナリオ検証 → 今日への修正",
@@ -419,6 +420,19 @@ def scenario_review(report, sector_rows, market_date, ready=True, blocked_reason
         result["status"] = "大引け待ち"
         result["checks"] = [{"sector": name, "result": "大引け後に確認"} for name in watched]
         result["note"] = "取引中のため検証しません。大引け後の更新で前回の見方を再点検します"
+    result["source_report_date"] = report_date
+    if not holiday and not blocked_reason and not awaiting_new_session and ready:
+        if not report_date or report_date != market_date or not watched:
+            reason = ("同日の朝版が未保存" if not report_date or report_date != market_date
+                      else "朝版に比較可能な注目業種が未指定")
+            result.update(status="判定対象外", checks=[], previous_condition=reason,
+                          condition_result="事前条件を確認できないため判定不可",
+                          unexpected_gap="比較不可", revision="次回は寄り前に条件と対象業種を保存",
+                          today_watch=[], note=reason + "。実績のみを記録し、的中・外れを採点するものではありません。")
+    if not result["checks"]:
+        result["checks"] = [{"sector": "朝シナリオ", "result": result["note"]}]
+    if not result["today_watch"]:
+        result["today_watch"] = [result["revision"]]
     return result
 
 

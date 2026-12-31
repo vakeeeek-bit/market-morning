@@ -139,7 +139,9 @@
       const otherCount = eligible.length - articles.length;
 
       const summary = node('div', undefined, 'news-summary');
-      summary.append(node('strong', `${news.report_date}更新`));
+      summary.append(node('strong', news.edition === 'retrospective'
+        ? `${news.report_date}対象・後日調査 ${news.collected_at}`
+        : `${news.report_date}版・部分収集`));
       summary.append(node('span', `このページ ${articles.length}件`));
       const otherLink = node('a', `${page === 'world' ? '日本株' : '世界市場'} ${otherCount}件`, 'news-other-link');
       otherLink.href = otherPage + (selected ? `?date=${encodeURIComponent(selected)}` : '');

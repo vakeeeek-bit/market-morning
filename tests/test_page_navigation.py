@@ -93,7 +93,8 @@ class PageNavigationTests(unittest.TestCase):
         world = self.read("index.html")
         japan = self.read("japan-stocks.html")
         self.assertIn("events_metadata", world)
-        self.assertIn("未取得または該当なし", world)
+        self.assertNotIn("未取得または該当なし", world)
+        self.assertIn("調査状態は", world)
         self.assertIn('id="regime-dimensions"', japan)
         self.assertIn("市場レジームの詳細評価", japan)
 

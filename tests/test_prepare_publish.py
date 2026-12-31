@@ -42,7 +42,7 @@ class PreparePublishTests(unittest.TestCase):
         published = json.loads((self.root / "data" / "report.json").read_text(encoding="utf-8"))
         self.assertEqual(published["title"], "公開テスト")
 
-    def test_optional_japan_market_is_published_with_bundle(self):
+    def test_report_does_not_install_unvalidated_japan_snapshot(self):
         shutil.copy2(ROOT / "data" / "japan-market.json", self.source / "japan-market.json")
         payload = json.loads((self.source / "japan-market.json").read_text(encoding="utf-8"))
         payload["updated_at"] = "2026-09-28 07:25 JST"
@@ -54,7 +54,7 @@ class PreparePublishTests(unittest.TestCase):
             prepare(self.source, self.root)
 
         published = json.loads((self.root / "data" / "japan-market.json").read_text(encoding="utf-8"))
-        self.assertEqual("2026-09-28 07:25 JST", published["updated_at"])
+        self.assertEqual(json.loads((ROOT / "data/japan-market.json").read_text()), published)
 
     def test_stale_review_bundle_is_not_publishable(self):
         before = (self.root / 'data/report.json').read_bytes()
@@ -101,6 +101,68 @@ class PreparePublishTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             prepare(self.source, self.root)
         self.assertEqual((self.root / "data" / "report.json").read_bytes(), before)
+
+
+    def test_real_mixed_publication_and_dry_run(self):
+        from prepare_publish import prepare_units, _auto_components
+        from validate_news import validate_display_config
+        from sync_publication import sync
+        for name in ('market.json', 'status.json', 'japan-market.json', 'news.json'):
+            shutil.copy2(ROOT / 'data' / name, self.source / name)
+        (self.source / 'report.json').write_text('{')
+        (self.source / 'japan-market.json').write_text('[]')
+        feed = json.loads((self.source / 'news.json').read_text())
+        good = dict(feed['articles'][0], id='independent-article')
+        feed['articles'] = [good, dict(good), dict(good, id=[], verification=None), None]
+        (self.source / 'news.json').write_text(json.dumps(feed))
+        original = {name: (self.root / 'data' / name).read_bytes() for name in (
+            'report.json','news.json','japan-market.json','news-display.json')}
+        units = _auto_components(self.source)
+        for dry in (True, False):
+            result = prepare_units(self.source, self.root, units, dry)
+            self.assertEqual({k:v.status for k,v in result.items()},
+                             {'market':'PASS' if not result['market'].warnings else 'QUALIFIED',
+                              'japan-market':'BLOCK','report':'BLOCK','news':'QUALIFIED'})
+            for name, value in original.items():
+                if dry or not name.startswith('news'):
+                    self.assertEqual(value, (self.root / 'data' / name).read_bytes())
+        published = json.loads((self.root / 'data/news.json').read_text())
+        self.assertEqual([good], published['articles'])
+        self.assertEqual(3, len(published['excluded_articles']))
+        self.assertEqual([], validate_display_config(published, json.loads((self.root / 'data/news-display.json').read_text())))
+        entries = sync(self.root)
+        self.assertTrue(next(e for e in entries if e['date']==feed['report_date'])['has_news'])
+
+    def test_partial_candidates_are_reported_and_market_status_is_checked(self):
+        from prepare_publish import prepare_units, _auto_components
+        (self.source / 'research-evidence.json').unlink()
+        for name in ('market.json','status.json','japan-market.json'):
+            shutil.copy2(ROOT / 'data' / name, self.source / name)
+        path = self.source / 'status.json'
+        status = json.loads(path.read_text())
+        status['component_updated_at'] = '2000-01-01'
+        path.write_text(json.dumps(status))
+        result = prepare_units(self.source, self.root, _auto_components(self.source))
+        self.assertEqual('BLOCK', result['report'].status)
+        self.assertEqual('BLOCK', result['market'].status)
+        self.assertIn(result['japan-market'].status, ('PASS','QUALIFIED'))
+
+    def test_stale_analysis_cannot_be_scored_against_new_close(self):
+        from update_japan_market import scenario_review
+        report = {'report_date':'2026-12-25','japan_quick_view':{'focus_sectors':['銀行']}}
+        review = scenario_review(report,[{'name':'銀行','status':'取得成功','change_pct':2}],'2026-12-30')
+        self.assertEqual('判定対象外',review['status'])
+        self.assertTrue(review['checks'])
+        self.assertNotIn('上位3', str(review['checks']))
+
+    def test_market_refresh_cannot_rewrite_previous_edition_with_news(self):
+        from normalize_japan_content import normalize
+        news = json.loads((ROOT / 'data/news.json').read_text())
+        with patch('normalize_japan_content.story_from_article') as convert:
+            result = normalize({'report_date':'2001-01-01'}, news)
+            convert.assert_not_called()
+            self.assertEqual('未調査', result['analyst_rating_changes']['coverage_status'])
+            self.assertEqual([],result['analyst_rating_changes']['source_review'])
 
 
 if __name__ == "__main__":

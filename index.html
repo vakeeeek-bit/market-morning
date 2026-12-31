@@ -1217,6 +1217,8 @@ td.nowrap {
   .market-move-grid { grid-template-columns: 1fr; }
 }
 
+#edition-summary {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:4px 14px;margin:10px 0 14px;padding:12px 14px;background:#f1f5f9;border-left:3px solid #0f766e;border-radius:6px;color:#172b42;font-size:12px;font-weight:650;line-height:1.65;text-align:left;overflow-wrap:anywhere}
+#edition-summary .calendar-note {grid-column:1/-1;color:#46586a;font-weight:500}
 </style>
 </head>
 
@@ -1269,6 +1271,7 @@ td.nowrap {
   <div class="history-mode" id="history-mode">
     最新データを表示中
   </div>
+  <div id="edition-summary" aria-live="polite">各版の公開状況を確認中…</div>
 
 </div>
 
@@ -1298,28 +1301,37 @@ td.nowrap {
 
   <div class="quick-view-grid">
     <div class="quick-box">
-      <div class="quick-label" id="quick-conclusion-label">📌 今日の市場の結論</div>
+      <div class="quick-label" id="quick-conclusion-label">市場の強弱</div>
       <div class="quick-main" id="quick-conclusion">AIレポートを読み込み中...</div>
     </div>
 
     <div class="quick-box">
-      <div class="quick-label">🔥 重要ニュース 上位3件</div>
+      <div class="quick-label">前回からの変化と背景</div>
+      <div class="quick-main" id="quick-change"></div>
+    </div>
+    <div class="quick-box">
+      <div class="quick-label">日本株への波及</div>
+      <div class="quick-main" id="quick-impact"></div>
+      <div class="quick-label" style="margin-top:10px">見方を変える条件</div>
+      <div class="quick-main" id="quick-invalidation"></div>
+    </div>
+  </div>
+  <details class="disclosure">
+    <summary>重要ニュースと確認項目</summary>
+    <div class="quick-box">
+      <div class="quick-label">重要ニュース</div>
       <ol class="quick-list" id="quick-news">
         <li>確認中</li>
       </ol>
     </div>
 
     <div class="quick-box">
-      <div class="quick-label" id="quick-events-label">📅 今日の最重要事項 3件</div>
+      <div class="quick-label" id="quick-events-label">確認項目</div>
       <ol class="quick-list" id="quick-events">
         <li>確認中</li>
       </ol>
     </div>
-  </div>
-
-  <div class="quick-view-note">
-    詳細は下の各セクションをタップして確認
-  </div>
+  </details>
 </div>
 
 <section class="market-move-explanation" id="market-move-explanation" aria-labelledby="market-move-title">
@@ -1382,7 +1394,7 @@ td.nowrap {
   </div>
 
   <div class="summary-box">
-    <div class="label">📅 今日の最重要事項 3件</div>
+    <div class="label">確認項目</div>
     <div class="value" id="executive-events">確認中</div>
   </div>
 
@@ -1715,7 +1727,7 @@ td.nowrap {
 </div>
 
 <div class="section" id="japan-equities-section">
-  <div class="section-title">🇯🇵 今日の重要な個別株ニュース</div>
+  <div class="section-title">🇯🇵 朝版の重要な個別株ニュース</div>
   <div class="section-sub">企業固有の決算・業績修正・還元・受注から、重要度の高いものだけを表示します。</div>
   <div id="japan-equities-preview">確認中</div>
 </div>
@@ -2534,32 +2546,11 @@ function updateDataFreshness() {
 
   const marketLabel = formatDateKey(loadedMarketDateKey);
   const reportLabel = formatDateKey(loadedReportDateKey);
-  const marketDate = new Date(`${loadedMarketDateKey}T12:00:00`);
-  const reportDate = new Date(`${loadedReportDateKey}T12:00:00`);
-  const targetMarketDate = loadedTargetMarketDateKey
-    ? new Date(`${loadedTargetMarketDateKey}T12:00:00`)
-    : null;
-  // A previous-session target is normal for morning reports, not a holiday.
-  const isClosedCashMarketReport = false;
-
-  if (isClosedCashMarketReport && marketDate >= targetMarketDate) {
-    const targetLabel = formatDateKey(loadedTargetMarketDateKey);
-    warning.classList.add('is-holiday');
-    warning.innerHTML =
-      `<span class="holiday-title">🇯🇵 本日は日本株休場日</span>` +
-      `<span class="holiday-meta">市場データ：${targetLabel}終値 ｜ レポート：${reportLabel}更新</span>`;
-    setHistoryMode(
-      `休場日｜市場データ：${targetLabel}終値｜レポート：${reportLabel}更新`
-    );
-  } else {
-    warning.classList.remove('is-holiday');
-    warning.textContent =
-      `⚠ 市場データは${marketLabel}更新ですが、AIレポートは${reportLabel}版です。` +
-      `以下の分析は${reportLabel}時点の内容です。最新のニュースと収集状況は上の独立欄で確認してください。`;
-    setHistoryMode(
-      `最新市場データ：${marketLabel}｜AIレポート：${reportLabel}（更新待ち）`
-    );
-  }
+  warning.classList.remove('is-holiday');
+  warning.textContent = `市場データの取得日と分析の版が異なります。以下の見方・条件は${reportLabel}時点です。最新のニュースと収集状況は上の独立欄で確認できます。`;
+  setHistoryMode(loadedReportDateKey < loadedMarketDateKey
+    ? `市場取得 ${marketLabel} ｜ AIレポート：${reportLabel}（更新待ち）`
+    : `市場取得 ${marketLabel} ｜ AI分析 ${reportLabel}版`);
   warning.classList.add('is-visible');
 
   const quickConclusionLabel = document.getElementById('quick-conclusion-label');
@@ -2568,7 +2559,7 @@ function updateDataFreshness() {
     quickConclusionLabel.textContent = `📌 ${reportLabel}版の市場の結論`;
   }
   if (quickEventsLabel) {
-    quickEventsLabel.textContent = `📅 ${reportLabel}版の最重要事項 3件`;
+    quickEventsLabel.textContent = `📅 ${reportLabel}版の確認項目`;
   }
 }
 
@@ -2584,20 +2575,10 @@ function historyModeMessage(dateKey) {
       ? '日次レポート'
       : '';
 
-  if (entry.status === 'complete') {
-    return base + '｜✓ データ正常' + (typeLabel ? '｜' + typeLabel : '');
-  }
-  if (entry.status === 'report_only') {
-    return base + '｜⚠ レポートのみ' + (typeLabel ? '｜' + typeLabel : '');
-  }
-  if (entry.status === 'market_only') {
-    return base + '｜⚠ 市場データのみ';
-  }
-  if (entry.status === 'invalid') {
-    return base + '｜⚠ データエラー';
-  }
-
-  return base + '｜⚠ データ状態を確認できず';
+  if (entry.status === 'invalid') return base + '｜データエラー';
+  const units = [typeLabel, entry.has_news && '確認済みニュース',
+    entry.has_market && '世界市場', entry.has_japan_market && '日本株実績'].filter(Boolean);
+  return base + '｜保存済み：' + (units.join('・') || '記録なし');
 }
 
 function resetLoadingState() {
@@ -2631,6 +2612,8 @@ function resetLoadingState() {
   const quickConclusion = document.getElementById('quick-conclusion');
   const quickNews = document.getElementById('quick-news');
   const quickEvents = document.getElementById('quick-events');
+  for (const key of ['change','impact','invalidation']) document.getElementById('quick-' + key).textContent = '';
+  document.getElementById('market-move-explanation').hidden = true;
   if (quickConclusion) quickConclusion.textContent = 'AIレポートを読み込み中...';
   if (quickNews) quickNews.innerHTML = '<li>確認中</li>';
   if (quickEvents) quickEvents.innerHTML = '<li>確認中</li>';
@@ -2639,11 +2622,18 @@ function resetLoadingState() {
   const quickConclusionLabel = document.getElementById('quick-conclusion-label');
   const quickEventsLabel = document.getElementById('quick-events-label');
   if (quickViewTitle) quickViewTitle.textContent = '⚡ 朝3分の要点';
-  if (quickConclusionLabel) quickConclusionLabel.textContent = '📌 今日の市場の結論';
-  if (quickEventsLabel) quickEventsLabel.textContent = '📅 今日の最重要事項 3件';
+  if (quickConclusionLabel) quickConclusionLabel.textContent = '市場の強弱';
+  if (quickEventsLabel) quickEventsLabel.textContent = '確認項目';
 }
 
 async function loadSelectedDay() {
+  const url = new URL(location.href);
+  if (selectedHistoryDate) url.searchParams.set('date',selectedHistoryDate);
+  else url.searchParams.delete('date');
+  if (url.search !== location.search) {
+    url.searchParams.delete('news-date');
+    history.replaceState({},'',url);
+  }
   resetLoadingState();
   updateJapanDetailLink();
 
@@ -2659,6 +2649,12 @@ async function loadSelectedDay() {
     loadResearchQuality()
   ]);
 
+  const marketSections = ['what-changed-section','market-data-section','price-ranking-section','relative-ranking-section'];
+  for (const section of document.querySelectorAll('.section[data-mm-group]')) {
+    if (['quality-section','asset-history-section'].includes(section.id)) continue;
+    section.hidden = marketSections.includes(section.id) ? !loadedMarketDateKey : !loadedReportDateKey;
+  }
+  document.getElementById('market-context-section').hidden = !!selectedHistoryDate;
   updateHistoryButtons();
   window.dispatchEvent(new Event('publication-data-loaded'));
 }
@@ -2741,7 +2737,7 @@ function setupHistoryNavigation() {
 
   if (dateInput) {
     const todayKey = toDateKey(new Date());
-    dateInput.max = todayKey;
+    dateInput.max = MarketObservation.today();
 
     dateInput.value = selectedHistoryDate || todayKey;
 
@@ -3137,7 +3133,7 @@ function updateWhatChanged(data) {
   if (qualityBadge) {
     qualityBadge.textContent =
       quality.total !== undefined
-        ? `日足数値の取得：${quality.success_count}/${quality.total}（${quality.success_rate_pct}%）。公開条件の確認とは別です`
+        ? `日足の収集記録（任意系列込み）${quality.success_count}/${quality.total}。基準日・表示可能数は品質情報を参照`
         : 'データ取得状況：確認できず';
   }
 
@@ -3473,7 +3469,7 @@ function renderSimpleList(
   ) {
 
     element.textContent =
-      '未取得または該当なし。データ詳細・品質情報を確認してください。';
+      '掲載データなし。調査状態は「データ詳細・品質情報」を参照してください。';
 
     return;
 
@@ -3531,7 +3527,7 @@ function renderResultItems(
   ) {
 
     element.textContent =
-      '未取得または該当なし。データ詳細・品質情報を確認してください。';
+      '掲載データなし。調査状態は「データ詳細・品質情報」を参照してください。';
 
     return;
 
@@ -3607,7 +3603,7 @@ function renderCards(
   ) {
 
     element.textContent =
-      '未取得または該当なし。データ詳細・品質情報を確認してください。';
+      '掲載データなし。調査状態は「データ詳細・品質情報」を参照してください。';
 
     return;
 
@@ -4132,7 +4128,7 @@ function renderTable(
   ) {
 
     element.textContent =
-      '未取得または該当なし。データ詳細・品質情報を確認してください。';
+      '掲載データなし。調査状態は「データ詳細・品質情報」を参照してください。';
 
     return;
 
@@ -4686,9 +4682,7 @@ function renderMarketMoveExplanation(report) {
     grid.appendChild(card);
   });
   [
-    ['相対的に強かった理由', data.relative_resilience],
-    ['日本株への波及', data.japan_impact],
-    ['見方を変える条件', data.invalidation]
+    ['相対的に強かった市場', data.relative_resilience]
   ].forEach(([label, text]) => {
     if (!text) return;
     const card = elementWithClass('div', 'market-move-card');
@@ -4704,6 +4698,19 @@ function renderMarketMoveExplanation(report) {
 
 function updateQuickView(report) {
   const quick = report.quick_view || {};
+  const move = report.market_move_explanation || {};
+  const changes = report.what_changed?.changed;
+  const change = Array.isArray(changes) ? changes.slice(0,2).join(' ') : '';
+  const fields = {
+    change: change || move.trigger,
+    impact: move.japan_impact || report.japan_equities_preview?.summary,
+    invalidation: move.invalidation || report.scenarios?.base?.invalidation
+  };
+  for (const [id, value] of Object.entries(fields)) {
+    document.getElementById('quick-' + id).textContent =
+      typeof value === 'string' && value.trim() ? value : 'この版に記載なし';
+  }
+  document.getElementById('market-move-explanation').hidden = !move.move;
   const executive =
     report.executive_summary ||
     report.executive ||
@@ -4828,7 +4835,9 @@ function renderJapanEquitiesPreview(preview) {
 
   const count = document.createElement('div');
   count.className = 'quick-view-note';
-  count.textContent = `詳細版掲載：${safeText(preview.total_story_count, 0)}件`;
+  count.id = 'company-coverage';
+  count.textContent = Number.isInteger(preview.total_story_count)
+    ? `詳細版掲載：${preview.total_story_count}件` : '掲載件数の記録なし';
   element.appendChild(count);
 
   const link = document.createElement('a');
@@ -4915,17 +4924,17 @@ async function loadMarketReport() {
     if (quickViewTitle) {
       quickViewTitle.textContent = isWeeklyReport
         ? '⚡ 週間の要点｜1週間の総括'
-        : '⚡ 朝3分の要点';
+        : `⚡ 朝3分の要点 ｜ ${report.report_date}版`;
     }
     if (quickConclusionLabel) {
       quickConclusionLabel.textContent = isWeeklyReport
         ? '📌 今週の市場の結論'
-        : '📌 今日の市場の結論';
+        : '市場の強弱';
     }
     if (quickEventsLabel) {
       quickEventsLabel.textContent = isWeeklyReport
-        ? '📅 翌週の最重要事項 3件'
-        : '📅 今日の最重要事項 3件';
+        ? '翌週の確認項目'
+        : '確認項目';
     }
 
     const reportTypeBadge = document.getElementById('report-type-badge');
@@ -5399,7 +5408,7 @@ async function loadMarketReport() {
     } else {
       const holder = document.getElementById('event-section');
       const meta = report.events_metadata || {};
-      holder.textContent = `${safeText(meta.status, '取得状況未確認')}｜${safeText(meta.window_start, '開始日未確認')}〜${safeText(meta.window_end, '終了日未確認')}。${safeText(meta.coverage_note, '公式日程で確認できたイベントのみ掲載します。')}`;
+      holder.textContent = `${MarketObservation.researchState(meta.status)}｜${safeText(meta.window_start, '開始日未確認')}〜${safeText(meta.window_end, '終了日未確認')}。${safeText(meta.coverage_note, '公式日程で確認できたイベントのみ掲載します。')}`;
     }
 
 
@@ -5648,6 +5657,8 @@ async function loadMarketReport() {
     );
 
 
+    document.getElementById('quick-conclusion').textContent = selectedHistoryDate ? '選択日の朝版は未保存です' : 'AIレポート取得不能';
+    for (const key of ['quick-news','quick-events']) document.getElementById(key).textContent = '記録なし';
     document.getElementById(
       'executive-headline'
     ).textContent =

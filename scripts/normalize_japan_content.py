@@ -53,6 +53,8 @@ def normalize(japan: dict, news: dict) -> dict:
         (item.get("ticker"), item.get("headline"))
         for key in groups for item in japan[key] if isinstance(item, dict)
     }
+    if news.get("report_date") != japan.get("report_date") or news.get("edition") == "retrospective":
+        news = {}
     for article in news.get("articles", []):
         story = story_from_article(article)
         if story and (story["ticker"], story["headline"]) not in existing:
@@ -61,7 +63,8 @@ def normalize(japan: dict, news: dict) -> dict:
 
     story_count = sum(len(japan[key]) for key in groups)
     quick = japan.setdefault("japan_quick_view", {})
-    quick["individual_news_review"] = {
+    previous = quick.get("individual_news_review", {})
+    quick["individual_news_review"] = previous if previous.get("story_count") == story_count and previous.get("scope") else {
         "status": "reviewed" if story_count else "partial",
         "story_count": story_count,
         "scope": (
@@ -76,7 +79,7 @@ def normalize(japan: dict, news: dict) -> dict:
         ratings = {}
         japan["analyst_rating_changes"] = ratings
     ratings["items"] = ratings.get("items") if isinstance(ratings.get("items"), list) else []
-    ratings.setdefault("coverage_status", "取得不能（公開情報では網羅不可）")
+    ratings.setdefault("coverage_status", "未調査")
     ratings.setdefault("headline", "確認できた重要変更のみ掲載")
     ratings.setdefault("summary", "契約データ未導入。公開情報で確認できない日は『変更なし』と断定しません。")
     reviews = ratings.get("source_review") if isinstance(ratings.get("source_review"), list) else []
@@ -94,16 +97,6 @@ def normalize(japan: dict, news: dict) -> dict:
             "freshness": source.get("freshness", "当日確認状況をJSONに記録"),
             "automation": source.get("automation", "契約API未導入"),
             "rights": source.get("rights", "確認できた事実だけを掲載"),
-        })
-    if not normalized_reviews:
-        normalized_reviews.append({
-            "name": "公開情報・IFIS等",
-            "url": "https://kabuyoho.jp/",
-            "result": "無料公開範囲では全証券会社・目標株価・EPS変更を網羅できず",
-            "coverage": "公開範囲のみ・全件網羅不可",
-            "freshness": "日次レポート作成時に確認",
-            "automation": "契約API未導入",
-            "rights": "確認できた重要変更だけを掲載",
         })
     ratings["source_review"] = normalized_reviews
     return japan

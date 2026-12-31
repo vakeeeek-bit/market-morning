@@ -30,6 +30,8 @@ def sync(root=ROOT):
             continue
         entry = history_entry(directory)
         entry["has_news"] = (directory / "news.json").is_file()
+        if entry["status"] == "market_only" and entry["has_news"]:
+            entry["status"] = "partial"
         if entry["status"] == "empty":
             if entry["has_news"]:
                 entry["status"] = "news_only" if not entry["has_japan_market"] else "partial"

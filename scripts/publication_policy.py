@@ -193,6 +193,9 @@ def assess_market_publication(market: dict) -> PublicationAssessment:
         assessment.qualify("一部指数を取得不能として注釈付きで更新: " + ", ".join(missing))
 
     quality = market.get("data_quality", {})
+    for key, row in rows.items():
+        if row.get("expected_market_date") and row.get("market_date") != row["expected_market_date"]:
+            assessment.qualify(f"{key}: 直近終値日は未取得、基準日を明示")
     if missing or quality.get("failed_count", 0):
         attempts = quality.get("retrieval_attempts")
         if not isinstance(attempts, list) or not attempts:

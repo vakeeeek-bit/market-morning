@@ -2,7 +2,7 @@ import json
 import math
 import time
 import argparse
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -47,9 +47,60 @@ SYMBOLS = {
 CLOSED_SESSION_FUTURES = {"GC=F", "SI=F", "HG=F", "CL=F", "BZ=F"}
 
 
+CALENDAR = json.loads((Path(__file__).resolve().parents[1] / "data/trading-calendar.json").read_text())
+US_CASH = {info["ticker"] for key, info in SYMBOLS.items()
+           if key.startswith("sector_") or key in {"sp500", "nasdaq", "nasdaq100", "dow", "sox", "russell2000"}}
+
+
+def session_limit(symbol, now):
+    """Only apply equity closing times to the 19 equity series."""
+    if symbol in {"^N225", "1306.T"}:
+        venue, zone = "JPX", "Asia/Tokyo"
+    elif symbol in US_CASH:
+        venue, zone = "NYSE", "America/New_York"
+    else:
+        return None
+    local = now.astimezone(ZoneInfo(zone))
+    day = local.date()
+    if day.year not in CALENDAR["years"]:
+        return None
+    close = (15, 30) if venue == "JPX" else (
+        (13, 0) if day.isoformat() in CALENDAR["NYSE_half"] else (16, 0))
+    if (local.hour, local.minute) < close:
+        day -= timedelta(days=1)
+    while day.weekday() >= 5 or day.isoformat() in CALENDAR[venue]:
+        day -= timedelta(days=1)
+    return day if day.year in CALENDAR["years"] else None
+
+
+def check_cash_close(info, row, now):
+    """Retry a lagging daily close once. Never relabel the old quote."""
+    limit = session_limit(info["ticker"], now)
+    if not limit or row.get("status") != "取得成功":
+        return row
+    expected = limit.isoformat()
+    if row.get("market_date") == expected:
+        return row
+    if row.get("retrieval_method") != "Yahoo chart individual fallback":
+        try:
+            other = chart_fallback(info)
+            if (other["market_date"] == expected and other["previous_market_date"] < expected
+                    and other["ticker"] == info["ticker"]):
+                return other
+        except (ValueError, KeyError, TypeError, IndexError, requests.RequestException):
+            pass
+    if not row.get("market_date") or row["market_date"] > expected:
+        return empty_market(info, "取得失敗", "確定可能な市場日より先の価格を除外")
+    note = f"基準日 {row['market_date']} ｜ 直近終値日 {expected} のデータは更新待ち"
+    return dict(row, expected_market_date=expected, stale_reason=note, display_note=note)
+
+
 def completed_daily_history(hist, symbol, now=None):
     """Exclude unfinished daily bars even when Yahoo populates Close intraday."""
     now = now or datetime.now(ZoneInfo("UTC"))
+    limit = session_limit(symbol, now)
+    if limit:
+        return hist[[index.date() <= limit for index in hist.index]]
     is_japan = symbol == "^N225" or symbol.endswith(".T")
     is_us_cash = symbol.startswith("^") or symbol in {
         info["ticker"] for key, info in SYMBOLS.items() if key.startswith("sector_")
@@ -115,12 +166,16 @@ def chart_fallback(info):
     is_japan = info["ticker"] == "^N225" or info["ticker"].endswith(".T")
     is_cash_index = info["ticker"].startswith("^")
     cutoff = (15, 30) if is_japan else (16, 15)
+    limit = session_limit(info["ticker"], local_now)
     rows = []
     for timestamp, close in zip(timestamps, closes):
         if close is None:
             continue
         item_time = datetime.fromtimestamp(timestamp, exchange_zone)
-        if is_japan or is_cash_index:
+        if limit:
+            if item_time.date() > limit:
+                continue
+        elif is_japan or is_cash_index:
             if item_time.date() == local_now.date() and (local_now.hour, local_now.minute) < cutoff:
                 continue
         elif item_time.date() >= local_now.date():
@@ -393,6 +448,12 @@ def build_data_quality(markets):
         result["publication_status"] = "PASS"
         result["retrieval_attempts"] = []
         result["limitations"] = []
+    stale = [key for key, row in markets.items() if row.get("expected_market_date")
+             and row.get("market_date") != row["expected_market_date"]]
+    if stale:
+        result["publication_status"] = "QUALIFIED"
+        result["lagging_series"] = stale
+        result["limitations"].append("直近終値日の未取得系列は前回の日付を表示: " + ", ".join(stale))
     return result
 
 
@@ -501,6 +562,7 @@ def main(rates_only=False):
                 info,
                 [market_set.get(key) for market_set in previous_market_sets],
             )
+            result["markets"][key] = check_cash_close(info, result["markets"][key], now)
         except Exception as error:
             result["markets"][key] = empty_market(info, "取得失敗", str(error))
 

@@ -153,5 +153,36 @@ class MarketUniverseTests(unittest.TestCase):
         self.assertIsNone(curve["value_bp"])
 
 
+class ExchangeFreshnessTests(unittest.TestCase):
+    def test_holiday_boundaries_and_continuous_markets(self):
+        from scripts.update_market import session_limit
+        now = datetime.fromisoformat("2027-01-04T06:45:00+09:00")
+        self.assertEqual(str(session_limit("^N225", now)), "2026-12-30")
+        self.assertEqual(str(session_limit("XLF", now)), "2026-12-31")
+        self.assertIsNone(session_limit("BTC-USD", now))
+        self.assertIsNone(session_limit("^TNX", now))
+        shortened = datetime.fromisoformat("2026-12-24T13:01:00-05:00")
+        self.assertEqual(str(session_limit("^GSPC", shortened)), "2026-12-24")
+
+    def test_stale_quote_requires_an_annotation_unless_retry_confirms_expected_session(self):
+        from unittest.mock import patch
+        from scripts import update_market as m
+        now = datetime.fromisoformat("2026-12-31T09:17:58+09:00")
+        info = m.SYMBOLS['nikkei225']
+        old = dict(info, market_date='2026-12-29', status='取得成功', price=100)
+        fresh = dict(old, market_date='2026-12-30', previous_market_date='2026-12-29', price=105)
+        with patch.object(m,'chart_fallback',return_value=fresh) as retry:
+            self.assertEqual(fresh,m.check_cash_close(info,old,now))
+            self.assertEqual(fresh,m.check_cash_close(info,fresh,now))
+            retry.assert_called_once()
+        with patch.object(m,'chart_fallback',side_effect=ValueError('missing')):
+            saved = m.check_cash_close(info,old,now)
+            self.assertEqual(old['market_date'],saved['market_date'])
+            self.assertIn('更新待ち',saved['display_note'])
+            quality = m.build_data_quality({'nikkei225':saved})
+            self.assertEqual('QUALIFIED',quality['publication_status'])
+            self.assertEqual(1,quality['success_count'])
+
+
 if __name__ == "__main__":
     unittest.main()

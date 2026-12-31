@@ -33,7 +33,7 @@ def jpx_closure_name(day):
     if holiday_name:
         return holiday_name
     if (day.month, day.day) in {(1, 1), (1, 2), (1, 3), (12, 31)}:
-        return "年末年始休場"
+        return "年末年始"
     return None
 
 

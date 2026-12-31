@@ -691,8 +691,8 @@ function renderJapanMarket(data) {
     return Number.isFinite(value) ? `${value.toFixed(2)}倍` : '確認できず';
   }, 10);
   const review = data.scenario_review || {}; const reviewHolder = document.getElementById('scenario-review'); reviewHolder.replaceChildren();
-  appendText(reviewHolder, 'summary-main', `判定：${text(review.status, '更新待ち')}`); appendText(reviewHolder, 'market-note', `実績日：${text(data.market_date)}。直近保存レポートとの比較であり、前営業日のシナリオが保存されていない場合は「昨日」の検証ではありません。`); appendText(reviewHolder, 'market-note', text(review.note, '大引け後に更新します'));
-  if (review.status === '判定対象外' || !review.checks?.length) {
+  appendText(reviewHolder, 'summary-main', `判定：${text(review.status, '更新待ち')}`); appendText(reviewHolder, 'market-note', `実績日：${text(data.market_date)}`); appendText(reviewHolder, 'market-note', text(review.note, '大引け後に更新します'));
+  if (['判定対象外','休場・検証保留'].includes(review.status) || !review.checks?.length) {
     appendText(reviewHolder, 'market-note', `参照した朝版：${review.source_report_date || '記録なし'} ｜ ${review.revision || '条件を確認できず'}`);
     renderQuality(data.data_quality);
     return;

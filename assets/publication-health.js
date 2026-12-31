@@ -72,6 +72,10 @@
         const {core:c,optional:o} = stats;
         const fresh = c.fresh+o.fresh, count = c.comparable+o.comparable;
         const label = count ? `直近終値日と一致 ${fresh}/${count}（日米株・業種ETF）` : '鮮度未判定';
+        const delayed = [...c.rows,...o.rows].filter(x=>x.expected && x.label === '更新待ち');
+        if (delayed.length) summary.append(el('div', '更新待ち ｜ ' + delayed.slice(0,3)
+          .map(x=>x.name + '（' + x.date + '）').join('・') +
+          (delayed.length > 3 ? ' ほか' + (delayed.length-3) + '系列' : ''),'calendar-note'));
         summary.append(el('div',`取得　基本 ${c.received}/${c.total} ・ 条件付き／任意 ${o.received}/${o.total} ｜ ${label}`,'calendar-note'));
       }
     }

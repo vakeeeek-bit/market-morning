@@ -17,7 +17,8 @@ permissions:
 concurrency:
   # 履歴保存ワークフローと同じ直列キューに入れ、同時pushを防ぐ。
   group: archive-market-morning
-  cancel-in-progress: false
+  # Keep queued writers when market, report archive and Japan close overlap.
+  queue: max
 
 jobs:
   update-japan-market:

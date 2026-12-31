@@ -6,6 +6,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class WorkflowScheduleTests(unittest.TestCase):
+    def test_overlapping_publication_writers_queue_without_replacing_pending_runs(self):
+        for name in ("archive-daily", "market-morning", "japan-market-close"):
+            with self.subTest(workflow=name):
+                source = (ROOT / ".github/workflows" / (name + ".yml")).read_text(encoding="utf-8")
+                block = source.split("\nconcurrency:\n", 1)[1].split("\n\n", 1)[0]
+                self.assertIn("  group: archive-market-morning", block.splitlines())
+                self.assertIn("  queue: max", block.splitlines())
+                self.assertNotIn("cancel-in-progress: true", block)
+
     def test_market_update_runs_weekdays_at_0620_jst(self):
         workflow = (ROOT / ".github/workflows/market-morning.yml").read_text(
             encoding="utf-8"

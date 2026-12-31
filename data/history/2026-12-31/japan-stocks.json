@@ -1,0 +1,213 @@
+{
+  "report_type": "daily",
+  "report_date": "2026-12-31",
+  "target_market_date": "2026-12-30",
+  "updated_at": "2026-12-31T12:46:19+09:00",
+  "scenarios": [
+    {
+      "name": "基本｜大発会は主力株を選別",
+      "conditions": "米半導体がS&P500に劣後しても、円が30日の日足から大きく上昇せず、自動車ETFがTOPIX連動ETFを上回る。",
+      "impact_on_japan": "装置株の重さを輸出採算に支えられた自動車が部分的に吸収。日経平均の方向だけで相場全体を判断しない。",
+      "strong_sectors": [
+        "自動車・輸送機",
+        "情報通信・サービス"
+      ],
+      "weak_sectors": [
+        "電機・精密",
+        "機械"
+      ],
+      "invalidation": "円高と自動車の相対安が併発するか、半導体と騰落銘柄数が同時に改善。"
+    },
+    {
+      "name": "強気｜半導体以外にも買いが戻る",
+      "conditions": "31日の米国でSOXとRussell 2000がS&P500を上回り、大発会前引けにプライムの過半が上昇。",
+      "impact_on_japan": "装置株の買い戻しに機械や素材が加わるなら、指数の反発をより幅広い回復とみる。",
+      "strong_sectors": [
+        "電機・精密",
+        "機械",
+        "素材・化学"
+      ],
+      "weak_sectors": [
+        "電力・ガス（相対）"
+      ],
+      "invalidation": "大引けでプライムの上昇が半数以下に戻り、電機・精密ETFがTOPIX連動ETFに劣後。"
+    },
+    {
+      "name": "弱気｜米株安に円高が重なる",
+      "conditions": "米国でSOXが続落し、ドル円が30日の日足を下回り、大発会の自動車と電機・精密が共にTOPIX連動ETFに劣後。",
+      "impact_on_japan": "受注と為替の両面から輸出株の利益見通しに下押し圧力。内需が相対的に残っても全面高は見込みにくい。",
+      "strong_sectors": [
+        "食品（相対）",
+        "医薬品（相対）"
+      ],
+      "weak_sectors": [
+        "自動車・輸送機",
+        "電機・精密"
+      ],
+      "invalidation": "ドル円が30日水準を回復し、輸出2業種の相対安が解消。"
+    }
+  ],
+  "monitoring_points": [
+    {
+      "point": "米株の下落の広がり",
+      "watch": "31日の米国引けでSOX、Russell 2000とS&P500の騰落率を比較。",
+      "change_condition": "両方がS&P500を上回りVIXも低下すれば、年末の一時的な売りとの見方を強める。",
+      "target": "米株の下落の広がり",
+      "current_view": "30日は小型株と半導体が同時に劣後。",
+      "today_check": "31日の米国引けでSOX、Russell 2000とS&P500の騰落率を比較。",
+      "view_change_condition": "両方がS&P500を上回りVIXも低下すれば、年末の一時的な売りとの見方を強める。"
+    },
+    {
+      "point": "ドル円と自動車",
+      "watch": "年明けの円相場と自動車・輸送機ETFの対TOPIX連動ETF騰落率差。",
+      "change_condition": "円高でも自動車が相対高を維持すれば、為替よりも企業要因を重視。",
+      "target": "ドル円と自動車",
+      "current_view": "30日の自動車ETFはTOPIX連動ETFを1.17ポイント上回った。",
+      "today_check": "年明けの円相場と自動車・輸送機ETFの対TOPIX連動ETF騰落率差。",
+      "view_change_condition": "円高でも自動車が相対高を維持すれば、為替よりも企業要因を重視。"
+    },
+    {
+      "point": "大発会の市場の広がり",
+      "watch": "プライム騰落銘柄数と電機・精密の相対騰落を確認。",
+      "change_condition": "1月4日の前引けと大引けで、値上がりがプライム全体の過半を占め、電機・精密の参考ETFがTOPIX連動ETFを上回れば、買いの広がりを再評価する。",
+      "target": "大発会の市場の広がり",
+      "current_view": "30日は業種と銘柄の広がりに差。",
+      "today_check": "プライム騰落銘柄数と電機・精密の相対騰落を確認。",
+      "view_change_condition": "1月4日の前引けと大引けで、値上がりがプライム全体の過半を占め、電機・精密の参考ETFがTOPIX連動ETFを上回れば、買いの広がりを再評価する。"
+    }
+  ],
+  "top_stories": [
+    {
+      "company": "ピックルスホールディングス",
+      "ticker": "2935",
+      "headline": "営業利益は32.4%減、通期予想を維持。翌日は株価上昇",
+      "category": "決算",
+      "fact": "2027年2月期の第3四半期累計営業利益は12億3,300万円。直近の通期予想12億7,500万円を据え置いた。",
+      "announced_at": "2026-12-29T15:50:00+09:00",
+      "timing": "12月29日大引け後",
+      "market_pricing_status": "翌営業日に上昇。減益を織り込んだ程度は未確認。",
+      "price_reaction": "30日の終値は1,191円、前日比30円高（株探・フィスコ）。",
+      "importance": "中",
+      "confidence": "決算と翌日終値は確認済み。買いの理由は未確定。",
+      "source_url": "https://f.irbank.net/pdf/20261229/140120261229504773.pdf",
+      "source_urls": [
+        "https://f.irbank.net/pdf/20261229/140120261229504773.pdf",
+        "https://irbank.net/2935/140120261229504773",
+        "https://s.kabutan.jp/news/n202612300867/"
+      ],
+      "analysis": "累計実績と通期予想の差は4,200万円。減益でも予想維持が安心材料となった可能性がある。同時に株主優待の開示もあり、決算だけに株高の理由を求められない。",
+      "today_watch": "野菜の調達コストと粗利率を次回決算で確認。休場中に追加の株価反応は判定しない。"
+    }
+  ],
+  "important_stories": [],
+  "other_stories": [],
+  "japan_quick_view": {
+    "headline": "東証は休場。大納会の指数高に比べ、上がった銘柄は半数に届かず",
+    "summary": "30日はTOPIXが0.63%上がった一方、プライムの値上がりは748銘柄、値下がりは739銘柄。指数の強さほど買いは広がっていない。東京の引け後、米国では小型株と半導体がともに約1.5%下落。1月4日の大発会では、半導体の下げを自動車や情報通信が吸収できるかを、指数と騰落銘柄数の両方で確かめたい。",
+    "top_materials": [
+      "大納会は海運・情報通信が先行、銘柄数では拮抗｜大発会で主力株が売られたときに中小型株が支えられるかが焦点。業種数に加え、プライム全体で値上がりが過半に戻るかを確認する。",
+      "米小型株は大型株より弱く、半導体にも売り｜米半導体への投資意欲が落ちると、国内の検査装置や製造装置の受注期待が低下する。ドル円の円安が続いても、輸出採算の改善と受注減の影響は別に評価したい。",
+      "FRBは追加利上げを視野に、債券は買われる｜米2年金利が上がれば成長株の将来利益の評価は下がりやすい。円安が伴えば自動車には通貨換算上の支えとなるが、円高ならこの支えも弱まる。",
+      "食品の決算をどう読むか｜ピックルスHDは減益でも翌日上昇。直近予想との比較と優待の同時開示を確認。"
+    ],
+    "individual_news_review": {
+      "status": "reviewed",
+      "story_count": 1,
+      "scope": "29日引け後の決算と30日終値を照合できた1社。全開示の網羅調査ではない。"
+    },
+    "total_story_count": 1,
+    "top_stories": [
+      {
+        "company": "ピックルスホールディングス",
+        "ticker": "2935",
+        "headline": "営業利益は32.4%減、通期予想を維持。翌日は株価上昇",
+        "importance": "中",
+        "market_pricing_status": "翌営業日に上昇。減益を織り込んだ程度は未確認。"
+      }
+    ]
+  },
+  "sector_implications": [
+    {
+      "sector": "半導体製造装置",
+      "view": "逆風",
+      "reason": "米半導体の下げは米情報技術ETF全体より大きい。対中規制の販売先への影響は未確定。",
+      "change_condition": "SOXが米大型株に優位となり、年初の電機・精密も相対高に転じる。"
+    },
+    {
+      "sector": "自動車・輸送機",
+      "view": "円相場次第",
+      "reason": "年末は相対高。米需要の弱さが意識されれば円安による採算改善を打ち消し得る。",
+      "change_condition": "円高と自動車の対TOPIX連動ETF相対安が重なれば慎重に。"
+    },
+    {
+      "sector": "海運",
+      "view": "運賃次第",
+      "reason": "大納会で海運は上位。燃料費には原油安が支えになる一方、荷動きの悪化なら運賃への悪影響が大きい。",
+      "change_condition": "運賃が下落し、海運株がTOPIXを下回る。"
+    },
+    {
+      "sector": "情報通信・サービス",
+      "view": "相対優位を検証",
+      "reason": "情報通信・サービスETFの上昇率は取得した16業種中で最大。全構成銘柄の買いを意味しない。",
+      "change_condition": "主要銘柄の上昇が続かず、ETFがTOPIX連動ETFを下回る。"
+    },
+    {
+      "sector": "食品",
+      "view": "企業別に選別",
+      "reason": "仕入れ価格が下がらない間は、価格改定と数量の両方が利益を左右する。",
+      "change_condition": "原材料費が落ち着き、粗利率と数量がともに改善。"
+    }
+  ],
+  "analyst_rating_changes": {
+    "headline": "証券会社の原資料を確認できず",
+    "coverage_status": "取得不能",
+    "items": [],
+    "source_review": [
+      {
+        "name": "株探・レーティング日報",
+        "url": "https://s.kabutan.jp/news/n202612300921/",
+        "result": "公開集計は確認。証券会社の原文と変更理由は未照合。",
+        "coverage": "最上位を継続",
+        "freshness": "2026-12-30",
+        "automation": "公開記事を照合",
+        "rights": "個別の目標株価は転載しない"
+      },
+      {
+        "name": "株探・レーティング日報",
+        "url": "https://s.kabutan.jp/news/n202612300922/",
+        "result": "公開集計は確認。証券会社の原文と変更理由は未照合。",
+        "coverage": "最上位継続・目標株価引き上げ",
+        "freshness": "2026-12-30",
+        "automation": "公開記事を照合",
+        "rights": "個別の目標株価は転載しない"
+      }
+    ],
+    "summary": "投資判断の維持と目標株価変更を区別。証券会社の原文を確認できず、変更の有無や件数は判定しない。"
+  },
+  "source_notes": [
+    "https://www.newsweekjapan.jp/articles/-/344777?display=b",
+    "https://s.kabutan.jp/news/n202612300870/",
+    "https://github.com/vakeeeek-bit/market-morning/blob/9c5aa9ca13938e3ecafa3808f610fbbfb111ea58/data/japan-market.json",
+    "https://f.irbank.net/pdf/20261229/140120261229504773.pdf",
+    "https://irbank.net/2935/140120261229504773",
+    "https://s.kabutan.jp/news/n202612300867/",
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+    "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+    "https://www.jpx.co.jp/news/2040/20261230-01.html"
+  ],
+  "publication_policy": {
+    "status": "QUALIFIED",
+    "updated_at": "2026-12-31T12:46:19+09:00",
+    "note": "12月31日昼の遅延公開。対象は日米12月30日。東証現物は休場。朝の定刻配信および28〜30日版の事後作成には含めない。",
+    "copper_included": false
+  },
+  "data_quality": {
+    "overall": "QUALIFIED",
+    "missing": [
+      "米金利・DXY・BTC・ETHの保存日足は29日まで。米30日の同時点比較は不可。",
+      "商品先物の限月・値種別・基準時刻が未照合。銅は任意掲載の対象外。",
+      "日本株は小売ETFが未取得。企業開示は1社の確認に限定し、アナリスト原文は取得不能。"
+    ],
+    "scope": "30日のTOPIX-17連動ETFは取得16本のうち13本が上昇。情報通信・サービスが+2.36%、自動車・輸送機が+1.60%に対し、銀行は−0.39%、機械は−0.47%。小売は未取得。東証33業種やプライム全銘柄とは母集団が異なる。"
+  }
+}

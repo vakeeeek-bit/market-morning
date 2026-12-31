@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T06:45:27+09:00",
-  "report_date": "2026-12-25",
+  "updated_at": "2026-12-31T12:46:19+09:00",
+  "report_date": "2026-12-31",
   "period_start": "2026-03-18",
-  "period_end": "2026-12-24",
+  "period_end": "2026-12-30",
   "freshness": {
     "status": "current",
-    "latest_report_date": "2026-12-25",
-    "source_report_count": 11,
+    "latest_report_date": "2026-12-31",
+    "source_report_count": 8,
     "note": "当日レポートと直近の履歴・確認済みニュースから更新"
   },
   "headline": "市場の見方がどう変わったかを3つのテーマで確認",
@@ -428,6 +428,16 @@
             "boj-fx-20261224",
             "dec24-us-close"
           ]
+        },
+        {
+          "date": "2026-12-30",
+          "title": "FRBは追加利上げを視野に、債券は買われる",
+          "fact": "12月8〜9日の会合では、政策金利の目標範囲を0.25ポイント引き上げて4.00〜4.25%とすることで全委員が一致した。30日公表の議事要旨によると、ほぼ全参加者が自身の基本見通しの下で追加利上げが適切になる可能性が高いとみていた。",
+          "market_impact": "議事要旨公表後に米国債の主要年限の利回りは低下。米国株は下落して引けた。",
+          "source_ids": [
+            "dec30-fed",
+            "dec30-us"
+          ]
         }
       ],
       "initial_view": {
@@ -435,16 +445,16 @@
         "text": "FRBはインフレを警戒し、利下げを急がない姿勢"
       },
       "new_fact": {
-        "date": "2026-12-24",
-        "text": "米財務省CMTの24日は2年4.85%（-1bp）、10年5.04%（+1bp）。同日差は+19bp、前日+17bpから2bp拡大。日銀17時ドル円は161.91–93円。"
+        "date": "2026-12-30",
+        "text": "12月8〜9日の会合では、政策金利の目標範囲を0.25ポイント引き上げて4.00〜4.25%とすることで全委員が一致した。30日公表の議事要旨によると、ほぼ全参加者が自身の基本見通しの下で追加利上げが適切になる可能性が高いとみていた。"
       },
       "market_reaction": {
-        "date": "2026-12-24",
-        "text": "NYSE短縮取引でVIX現物のCboe値は14.82、前日確定15.68から低下。Reutersの米時間DXY観測は106.07。DXYの確定日足と同時刻の対円は未確認。"
+        "date": "2026-12-30",
+        "text": "議事要旨公表後に米国債の主要年限の利回りは低下。米国株は下落して引けた。"
       },
-      "current_view": "長期の割引率が下がった日ではない。東京17時のドル円上昇と、別時刻・通貨構成のDXY低下は矛盾しない。米国の株高とVIX低下だけで金利懸念の後退を断定しない。",
-      "japan_impact": "米10年金利の高止まり→日本の高PER株・REITに評価上の重し。円安継続なら輸出採算を支える可能性があるが、国内金利と業種の実反応を優先。",
-      "counter_evidence": "米短期と長期が逆方向。短縮日で薄商い。指数・債券・為替は公表時刻も別。",
+      "current_view": "12月の利上げはすでに決まっていた。新しい情報は追加引き締めを想定する参加者の多さだ。それでも債券が売られなかったことから、株安を利上げ予想の高まりだけに帰すのは難しい。",
+      "japan_impact": "米2年金利が上がれば成長株の将来利益の評価は下がりやすい。円安が伴えば自動車には通貨換算上の支えとなるが、円高ならこの支えも弱まる。",
+      "counter_evidence": "原油下落によるインフレ懸念の後退や安全資産需要でも債券買いは起こり得る。次回の利上げ確率は未確認。",
       "source_ids": [
         "fed-apr29",
         "fed-mar18",
@@ -529,7 +539,9 @@
         "dec23-us-close",
         "ust-cmt-20261224",
         "boj-fx-20261224",
-        "dec24-us-close"
+        "dec24-us-close",
+        "dec30-fed",
+        "dec30-us"
       ]
     },
     {
@@ -999,6 +1011,16 @@
             "dec24-us-close",
             "dec24-sox-close"
           ]
+        },
+        {
+          "date": "2026-12-30",
+          "title": "米小型株は大型株より弱く、半導体にも売り",
+          "fact": "S&P500は−0.84%、NASDAQ総合は−0.83%、ダウは−0.98%。Russell 2000は−1.53%、SOXは−1.49%。",
+          "market_impact": "VIXは16.82へ8.17%上昇。直近の米株高と半導体安の併存から、今回は主要指数全体の下落に変わった。",
+          "source_ids": [
+            "dec30-ai",
+            "dec30-us"
+          ]
         }
       ],
       "initial_view": {
@@ -1006,16 +1028,16 @@
         "text": "AI設備投資と先端半導体需要の強さが株価を支える局面"
       },
       "new_fact": {
-        "date": "2026-12-24",
-        "text": "米24日は13:00 ETの短縮取引。S&P500 7,430.93（+0.71%、AP値）、ダウ50,539.15（+0.86%）、NASDAQ総合25,187.15（+0.63%）、Russell2000 2,701.40（+0.47%）。25日のNYSE現物は休場。"
+        "date": "2026-12-30",
+        "text": "S&P500は−0.84%、NASDAQ総合は−0.83%、ダウは−0.98%。Russell 2000は−1.53%、SOXは−1.49%。"
       },
       "market_reaction": {
-        "date": "2026-12-24",
-        "text": "SOXは9,743.25（-0.90%）。NVIDIA上昇、AMD・Broadcom下落。NASDAQ市場は上昇3,144、下落1,446、ただし新高値47対新安値110。S&P業種では通信サービスが+1.2%で首位（Reuters）。"
+        "date": "2026-12-30",
+        "text": "VIXは16.82へ8.17%上昇。直近の米株高と半導体安の併存から、今回は主要指数全体の下落に変わった。"
       },
-      "current_view": "金利低下や半導体全面高で説明できる株高ではない。米小型株は上昇したが大型株に劣後。短縮取引の出来高104.2億株と通常日を含む平均186億株は時間が異なり、単純比較で需給を断定できない。",
-      "japan_impact": "米半導体劣後→国内装置株の相対評価を抑制。25日は新しい米現物終値がないため、東京CPI、円・国内金利、銀行・電機の相対力を先に見る。",
-      "counter_evidence": "NASDAQ銘柄数は上昇優勢だが新安値も多い。休場前の一日だけでは傾向の継続を判断できない。",
+      "current_view": "AI投資への懸念や対中規制の不確実性は半導体の重荷になり得る。一方で公益や素材も下げており、特定の規制だけでなく年末に株式の持ち高を抑える動きとも整合する。",
+      "japan_impact": "米半導体への投資意欲が落ちると、国内の検査装置や製造装置の受注期待が低下する。ドル円の円安が続いても、輸出採算の改善と受注減の影響は別に評価したい。",
+      "counter_evidence": "米国は年末の薄商い。ヘルスケアに加え大型テックの一部も底堅く、継続的な売りかは不明。",
       "source_ids": [
         "ai-apr16",
         "ai-credit-1016",
@@ -1101,7 +1123,9 @@
         "dec23-sox-close",
         "mofcom-truce-20261224",
         "dec24-us-close",
-        "dec24-sox-close"
+        "dec24-sox-close",
+        "dec30-ai",
+        "dec30-us"
       ]
     },
     {
@@ -1540,6 +1564,16 @@
             "nikkei-20261224",
             "dec24-jpx-close"
           ]
+        },
+        {
+          "date": "2026-12-30",
+          "title": "大納会は海運・情報通信が先行、銘柄数では拮抗",
+          "fact": "日経平均は61,060.46円（+0.50%）、TOPIXは3,981.45（+0.63%）。プライム売買代金は約6兆130億円、売買高は概算19億4,667万株。",
+          "market_impact": "日経平均は日中の安値圏から持ち直した。TOPIXが日経を0.13ポイント上回り、トヨタやNECも上昇。",
+          "source_ids": [
+            "dec30-jp",
+            "dec30-kb"
+          ]
         }
       ],
       "initial_view": {
@@ -1547,16 +1581,16 @@
         "text": "政策金利0.75%でも利上げを求める意見が増え、正常化継続が意識された"
       },
       "new_fact": {
-        "date": "2026-12-24",
-        "text": "植田総裁は24日の経団連講演でAIの生産性向上の可能性と実現時期の不確実性を指摘し、見通しが実現すれば引き続き政策金利を引き上げ緩和度合いを調整すると説明。25日8:30 JSTは都区部CPIの公表予定。"
+        "date": "2026-12-30",
+        "text": "日経平均は61,060.46円（+0.50%）、TOPIXは3,981.45（+0.63%）。プライム売買代金は約6兆130億円、売買高は概算19億4,667万株。"
       },
       "market_reaction": {
-        "date": "2026-12-24",
-        "text": "日本の銀行業指数は24日の上昇上位。日銀公表17:00 JSTのドル円161.91–93円、23日同時点161.72–73円。講演だけで円高になったとはいえず、独立した寄与は未確認。"
+        "date": "2026-12-30",
+        "text": "日経平均は日中の安値圏から持ち直した。TOPIXが日経を0.13ポイント上回り、トヨタやNECも上昇。"
       },
-      "current_view": "追加利上げの条件を確認したが、新たな政策決定や日時の約束ではない。国内物価の驚きが金利と円を同方向に動かすかが焦点。",
-      "japan_impact": "都区部CPI→追加利上げ見通し→JGB利回りと円→銀行の利ざや期待、不動産の資金コスト、輸出株の円換算。",
-      "counter_evidence": "円は24日夕方に前日より弱い。銀行株上昇だけで金融政策の織り込み強化を断定できない。",
+      "current_view": "24日の反発は個別銘柄にも広がった。30日は上昇業種が多くても、上げた銘柄と下げた銘柄の差は9。大型株を保有した場合と多くの銘柄に分散した場合で手応えが違う相場だ。",
+      "japan_impact": "大発会で主力株が売られたときに中小型株が支えられるかが焦点。業種数に加え、プライム全体で値上がりが過半に戻るかを確認する。",
+      "counter_evidence": "海運だけに買いが集中したわけではなく、複数の内需業種も上昇。",
       "source_ids": [
         "boj-apr28",
         "boj-jun16",
@@ -1642,26 +1676,24 @@
         "boj-ueda-20261224",
         "boj-fx-20261224",
         "nikkei-20261224",
-        "dec24-jpx-close"
+        "dec24-jpx-close",
+        "dec30-jp",
+        "dec30-kb"
       ]
     }
   ],
   "scenario_change_conditions": [
     {
-      "condition": "都区部CPI後の円と金利",
-      "meaning": "円高と国内金利上昇、銀行優位が揃うか。価格が追随しなければ利上げ見方の強化は保留。"
+      "condition": "米株の下落の広がり",
+      "meaning": "両方がS&P500を上回りVIXも低下すれば、年末の一時的な売りとの見方を強める。"
     },
     {
-      "condition": "日本株の反発幅と広がり",
-      "meaning": "TOPIXがプラスかつ値上がり優勢を保てば反発継続。両指数安かつ下落多数なら失速。"
+      "condition": "ドル円と自動車",
+      "meaning": "円高でも自動車が相対高を維持すれば、為替よりも企業要因を重視。"
     },
     {
-      "condition": "半導体の相対力",
-      "meaning": "装置株・電機がTOPIX比で持ち直せば米半導体安の波及を弱める。"
-    },
-    {
-      "condition": "米中政策の実装",
-      "meaning": "文書と品目の範囲が出るまで関税や供給障害への効果を一律に織り込まない。"
+      "condition": "大発会の市場の広がり",
+      "meaning": "1月4日の前引けと大引けで、値上がりがプライム全体の過半を占め、電機・精密の参考ETFがTOPIX連動ETFを上回れば、買いの広がりを再評価する。"
     }
   ],
   "sources": [
@@ -2254,6 +2286,20 @@
       "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
     },
     {
+      "id": "dec30-fed",
+      "title": "12月FOMC議事要旨",
+      "publisher": "Federal Reserve",
+      "published_at": "2026-12-30",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+      "id": "dec30-us",
+      "title": "米国株・金利・ドル",
+      "publisher": "Reuters",
+      "published_at": "2026-12-30",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+    },
+    {
       "id": "ai-apr16",
       "title": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
       "publisher": "Reuters",
@@ -2560,6 +2606,13 @@
       "publisher": "Nasdaq GIDS／Yahoo Finance",
       "published_at": "2026-12-24",
       "url": "https://finance.yahoo.com/quote/%5ESOX/history/?frequency=1d"
+    },
+    {
+      "id": "dec30-ai",
+      "title": "半導体輸出管理を巡る中国の反応",
+      "publisher": "Reuters",
+      "published_at": "2026-12-30",
+      "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
     },
     {
       "id": "boj-apr28",
@@ -2966,6 +3019,20 @@
       "publisher": "岩井コスモ証券",
       "published_at": "2026-12-24",
       "url": "https://www.iwaicosmo.co.jp/investment/market/"
+    },
+    {
+      "id": "dec30-jp",
+      "title": "東京大引け",
+      "publisher": "Reuters",
+      "published_at": "2026-12-30",
+      "url": "https://www.newsweekjapan.jp/articles/-/344777?display=b"
+    },
+    {
+      "id": "dec30-kb",
+      "title": "プライム騰落銘柄数",
+      "publisher": "株探",
+      "published_at": "2026-12-30",
+      "url": "https://s.kabutan.jp/news/n202612300870/"
     }
   ]
 }

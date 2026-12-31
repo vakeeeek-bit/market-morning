@@ -2,7 +2,7 @@
   "version": "1.0",
   "timezone": "Asia/Tokyo",
   "window_days": 14,
-  "coverage_note": "12月21日時点の公式日程。市場予想・前回値を確認できない場合は未確認と表示する。",
+  "coverage_note": "12月31日にISM・米労働統計局の1月日程を照合。予想・前回値は未照合。",
   "events": [
     {
       "id": "boj-cspi-2026-10",
@@ -568,7 +568,7 @@
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
       "source_name": "ISM",
       "importance": "高",
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "jolts-20270105",
@@ -582,7 +582,7 @@
       "source_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
       "source_name": "BLS",
       "importance": "中",
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "ism-services-20270107",
@@ -596,7 +596,7 @@
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
       "source_name": "ISM",
       "importance": "高",
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "us-payrolls-20270108",
@@ -610,7 +610,35 @@
       "source_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
       "source_name": "BLS",
       "importance": "高",
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "us-cpi-20270113",
+      "event": "米12月消費者物価指数（CPI）",
+      "start_at_jst": "2027-01-13T22:30:00+09:00",
+      "jst_time": "2027-01-13 22:30 JST",
+      "forecast": "未確認（主催者日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "サービス価格の粘着性とエネルギーの寄与を分け、米2年の反応を確認。",
+      "affected_markets": "米短期金利・円・日本株",
+      "source_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "source_name": "BLS",
+      "importance": "高",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "us-ppi-20270114",
+      "event": "米12月生産者物価指数（PPI）",
+      "start_at_jst": "2027-01-14T22:30:00+09:00",
+      "jst_time": "2027-01-14 22:30 JST",
+      "forecast": "未確認（主催者日程に市場予想なし）",
+      "previous": "未照合",
+      "focus": "企業の仕入れ負担と価格転嫁を前日のCPIと照合。",
+      "affected_markets": "米短期金利・円・日本株",
+      "source_url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "source_name": "BLS",
+      "importance": "高",
+      "verified_on": "2026-12-31"
     }
   ]
 }

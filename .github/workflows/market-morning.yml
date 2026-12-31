@@ -24,7 +24,8 @@ permissions:
 
 concurrency:
   group: archive-market-morning
-  cancel-in-progress: false
+  # Keep queued writers when market, report archive and Japan close overlap.
+  queue: max
 
 jobs:
   update-market:

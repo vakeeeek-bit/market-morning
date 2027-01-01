@@ -1,0 +1,50 @@
+{
+  "report_date": "2027-01-01",
+  "target_market_date": "2026-12-31",
+  "updated_at": "2027-01-01T14:40:35+09:00",
+  "publication_mode": "verified_news",
+  "coverage_status": "partial",
+  "coverage_note": "1月1日に実際に確認した米労働省の公式発表1件のみ。総合調査、国内個別材料、価格反応は未確認。朝確認済みだったとは扱わない。",
+  "collected_at": "2027-01-01T14:40:35+09:00",
+  "edition": "live",
+  "articles": [
+    {
+      "id": "dol-initial-claims-20261231",
+      "title": "米新規失業保険申請は18.8万件、前週比0.6万件増",
+      "publisher": "米労働省（DOL）",
+      "source_url": "https://oui.doleta.gov/press/2026/123126.pdf",
+      "verification_url": "https://oui.doleta.gov/press/2026/123126.pdf",
+      "fact": "米労働省が12月31日に公表した12月26日終了週の新規失業保険申請（季節調整済み）は18.8万件。前週改定値18.2万件から0.6万件増加し、4週平均は18.625万件。12月19日終了週の継続受給は163.7万人で、前週改定値163.8万人から0.1万人減少した。",
+      "analysis": "12月12日終了週の新規申請は18.0万件で、その後2週連続で増加した一方、継続受給は減少。雇用悪化を新規申請1週の増加だけで断定できない。今後新規申請と継続受給がともに増加し、米金利が低下する場合、日本の高PER株への金利面の圧力は和らぐ可能性があるが、米需要減速への警戒が強まれば輸出関連の業績には逆風。今後の雇用統計と米2年金利、ドル円で確認する。",
+      "limitations": "米東部12月31日8時30分（日本時間12月31日22時30分）公表。新規申請と継続受給の対象週は異なる。速報値で改定があり、年末の休日による季節変動に注意。発表後の価格反応・市場予想は未確認。米労働省は12月11日に州の失業保険システムへのサイバー攻撃について公表しており、集計への影響規模は未確認。",
+      "published_date": "2026-12-31",
+      "verified_at": "2027-01-01T14:40:35+09:00",
+      "source_type": "primary",
+      "verification_status": "PASS",
+      "market_reaction_status": "unverified",
+      "market_reaction": "未確認",
+      "verification": {
+        "source_read": {
+          "status": "PASS",
+          "evidence": "米労働省の12月31日付アーカイブPDFの本文1ページと4ページの表、当日掲載PDFを照合。"
+        },
+        "facts_verified": {
+          "status": "PASS",
+          "evidence": "新規188,000件、前週182,000件、4週平均186,250件、継続受給1,637,000件、前週1,638,000件をPDF本文とRegular State Programsの表で照合。"
+        },
+        "chronology": {
+          "status": "PASS",
+          "evidence": "公表は12月31日8:30 ET（22:30 JST）。新規申請は12月26日終了週、継続受給は12月19日終了週。確認時刻は実際の1月1日。"
+        },
+        "fact_analysis_separation": {
+          "status": "PASS",
+          "evidence": "発表で確認した数値と条件付きの日本株への波及を別に記録し、価格反応を断定しない。"
+        },
+        "limitations": {
+          "status": "PASS",
+          "evidence": "公式PDFの注記・定義を確認。速報、対象週のずれ、季節性と集計障害の影響規模未確認を明記し、価格反応と予想も未確認とする。"
+        }
+      }
+    }
+  ]
+}

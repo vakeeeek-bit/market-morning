@@ -1,24 +1,24 @@
 {
-  "report_date": "2026-12-31",
-  "target_market_date": "2026-12-30",
-  "updated_at": "2026-12-31T09:11:29+09:00",
+  "report_date": "2027-01-01",
+  "target_market_date": "2026-12-31",
+  "updated_at": "2027-01-01T14:40:35+09:00",
   "publication_mode": "verified_news",
   "coverage_status": "partial",
-  "coverage_note": "12月31日朝に一次資料を確認した米金融政策と国内取引日程の2件。市場反応は未照合。過去日の朝版の再構成は行っていません。",
-  "collected_at": "2026-12-31T09:11:29+09:00",
+  "coverage_note": "1月1日に実際に確認した米労働省の公式発表1件のみ。総合調査、国内個別材料、価格反応は未確認。朝確認済みだったとは扱わない。",
+  "collected_at": "2027-01-01T14:40:35+09:00",
   "edition": "live",
   "articles": [
     {
-      "id": "fomc-minutes-20261230",
-      "title": "12月FOMC議事要旨、ほぼ全参加者が基本見通しで追加利上げを想定",
-      "publisher": "米連邦準備制度理事会（FRB）",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-      "verification_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "fact": "12月8〜9日の会合では、政策金利の目標範囲を0.25ポイント引き上げて4.00〜4.25%とすることで全委員が一致した。30日公表の議事要旨によると、ほぼ全参加者が自身の基本見通しの下で追加利上げが適切になる可能性が高いとみていた。",
-      "analysis": "今回明らかになったのは追加引き締めを見込む参加者の広がり。米短期金利の上昇が続く場合、日本の高PER株には逆風となる。円安が同時に進むなら、輸出株との強弱差を年初に確認したい。",
-      "limitations": "米東部12月30日14時、日本時間31日4時公表。12月会合時点の見方で、次回の決定や市場の織り込みは未確認。",
-      "published_date": "2026-12-30",
-      "verified_at": "2026-12-31T09:11:29+09:00",
+      "id": "dol-initial-claims-20261231",
+      "title": "米新規失業保険申請は18.8万件、前週比0.6万件増",
+      "publisher": "米労働省（DOL）",
+      "source_url": "https://oui.doleta.gov/press/2026/123126.pdf",
+      "verification_url": "https://oui.doleta.gov/press/2026/123126.pdf",
+      "fact": "米労働省が12月31日に公表した12月26日終了週の新規失業保険申請（季節調整済み）は18.8万件。前週改定値18.2万件から0.6万件増加し、4週平均は18.625万件。12月19日終了週の継続受給は163.7万人で、前週改定値163.8万人から0.1万人減少した。",
+      "analysis": "12月12日終了週の新規申請は18.0万件で、その後2週連続で増加した一方、継続受給は減少。雇用悪化を新規申請1週の増加だけで断定できない。今後新規申請と継続受給がともに増加し、米金利が低下する場合、日本の高PER株への金利面の圧力は和らぐ可能性があるが、米需要減速への警戒が強まれば輸出関連の業績には逆風。今後の雇用統計と米2年金利、ドル円で確認する。",
+      "limitations": "米東部12月31日8時30分（日本時間12月31日22時30分）公表。新規申請と継続受給の対象週は異なる。速報値で改定があり、年末の休日による季節変動に注意。発表後の価格反応・市場予想は未確認。米労働省は12月11日に州の失業保険システムへのサイバー攻撃について公表しており、集計への影響規模は未確認。",
+      "published_date": "2026-12-31",
+      "verified_at": "2027-01-01T14:40:35+09:00",
       "source_type": "primary",
       "verification_status": "PASS",
       "market_reaction_status": "unverified",
@@ -26,61 +26,23 @@
       "verification": {
         "source_read": {
           "status": "PASS",
-          "evidence": "FRBの公表文、議事要旨HTMLとPDFの政策見通し・委員会決定を照合。"
+          "evidence": "米労働省の12月31日付アーカイブPDFの本文1ページと4ページの表、当日掲載PDFを照合。"
         },
         "facts_verified": {
           "status": "PASS",
-          "evidence": "12月8〜9日の会合では、政策金利の目標範囲を0.25ポイント引き上げて4.00〜4.25%とすることで全委員が一致した。30日公表の議事要旨によると、ほぼ全参加者が自身の基本見通しの下で追加利上げが適切になる可能性が高いとみていた。"
+          "evidence": "新規188,000件、前週182,000件、4週平均186,250件、継続受給1,637,000件、前週1,638,000件をPDF本文とRegular State Programsの表で照合。"
         },
         "chronology": {
           "status": "PASS",
-          "evidence": "米東部12月30日14時、日本時間31日4時公表。12月会合時点の見方で、次回の決定や市場の織り込みは未確認。"
+          "evidence": "公表は12月31日8:30 ET（22:30 JST）。新規申請は12月26日終了週、継続受給は12月19日終了週。確認時刻は実際の1月1日。"
         },
         "fact_analysis_separation": {
           "status": "PASS",
-          "evidence": "公表事項と日本株への条件付き考察を分離。"
+          "evidence": "発表で確認した数値と条件付きの日本株への波及を別に記録し、価格反応を断定しない。"
         },
         "limitations": {
           "status": "PASS",
-          "evidence": "価格反応は未確認。米東部12月30日14時、日本時間31日4時公表。12月会合時点の見方で、次回の決定や市場の織り込みは未確認。"
-        }
-      }
-    },
-    {
-      "id": "ose-tocom-20261230",
-      "title": "12月31日は大阪取引所・東京商品取引所の祝日取引なし",
-      "publisher": "日本取引所グループ",
-      "source_url": "https://www.jpx.co.jp/news/2040/20261230-01.html",
-      "verification_url": "https://www.jpx.co.jp/news/2040/20261230-01.html",
-      "fact": "大阪取引所と東京商品取引所は12月31日のデリバティブ祝日取引を実施しない。1月2日と3日も土日のため実施しない。",
-      "analysis": "東証現物は12月30日が年内の最終取引日。休場中に海外で動いた金利やドル円の影響は、年初の国内取引で確認する。前営業日の価格を31日の反応として扱えない。",
-      "limitations": "12月30日付の告知。発表時刻は確認できず。対象は国内の祝日取引に限り、海外先物や夜間取引とは区別。",
-      "published_date": "2026-12-30",
-      "verified_at": "2026-12-31T09:11:29+09:00",
-      "source_type": "primary",
-      "verification_status": "PASS",
-      "market_reaction_status": "unverified",
-      "market_reaction": "未確認",
-      "verification": {
-        "source_read": {
-          "status": "PASS",
-          "evidence": "JPXのOSE・TOCOM共同告知、東証現物の休業日一覧で対象と日付を確認。"
-        },
-        "facts_verified": {
-          "status": "PASS",
-          "evidence": "大阪取引所と東京商品取引所は12月31日のデリバティブ祝日取引を実施しない。1月2日と3日も土日のため実施しない。"
-        },
-        "chronology": {
-          "status": "PASS",
-          "evidence": "12月30日付の告知。発表時刻は確認できず。対象は国内の祝日取引に限り、海外先物や夜間取引とは区別。"
-        },
-        "fact_analysis_separation": {
-          "status": "PASS",
-          "evidence": "公表事項と日本株への条件付き考察を分離。"
-        },
-        "limitations": {
-          "status": "PASS",
-          "evidence": "価格反応は未確認。12月30日付の告知。発表時刻は確認できず。対象は国内の祝日取引に限り、海外先物や夜間取引とは区別。"
+          "evidence": "公式PDFの注記・定義を確認。速報、対象週のずれ、季節性と集計障害の影響規模未確認を明記し、価格反応と予想も未確認とする。"
         }
       }
     }

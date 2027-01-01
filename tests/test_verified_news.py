@@ -1,4 +1,5 @@
 import json
+from copy import deepcopy
 import unittest
 from pathlib import Path
 from scripts.validate_news import validate, validate_collection, validate_display_config, sanitized_feed
@@ -17,11 +18,30 @@ class VerifiedNewsTest(unittest.TestCase):
         self.news["articles"][0]["verification_status"] = "MANUAL_REVIEW"
         self.assertTrue(validate(self.news))
 
-    def test_invalid_article_does_not_stop_unrelated_verified_articles(self):
-        self.news["articles"][0]["verification_status"] = "MANUAL_REVIEW"
+    def test_single_verified_article_remains_publishable(self):
+        self.news["articles"] = [self.news["articles"][0]]
         safe, errors = sanitized_feed(self.news)
         self.assertEqual([], errors)
-        self.assertEqual(len(self.news["articles"]) - 1, len(safe["articles"]))
+        self.assertEqual(1, len(safe["articles"]))
+        self.assertEqual([], validate(safe))
+
+    def test_only_invalid_article_blocks_news_unit(self):
+        self.news["articles"] = [self.news["articles"][0]]
+        self.news["articles"][0]["verification_status"] = "MANUAL_REVIEW"
+        safe, errors = sanitized_feed(self.news)
+        self.assertIsNone(safe)
+        self.assertTrue(errors)
+
+    def test_invalid_article_does_not_stop_unrelated_verified_articles(self):
+        # Two independent test items, regardless of today's live article count.
+        valid = deepcopy(self.news["articles"][0])
+        invalid = deepcopy(valid)
+        invalid["id"] = "test-invalid-article"
+        invalid["verification_status"] = "MANUAL_REVIEW"
+        self.news["articles"] = [invalid, valid]
+        safe, errors = sanitized_feed(self.news)
+        self.assertEqual([], errors)
+        self.assertEqual([valid], safe["articles"])
         self.assertEqual(1, len(safe["excluded_articles"]))
         self.assertEqual([], validate(safe))
 
